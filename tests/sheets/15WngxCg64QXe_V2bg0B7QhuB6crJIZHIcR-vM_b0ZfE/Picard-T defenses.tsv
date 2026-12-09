@@ -1,0 +1,19 @@
+reference	Chr	Geneid	defense_system	defense_type	defense_subtype	defense_genes_count	defense_annotation	system_localization	element
+S1	contig_1	S1_0100	S1_sys1	RM	x	4	anno	chromosome	
+S1	contig_1	S1_0101	S1_sys1	RM	x	4	anno	chromosome	
+S1	contig_1	S1_0102	S1_sys1	RM	x	4	anno	chromosome	
+S1	contig_1	S1_0103	S1_sys1	RM	x	4	anno	chromosome	
+S1	contig_1	S1_0104	S1_sys2	Gabija	x	4	anno	chromosome	
+S1	contig_1	S1_0105	S1_sys2	Gabija	x	4	anno	chromosome	
+S1	contig_1	S1_0106	S1_sys2	Gabija	x	4	anno	chromosome	
+S1	contig_1	S1_0107	S1_sys3	Zorya	x	4	anno	chromosome	
+S1	contig_1	S1_0108	S1_sys3	Zorya	x	4	anno	chromosome	
+S2	contig_1	S2_0100	S2_sys1	RM	x	4	anno	chromosome	
+S2	contig_1	S2_0101	S2_sys1	RM	x	4	anno	chromosome	
+S2	contig_1	S2_0102	S2_sys1	RM	x	4	anno	chromosome	
+S2	contig_1	S2_0103	S2_sys1	RM	x	4	anno	chromosome	
+S2	contig_1	S2_0104	S2_sys2	Gabija	x	4	anno	chromosome	
+S2	contig_1	S2_0105	S2_sys2	Gabija	x	4	anno	chromosome	
+S2	contig_1	S2_0106	S2_sys2	Gabija	x	4	anno	chromosome	
+S2	contig_1	S2_0107	S2_sys3	Zorya	x	4	anno	chromosome	
+S2	contig_1	S2_0108	S2_sys3	Zorya	x	4	anno	chromosome	

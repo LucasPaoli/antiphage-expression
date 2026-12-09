@@ -1,0 +1,16 @@
+# Python of the local Python steps of run-all.R (01/03-compute-GC.py, 02/02 benchmark, 03/01 CBASS tables).
+# The two server steps (02/01 OpDetect, 02/03 RBS / promoter scores) need more (OpDetect, OSTIR, promoter-calculator):
+# see their headers.
+#   conda env create -f environment-local.yml
+#   conda activate antiphage-revisions
+#   Rscript run-all.R
+name: antiphage-revisions
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.10
+  - biopython
+  - numpy
+  - polars
+  - viennarna

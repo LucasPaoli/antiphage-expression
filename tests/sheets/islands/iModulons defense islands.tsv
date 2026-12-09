@@ -1,0 +1,21 @@
+reference	Chr	genomad	Geneid	island_name	defense_system	bona_fide	note	gene_type
+ecoli	chr	chromosome	WP_ecoli30	ecoli_I1	ecoli_sysA	TRUE		defense
+ecoli	chr	chromosome	WP_ecoli31	ecoli_I1	ecoli_sysA	TRUE		defense
+ecoli	chr	chromosome	WP_ecoli32	ecoli_I1	ecoli_sysA	TRUE		defense
+ecoli	chr	chromosome	WP_ecoli40	ecoli_I1	ecoli_sysD	TRUE		defense
+ecoli	chr	chromosome	WP_ecoli41	ecoli_I1	ecoli_sysD	TRUE		defense
+paeruginosa	chr	chromosome	WP_paeruginosa30	paeruginosa_I1	paeruginosa_sysA	TRUE		defense
+paeruginosa	chr	chromosome	WP_paeruginosa31	paeruginosa_I1	paeruginosa_sysA	TRUE		defense
+paeruginosa	chr	chromosome	WP_paeruginosa32	paeruginosa_I1	paeruginosa_sysA	TRUE		defense
+paeruginosa	chr	chromosome	WP_paeruginosa40	paeruginosa_I1	paeruginosa_sysD	TRUE		defense
+paeruginosa	chr	chromosome	WP_paeruginosa41	paeruginosa_I1	paeruginosa_sysD	TRUE		defense
+ecoli	chr	chromosome	WP_ecoli60	ecoli_I1			candidate_regulator	upstream
+ecoli	chr	chromosome	WP_ecoli61	ecoli_I1			candidate_regulator	upstream
+ecoli	chr	chromosome	WP_ecoli62	ecoli_I1				upstream
+ecoli	chr	chromosome	WP_ecoli63	ecoli_I1				upstream
+ecoli	chr	chromosome	WP_ecoli64	ecoli_I1				upstream
+paeruginosa	chr	chromosome	WP_paeruginosa60	paeruginosa_I1			candidate_regulator	upstream
+paeruginosa	chr	chromosome	WP_paeruginosa61	paeruginosa_I1			candidate_regulator	upstream
+paeruginosa	chr	chromosome	WP_paeruginosa62	paeruginosa_I1				upstream
+paeruginosa	chr	chromosome	WP_paeruginosa63	paeruginosa_I1				upstream
+paeruginosa	chr	chromosome	WP_paeruginosa64	paeruginosa_I1				upstream

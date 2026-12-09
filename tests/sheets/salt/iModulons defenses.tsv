@@ -1,0 +1,5 @@
+reference	Chr	Geneid	defense_type	defense_subtype	defense_system	defense_genes_count	defense_annotation	in_expression_data	imodulons_gene_Id	gene_name	system_localization	element
+paeruginosa	chr	PA0010	RM	RM	pa_sys1	4	RM__mock	TRUE	PA0010		chromosome	
+paeruginosa	chr	PA0011	RM	RM	pa_sys1	4	RM__mock	TRUE	PA0011		chromosome	
+paeruginosa	chr	PA0012	RM	RM	pa_sys1	4	RM__mock	TRUE	PA0012		chromosome	
+paeruginosa	chr	PA0013	RM	RM	pa_sys1	4	RM__mock	TRUE	PA0013		chromosome	

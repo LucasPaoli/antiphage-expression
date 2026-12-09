@@ -1,0 +1,23 @@
+# Where each iModulonDB compendium is served from, for 01-data-preprocessing/fetch-imodulondb.R.
+# One row per dataset of imodulons_dataset_dict (00-utilities/utilities.R).
+#   dataset  : the dataset folder name, which is also the folder the files are saved into
+#   base_url : the folder its four files (log_tpm.csv, gene_presence_list.csv, trn.csv, sample_table.csv) are served
+#              from, with no trailing slash. Empty means "not fetched": the script names it and the folder to fill.
+#   note     : the version or the date the URL was checked, so a dataset republished in place is noticed
+# Curated by hand and kept with the scripts, because iModulonDB republishes a dataset in place and the paper used one
+# particular copy: a guessed URL would silently fetch a newer one.
+dataset	base_url	note
+s.albidoflavus-modulome
+p.aeruginosa-precise-411
+s.enterica-modulome-core
+a.baumannii-precise-139
+p.syringae-precise-202
+b.subtilis-modulome
+v.natriegenes-precise-148
+p.putida-precise-321
+m.tuberculosis-modulome
+e.coli-modulome
+s.aureus-precise-165
+s.elongatus-precise-300
+s.acidocaldarius-modulome
+s.pyogenes-modulome

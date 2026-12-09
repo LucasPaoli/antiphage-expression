@@ -1,0 +1,7 @@
+reference	sys_id	type	subtype	n_genes	multi_gene	n_strands	n_tus	tu_structure	n_genes_between	tu_ids	n_other_defense_genes_on_tus	n_non_defense_genes_on_tus	other_systems_on_tus
+S1	S1_sysX	RM	RM_I	4	TRUE	2	2	split (both strands)	2	S1_TU01,S1_TU03	0	3	
+S1	S1_sysY	Gabija	RM_I	2	TRUE	1	1	single TU	0	S1_TU04	0	0	
+S1	S1_sysZ	Gabija	RM_I	1	FALSE	1	1	single gene	0	S1_TU05	0	1	
+S2	S2_sysX	RM	RM_I	4	TRUE	2	2	split (both strands)	2	S2_TU01,S2_TU03	0	3	
+S2	S2_sysY	Gabija	RM_I	2	TRUE	1	1	single TU	0	S2_TU04	0	0	
+S2	S2_sysZ	Gabija	RM_I	1	FALSE	1	1	single gene	0	S2_TU05	0	1	

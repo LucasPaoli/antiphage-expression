@@ -1,0 +1,42 @@
+sample,project,condition
+paeruginosa_s00,salt_proj,control
+paeruginosa_s01,salt_proj,control
+paeruginosa_s02,salt_proj,control
+paeruginosa_s03,salt_proj,MSG 1%NaCl
+paeruginosa_s04,salt_proj,MSG 1%NaCl
+paeruginosa_s05,salt_proj,MSG 1%NaCl
+paeruginosa_s06,salt_proj,MSG 2%NaCl
+paeruginosa_s07,salt_proj,MSG 2%NaCl
+paeruginosa_s08,salt_proj,MSG 2%NaCl
+paeruginosa_s09,salt_proj,MSG 3% NaCl
+paeruginosa_s10,salt_proj,MSG 3% NaCl
+paeruginosa_s11,salt_proj,MSG 3% NaCl
+paeruginosa_s12,salt_proj,MSG 5% NaCl
+paeruginosa_s13,salt_proj,MSG 5% NaCl
+paeruginosa_s14,salt_proj,MSG 5% NaCl
+paeruginosa_s15,salt_proj,MSG 7% NaCl
+paeruginosa_s16,salt_proj,MSG 7% NaCl
+paeruginosa_s17,salt_proj,MSG 7% NaCl
+paeruginosa_s18,salt_proj,ISP2 2% NaCl
+paeruginosa_s19,salt_proj,ISP2 2% NaCl
+paeruginosa_s20,salt_proj,ISP2 2% NaCl
+paeruginosa_s21,salt_proj,ISP2 3% NaCl
+paeruginosa_s22,salt_proj,ISP2 3% NaCl
+paeruginosa_s23,salt_proj,ISP2 3% NaCl
+paeruginosa_s24,salt_proj,ISP2 5% NaCl
+paeruginosa_s25,salt_proj,ISP2 5% NaCl
+paeruginosa_s26,salt_proj,ISP2 5% NaCl
+paeruginosa_s27,salt_proj,ISP2 7% NaCl
+paeruginosa_s28,salt_proj,ISP2 7% NaCl
+paeruginosa_s29,salt_proj,ISP2 7% NaCl
+paeruginosa_s30,p2,M9glucAA_NaCl
+paeruginosa_s31,p2,M9glucAA_NaCl
+paeruginosa_s32,p2,M9glucAA_NaCl
+paeruginosa_s33,p2,M9glucAA_wt
+paeruginosa_s34,p2,M9glucAA_wt
+paeruginosa_s35,p2,M9glucAA_wt
+paeruginosa_s36,p2,R10LB_NaCl
+paeruginosa_s37,p2,R10LB_NaCl
+paeruginosa_s38,p2,R10LB_wt
+paeruginosa_s39,p2,R10LB_wt
+paeruginosa_s39,other_proj,control

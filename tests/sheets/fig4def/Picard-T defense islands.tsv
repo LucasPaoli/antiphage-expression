@@ -1,0 +1,29 @@
+reference	island_name	Geneid	Strand	gene_type	defense_system	Product	bona_fide	note	subisland	Gene	Chr	genomad	Start	End
+S1	S1_I1	S1_001	+	defense	S1_sysX	p	TRUE			g001	contig_1	chromosome	1000	1800
+S1	S1_I1	S1_002	+	defense	S1_sysX	p	TRUE			g002	contig_1	chromosome	2000	2800
+S1	S1_I1	S1_003	+	defense	S1_sysX	p	TRUE			g003	contig_1	chromosome	3000	3800
+S1	S1_I1	S1_004	+	embedded		p	TRUE	candidate_regulator		g004	contig_1	chromosome	4000	4800
+S1	S1_I1	S1_005	-	defense	S1_sysX	p	TRUE			g005	contig_1	chromosome	5000	5800
+S1	S1_I1	S1_006	-	embedded		p	TRUE	response_receiver		g006	contig_1	chromosome	6000	6800
+S1	S1_I1	S1_007	-	trailing		p	TRUE			g007	contig_1	chromosome	7000	7800
+S1	S1_I1	S1_008	-	trailing		p	TRUE			g008	contig_1	chromosome	8000	8800
+S1	S1_I1	S1_009	+	defense	S1_sysY	p	TRUE			g009	contig_1	chromosome	9000	9800
+S1	S1_I1	S1_010	+	defense	S1_sysY	p	TRUE			g010	contig_1	chromosome	10000	10800
+S1	S1_I1	S1_011	+	embedded		p	TRUE			g011	contig_1	chromosome	11000	11800
+S1	S1_I1	S1_012	+	defense	S1_sysZ	p	TRUE			g012	contig_1	chromosome	12000	12800
+S1	S1_I1	S1_013	-	trailing		p	TRUE			g013	contig_1	chromosome	13000	13800
+S1	S1_I1	S1_014	+	trailing		p	TRUE			g014	contig_1	chromosome	14000	14800
+S2	S2_I1	S2_001	+	defense	S2_sysX	p	TRUE			g001	contig_1	chromosome	1000	1800
+S2	S2_I1	S2_002	+	defense	S2_sysX	p	TRUE			g002	contig_1	chromosome	2000	2800
+S2	S2_I1	S2_003	+	defense	S2_sysX	p	TRUE			g003	contig_1	chromosome	3000	3800
+S2	S2_I1	S2_004	+	embedded		p	TRUE	candidate_regulator		g004	contig_1	chromosome	4000	4800
+S2	S2_I1	S2_005	-	defense	S2_sysX	p	TRUE			g005	contig_1	chromosome	5000	5800
+S2	S2_I1	S2_006	-	embedded		p	TRUE	response_receiver		g006	contig_1	chromosome	6000	6800
+S2	S2_I1	S2_007	-	trailing		p	TRUE			g007	contig_1	chromosome	7000	7800
+S2	S2_I1	S2_008	-	trailing		p	TRUE			g008	contig_1	chromosome	8000	8800
+S2	S2_I1	S2_009	+	defense	S2_sysY	p	TRUE			g009	contig_1	chromosome	9000	9800
+S2	S2_I1	S2_010	+	defense	S2_sysY	p	TRUE			g010	contig_1	chromosome	10000	10800
+S2	S2_I1	S2_011	+	embedded		p	TRUE			g011	contig_1	chromosome	11000	11800
+S2	S2_I1	S2_012	+	defense	S2_sysZ	p	TRUE			g012	contig_1	chromosome	12000	12800
+S2	S2_I1	S2_013	-	trailing		p	TRUE			g013	contig_1	chromosome	13000	13800
+S2	S2_I1	S2_014	+	trailing		p	TRUE			g014	contig_1	chromosome	14000	14800

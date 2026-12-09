@@ -1,0 +1,27 @@
+# Paths and the strain list of the primary analysis. The pipeline is here to document how the deposited read counts
+# were produced and is not meant to run as it stands: the paths below are placeholders, and the reads come from ENA.
+
+sra_dir: /PATH/TO/SRA                   # the SRA mirror, read for the adapter and phiX references
+seq_dir: /PATH/TO/READS                 # the reads, one folder per accession, and the {strain}.list files
+proj_dir: /PATH/TO/PROJECTS             # the alignments and the feature counts
+tmp_dir: /PATH/TO/SCRATCH               # scratch space for the cluster jobs
+project: defense-regulation
+dataset: e.coli-defenses
+
+# One assembly per strain, each with its own {strain}.list of accessions in {seq_dir}/{dataset}/
+databases:
+  - IAI46
+  - ECOR-44
+  - ECOR-46
+  - NILS19
+  - NILS44
+  - 381A
+  - 536
+  - BDX03
+  - LM33
+  - BE
+  - BL21
+  - BW25113
+  - ECOR-49
+  - NILS04
+  - NILS08

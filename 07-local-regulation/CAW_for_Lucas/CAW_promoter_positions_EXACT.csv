@@ -1,0 +1,9 @@
+island,promoter,fCW,strand,genome_start,genome_end,core_bp,synth_bp,note
+ECOR-46,P_dndBCDE,fCW0011,+,417011,417522,512,572,30 bp synthesis flank each end
+ECOR-46,P_dptFGH,fCW0012,-,432325,432988,664,724,30 bp synthesis flank each end
+ECOR-49,P_abiE,fCW0013,+,1502281,1502647,367,427,30 bp synthesis flank each end
+BW25113,P_Hach,fCW0014,-,3455660,3456475,816,876,30 bp synthesis flank each end
+BW25113,P_Rnl,fCW0015,+,3455660,3456475,816,876,30 bp synthesis flank each end
+LM33,P_aspAB,fCW0016,-,1654365,1655982,1618,1678,30 bp synthesis flank each end
+NILS44,NC_A,fCW0018,-,1509735,1510354,620,680,30 bp synthesis flank each end
+NILS44,NC_D,fCW0019,-,1510545,1511075,531,591,30 bp synthesis flank each end

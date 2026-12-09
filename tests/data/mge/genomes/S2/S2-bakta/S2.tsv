@@ -1,0 +1,123 @@
+# Annotated with Bakta
+# Software: v1.9
+#Sequence Id	Type	Start	Stop	Strand	Locus Tag	Gene	Product	DbXrefs
+contig_1	cds	1	900	+	S2_0000		protein 0	
+contig_1	cds	1001	1900	+	S2_0001		protein 1	
+contig_1	cds	2001	2900	+	S2_0002		protein 2	
+contig_1	cds	3001	3900	+	S2_0003		protein 3	
+contig_1	cds	4001	4900	+	S2_0004		protein 4	
+contig_1	cds	5001	5900	+	S2_0005		protein 5	
+contig_1	cds	6001	6900	+	S2_0006		protein 6	
+contig_1	cds	7001	7900	+	S2_0007		protein 7	
+contig_1	cds	8001	8900	+	S2_0008		protein 8	
+contig_1	cds	9001	9900	+	S2_0009		protein 9	
+contig_1	cds	10001	10900	+	S2_0010		protein 10	
+contig_1	cds	11001	11900	+	S2_0011		protein 11	
+contig_1	cds	12001	12900	+	S2_0012		protein 12	
+contig_1	cds	13001	13900	+	S2_0013		protein 13	
+contig_1	cds	14001	14900	+	S2_0014		protein 14	
+contig_1	cds	15001	15900	+	S2_0015		protein 15	
+contig_1	cds	16001	16900	+	S2_0016		protein 16	
+contig_1	cds	17001	17900	+	S2_0017		protein 17	
+contig_1	cds	18001	18900	+	S2_0018		protein 18	
+contig_1	cds	19001	19900	+	S2_0019		protein 19	
+contig_1	cds	20001	20900	+	S2_0020		protein 20	
+contig_1	cds	21001	21900	+	S2_0021		protein 21	
+contig_1	cds	22001	22900	+	S2_0022		protein 22	
+contig_1	cds	23001	23900	+	S2_0023		protein 23	
+contig_1	cds	24001	24900	+	S2_0024		protein 24	
+contig_1	cds	25001	25900	+	S2_0025		protein 25	
+contig_1	cds	26001	26900	+	S2_0026		protein 26	
+contig_1	cds	27001	27900	+	S2_0027		protein 27	
+contig_1	cds	28001	28900	+	S2_0028		protein 28	
+contig_1	cds	29001	29900	+	S2_0029		protein 29	
+contig_1	cds	30001	30900	+	S2_0030		phage tail protein	
+contig_1	cds	31001	31900	+	S2_0031		phage tail protein	
+contig_1	cds	32001	32900	+	S2_0032		phage tail protein	
+contig_1	cds	33001	33900	+	S2_0033		phage tail protein	
+contig_1	cds	34001	34900	+	S2_0034		major capsid protein	
+contig_1	cds	35001	35900	+	S2_0035		major capsid protein	
+contig_1	cds	36001	36900	+	S2_0036		protein 36	
+contig_1	cds	37001	37900	+	S2_0037		protein 37	
+contig_1	cds	38001	38900	+	S2_0038		protein 38	
+contig_1	cds	39001	39900	+	S2_0039		protein 39	
+contig_1	cds	40001	40900	+	S2_0040		IS30 family transposase	
+contig_1	cds	41001	41900	+	S2_0041		IS30 family transposase	
+contig_1	cds	42001	42900	+	S2_0042		IS30 family transposase	
+contig_1	cds	43001	43900	+	S2_0043		IS3 family transposase	
+contig_1	cds	44001	44900	+	S2_0044		IS3 family transposase	
+contig_1	cds	45001	45900	+	S2_0045		protein 45	
+contig_1	cds	46001	46900	+	S2_0046		protein 46	
+contig_1	cds	47001	47900	+	S2_0047		protein 47	
+contig_1	cds	48001	48900	+	S2_0048		protein 48	
+contig_1	cds	49001	49900	+	S2_0049		protein 49	
+contig_1	cds	50001	50900	+	S2_0050		protein 50	
+contig_1	cds	51001	51900	+	S2_0051		protein 51	
+contig_1	cds	52001	52900	+	S2_0052		protein 52	
+contig_1	cds	53001	53900	+	S2_0053		protein 53	
+contig_1	cds	54001	54900	+	S2_0054		protein 54	
+contig_1	cds	55001	55900	+	S2_0055		protein 55	
+contig_1	cds	56001	56900	+	S2_0056		protein 56	
+contig_1	cds	57001	57900	+	S2_0057		protein 57	
+contig_1	cds	58001	58900	+	S2_0058		protein 58	
+contig_1	cds	59001	59900	+	S2_0059		protein 59	
+contig_1	cds	60001	60900	+	S2_0060		protein 60	
+contig_1	cds	61001	61900	+	S2_0061		protein 61	
+contig_1	cds	62001	62900	+	S2_0062		protein 62	
+contig_1	cds	63001	63900	+	S2_0063		protein 63	
+contig_1	cds	64001	64900	+	S2_0064		protein 64	
+contig_1	cds	65001	65900	+	S2_0065		protein 65	
+contig_1	cds	66001	66900	+	S2_0066		protein 66	
+contig_1	cds	67001	67900	+	S2_0067		protein 67	
+contig_1	cds	68001	68900	+	S2_0068		protein 68	
+contig_1	cds	69001	69900	+	S2_0069		protein 69	
+contig_1	cds	70001	70900	+	S2_0070		protein 70	
+contig_1	cds	71001	71900	+	S2_0071		protein 71	
+contig_1	cds	72001	72900	+	S2_0072		protein 72	
+contig_1	cds	73001	73900	+	S2_0073		protein 73	
+contig_1	cds	74001	74900	+	S2_0074		protein 74	
+contig_1	cds	75001	75900	+	S2_0075		protein 75	
+contig_1	cds	76001	76900	+	S2_0076		protein 76	
+contig_1	cds	77001	77900	+	S2_0077		protein 77	
+contig_1	cds	78001	78900	+	S2_0078		protein 78	
+contig_1	cds	79001	79900	+	S2_0079		protein 79	
+contig_1	cds	80001	80900	+	S2_0080		protein 80	
+contig_1	cds	81001	81900	+	S2_0081		protein 81	
+contig_1	cds	82001	82900	+	S2_0082		protein 82	
+contig_1	cds	83001	83900	+	S2_0083		protein 83	
+contig_1	cds	84001	84900	+	S2_0084		protein 84	
+contig_1	cds	85001	85900	+	S2_0085		protein 85	
+contig_1	cds	86001	86900	+	S2_0086		protein 86	
+contig_1	cds	87001	87900	+	S2_0087		protein 87	
+contig_1	cds	88001	88900	+	S2_0088		protein 88	
+contig_1	cds	89001	89900	+	S2_0089		protein 89	
+contig_1	cds	90001	90900	+	S2_0090		protein 90	
+contig_1	cds	91001	91900	+	S2_0091		protein 91	
+contig_1	cds	92001	92900	+	S2_0092		protein 92	
+contig_1	cds	93001	93900	+	S2_0093		protein 93	
+contig_1	cds	94001	94900	+	S2_0094		protein 94	
+contig_1	cds	95001	95900	+	S2_0095		protein 95	
+contig_1	cds	96001	96900	+	S2_0096		protein 96	
+contig_1	cds	97001	97900	+	S2_0097		protein 97	
+contig_1	cds	98001	98900	+	S2_0098		protein 98	
+contig_1	cds	99001	99900	+	S2_0099		protein 99	
+contig_2	cds	1	900	+	S2_0100		protein 100	
+contig_2	cds	1001	1900	+	S2_0101		protein 101	
+contig_2	cds	2001	2900	+	S2_0102		protein 102	
+contig_2	cds	3001	3900	+	S2_0103		protein 103	
+contig_2	cds	4001	4900	+	S2_0104		protein 104	
+contig_2	cds	5001	5900	+	S2_0105		protein 105	
+contig_2	cds	6001	6900	+	S2_0106		protein 106	
+contig_2	cds	7001	7900	+	S2_0107		protein 107	
+contig_2	cds	8001	8900	+	S2_0108		protein 108	
+contig_2	cds	9001	9900	+	S2_0109		protein 109	
+contig_2	cds	10001	10900	+	S2_0110		protein 110	
+contig_2	cds	11001	11900	+	S2_0111		protein 111	
+contig_2	cds	12001	12900	+	S2_0112		protein 112	
+contig_2	cds	13001	13900	+	S2_0113		protein 113	
+contig_2	cds	14001	14900	+	S2_0114		protein 114	
+contig_2	cds	15001	15900	+	S2_0115		protein 115	
+contig_2	cds	16001	16900	+	S2_0116		protein 116	
+contig_2	cds	17001	17900	+	S2_0117		protein 117	
+contig_2	cds	18001	18900	+	S2_0118		protein 118	
+contig_2	cds	19001	19900	+	S2_0119		protein 119	

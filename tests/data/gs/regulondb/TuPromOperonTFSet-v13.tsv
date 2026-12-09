@@ -1,0 +1,11 @@
+# RegulonDB mock
+## Columns:
+1)tuId	2)tuName	3)operonId	4)operonName	5)tuGenesIds	6)tuGenesNames	7)promoterId	8)promoterName	9)promoterPos	10)terminatorIds	11)sigmaFactor	12)tfsIds	13)tfsNames	14)tuGenesBnumber	15)firstGenePos	16)lastGenePos	17)terminatorPositions	18)DBXRef 
+x	x	x	x	x	gn1;gn2;gn3;gn60	x	x	x	x	sigma70	x	H-NS,Fis	b0001;b0002;b0003;b0060	x	x	x	x
+x	x	x	x	x	gn5; gn6	x	x	x	x	sigma38	x	H-NS	b0005;b0006	x	x	x	x
+x	x	x	x	x	gn7	x	x	x	x	sigma38	x	CRP	b0007	x	x	x	x
+x	x	x	x	x	gn8;gn9;gn10;gn11	x	x	x	x	sigma38	x		b0008;b0009;b0010;b0011	x	x	x	x
+x	x	x	x	x	gn12;gn13;gn14	x	x	x	x	sigma32	x		b0012;b0013;b0014	x	x	x	x
+x	x	x	x	x	gn14	x	x	x	x	sigma70	x		b0014	x	x	x	x
+x	x	x	x	x	gn15;gn16	x	x	x	x	sigma24	x		b0015	x	x	x	x
+x	x	x	x	x	gn41;gn42;gn43	x	x	x	x	sigma24	x		b0041;b0042;b0043	x	x	x	x

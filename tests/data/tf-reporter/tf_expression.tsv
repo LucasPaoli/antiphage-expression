@@ -1,0 +1,145 @@
+island	TF	TF_locus_tag	comparison	medium	log2_FC	padj
+BW25113	AlpA	BW25113-contig_1_3564	Exponential	LB_20_C	-0.16	0.036
+BW25113	AlpA	BW25113-contig_1_3564	Exponential	LB_NaCl	0.48	0.4
+BW25113	AlpA	BW25113-contig_1_3564	Exponential	LB_pH_5_25	-0.63	0.0095
+BW25113	AlpA	BW25113-contig_1_3564	Exponential	LB_pH_8_75	-0.19	0.0022
+BW25113	AlpA	BW25113-contig_1_3564	Exponential	M9_glucose	1.15	0.0036
+BW25113	AlpA	BW25113-contig_1_3564	Overnight	LB_20_C	0.28	0.16
+BW25113	AlpA	BW25113-contig_1_3564	Overnight	LB_NaCl	-1.07	0.25
+BW25113	AlpA	BW25113-contig_1_3564	Overnight	LB_pH_5_25	0.21	0.11
+BW25113	AlpA	BW25113-contig_1_3564	Overnight	LB_pH_8_75	0.58	0.04
+BW25113	AlpA	BW25113-contig_1_3564	Overnight	M9_glucose	-0.22	0.028
+BW25113	AlpA	BW25113-contig_1_3564	Overnight vs exponential	LB_20_C	-0.44	0.072
+BW25113	AlpA	BW25113-contig_1_3564	Overnight vs exponential	LB_37_C	0.87	0.15
+BW25113	AlpA	BW25113-contig_1_3564	Overnight vs exponential	LB_NaCl	0.29	0.27
+BW25113	AlpA	BW25113-contig_1_3564	Overnight vs exponential	LB_pH_5_25	-0.8	0.053
+BW25113	AlpA	BW25113-contig_1_3564	Overnight vs exponential	LB_pH_8_75	-0.96	1.4e-4
+BW25113	AlpA	BW25113-contig_1_3564	Overnight vs exponential	M9_glucose	-0.06	1.5e-4
+BW25113	YfjR	BW25113-contig_1_3573	Exponential	LB_20_C	-1.54	0.92
+BW25113	YfjR	BW25113-contig_1_3573	Exponential	LB_NaCl	0.69	0.013
+BW25113	YfjR	BW25113-contig_1_3573	Exponential	LB_pH_5_25	1.24	0.27
+BW25113	YfjR	BW25113-contig_1_3573	Exponential	LB_pH_8_75	1.01	0.3
+BW25113	YfjR	BW25113-contig_1_3573	Exponential	M9_glucose	-0.44	0.22
+BW25113	YfjR	BW25113-contig_1_3573	Overnight	LB_20_C	0.26	0.03
+BW25113	YfjR	BW25113-contig_1_3573	Overnight	LB_NaCl	1.76	0.0044
+BW25113	YfjR	BW25113-contig_1_3573	Overnight	LB_pH_5_25	1.57	0.11
+BW25113	YfjR	BW25113-contig_1_3573	Overnight	LB_pH_8_75	1.36	0.042
+BW25113	YfjR	BW25113-contig_1_3573	Overnight	M9_glucose	0.24	0.42
+BW25113	YfjR	BW25113-contig_1_3573	Overnight vs exponential	LB_20_C	-0.96	0.0097
+BW25113	YfjR	BW25113-contig_1_3573	Overnight vs exponential	LB_37_C	-1.53	0.079
+BW25113	YfjR	BW25113-contig_1_3573	Overnight vs exponential	LB_NaCl	0.19	0.015
+BW25113	YfjR	BW25113-contig_1_3573	Overnight vs exponential	LB_pH_5_25	0.74	0.81
+BW25113	YfjR	BW25113-contig_1_3573	Overnight vs exponential	LB_pH_8_75	0.83	0.12
+BW25113	YfjR	BW25113-contig_1_3573	Overnight vs exponential	M9_glucose	-0.06	0.97
+ECOR-46	AgrB	ECOR-46-contig_2_426	Exponential	LB_20_C	-1.4	0.83
+ECOR-46	AgrB	ECOR-46-contig_2_426	Exponential	LB_NaCl	0.12	0.77
+ECOR-46	AgrB	ECOR-46-contig_2_426	Exponential	LB_pH_5_25	-1.85	0.031
+ECOR-46	AgrB	ECOR-46-contig_2_426	Exponential	LB_pH_8_75	-1.57	0.36
+ECOR-46	AgrB	ECOR-46-contig_2_426	Exponential	M9_glucose	-0.71	0.0075
+ECOR-46	AgrB	ECOR-46-contig_2_426	Overnight	LB_20_C	0.05	0.92
+ECOR-46	AgrB	ECOR-46-contig_2_426	Overnight	LB_NaCl	0.34	0.96
+ECOR-46	AgrB	ECOR-46-contig_2_426	Overnight	LB_pH_5_25	-0.2	0.63
+ECOR-46	AgrB	ECOR-46-contig_2_426	Overnight	LB_pH_8_75	-1.55	0.37
+ECOR-46	AgrB	ECOR-46-contig_2_426	Overnight	M9_glucose	0.34	0.61
+ECOR-46	AgrB	ECOR-46-contig_2_426	Overnight vs exponential	LB_20_C	1.09	0.42
+ECOR-46	AgrB	ECOR-46-contig_2_426	Overnight vs exponential	LB_37_C	1.51	0.014
+ECOR-46	AgrB	ECOR-46-contig_2_426	Overnight vs exponential	LB_NaCl	-1.11	5.8e-6
+ECOR-46	AgrB	ECOR-46-contig_2_426	Overnight vs exponential	LB_pH_5_25	1.49	0.059
+ECOR-46	AgrB	ECOR-46-contig_2_426	Overnight vs exponential	LB_pH_8_75	0.18	0.65
+ECOR-46	AgrB	ECOR-46-contig_2_426	Overnight vs exponential	M9_glucose	1.26	0.044
+ECOR-46	AlpA	ECOR-46-contig_2_416	Exponential	LB_20_C	-0.26	0.013
+ECOR-46	AlpA	ECOR-46-contig_2_416	Exponential	LB_NaCl	-1.07	0.035
+ECOR-46	AlpA	ECOR-46-contig_2_416	Exponential	LB_pH_5_25	-1.96	0.0016
+ECOR-46	AlpA	ECOR-46-contig_2_416	Exponential	LB_pH_8_75	1.54	0.28
+ECOR-46	AlpA	ECOR-46-contig_2_416	Exponential	M9_glucose	-2.28	0.028
+ECOR-46	AlpA	ECOR-46-contig_2_416	Overnight	LB_20_C	0.65	0.084
+ECOR-46	AlpA	ECOR-46-contig_2_416	Overnight	LB_NaCl	-0.72	1.8e-6
+ECOR-46	AlpA	ECOR-46-contig_2_416	Overnight	LB_pH_5_25	-0.83	0.094
+ECOR-46	AlpA	ECOR-46-contig_2_416	Overnight	LB_pH_8_75	0.26	0.97
+ECOR-46	AlpA	ECOR-46-contig_2_416	Overnight	M9_glucose	-2.13	0.025
+ECOR-46	AlpA	ECOR-46-contig_2_416	Overnight vs exponential	LB_20_C	0.02	0.0055
+ECOR-46	AlpA	ECOR-46-contig_2_416	Overnight vs exponential	LB_37_C	0.68	0.55
+ECOR-46	AlpA	ECOR-46-contig_2_416	Overnight vs exponential	LB_NaCl	0.46	0.53
+ECOR-46	AlpA	ECOR-46-contig_2_416	Overnight vs exponential	LB_pH_5_25	-0.05	0.16
+ECOR-46	AlpA	ECOR-46-contig_2_416	Overnight vs exponential	LB_pH_8_75	0.04	0.0089
+ECOR-46	AlpA	ECOR-46-contig_2_416	Overnight vs exponential	M9_glucose	0.2	0.008
+ECOR-49	AbiEi	ECOR-49-contig_2_1519	Exponential	LB_20_C	0.91	0.25
+ECOR-49	AbiEi	ECOR-49-contig_2_1519	Exponential	LB_NaCl	-1.03	0.33
+ECOR-49	AbiEi	ECOR-49-contig_2_1519	Exponential	LB_pH_5_25	0.27	0.0054
+ECOR-49	AbiEi	ECOR-49-contig_2_1519	Exponential	LB_pH_8_75	0.56	4.5e-4
+ECOR-49	AbiEi	ECOR-49-contig_2_1519	Exponential	M9_glucose	-1.61	0.58
+ECOR-49	AbiEi	ECOR-49-contig_2_1519	Overnight	LB_20_C	1.78	0.0056
+ECOR-49	AbiEi	ECOR-49-contig_2_1519	Overnight	LB_NaCl	0.49	0.037
+ECOR-49	AbiEi	ECOR-49-contig_2_1519	Overnight	LB_pH_5_25	-1.12	0.69
+ECOR-49	AbiEi	ECOR-49-contig_2_1519	Overnight	LB_pH_8_75	0.77	5.9e-4
+ECOR-49	AbiEi	ECOR-49-contig_2_1519	Overnight	M9_glucose	-0.22	0.33
+ECOR-49	AbiEi	ECOR-49-contig_2_1519	Overnight vs exponential	LB_20_C	-2.03	0.15
+ECOR-49	AbiEi	ECOR-49-contig_2_1519	Overnight vs exponential	LB_37_C	1.55	2.3e-4
+ECOR-49	AbiEi	ECOR-49-contig_2_1519	Overnight vs exponential	LB_NaCl	-0.99	0.13
+ECOR-49	AbiEi	ECOR-49-contig_2_1519	Overnight vs exponential	LB_pH_5_25	-1.03	0.14
+ECOR-49	AbiEi	ECOR-49-contig_2_1519	Overnight vs exponential	LB_pH_8_75	0.12	0.011
+ECOR-49	AbiEi	ECOR-49-contig_2_1519	Overnight vs exponential	M9_glucose	-0.45	0.012
+ECOR-49	LysR	ECOR-49-contig_2_1521	Exponential	LB_20_C	-0.87	0.069
+ECOR-49	LysR	ECOR-49-contig_2_1521	Exponential	LB_NaCl	0.8	0.06
+ECOR-49	LysR	ECOR-49-contig_2_1521	Exponential	LB_pH_5_25	0.1	0.9
+ECOR-49	LysR	ECOR-49-contig_2_1521	Exponential	LB_pH_8_75	-2.37	0.032
+ECOR-49	LysR	ECOR-49-contig_2_1521	Exponential	M9_glucose	0.66	0.021
+ECOR-49	LysR	ECOR-49-contig_2_1521	Overnight	LB_20_C	2.16	0.81
+ECOR-49	LysR	ECOR-49-contig_2_1521	Overnight	LB_NaCl	0.75	0.012
+ECOR-49	LysR	ECOR-49-contig_2_1521	Overnight	LB_pH_5_25	-0.52	4.8e-6
+ECOR-49	LysR	ECOR-49-contig_2_1521	Overnight	LB_pH_8_75	0.72	0.0023
+ECOR-49	LysR	ECOR-49-contig_2_1521	Overnight	M9_glucose	-0.84	0.014
+ECOR-49	LysR	ECOR-49-contig_2_1521	Overnight vs exponential	LB_20_C	1.62	0.14
+ECOR-49	LysR	ECOR-49-contig_2_1521	Overnight vs exponential	LB_37_C	-0.19	1.7e-6
+ECOR-49	LysR	ECOR-49-contig_2_1521	Overnight vs exponential	LB_NaCl	-1.28	0.87
+ECOR-49	LysR	ECOR-49-contig_2_1521	Overnight vs exponential	LB_pH_5_25	1.28	4.1e-5
+ECOR-49	LysR	ECOR-49-contig_2_1521	Overnight vs exponential	LB_pH_8_75	-1.58	0.15
+ECOR-49	LysR	ECOR-49-contig_2_1521	Overnight vs exponential	M9_glucose	2.48	6.2e-5
+LM33	CopG	LM33-contig_2_1672	Exponential	LB_20_C	-1.04	0.7
+LM33	CopG	LM33-contig_2_1672	Exponential	LB_NaCl	0.14	2.3e-4
+LM33	CopG	LM33-contig_2_1672	Exponential	LB_pH_5_25	0.96	0.055
+LM33	CopG	LM33-contig_2_1672	Exponential	LB_pH_8_75	-2.06	0.62
+LM33	CopG	LM33-contig_2_1672	Exponential	M9_glucose	0.16	0.011
+LM33	CopG	LM33-contig_2_1672	Overnight	LB_20_C	-0.37	0.022
+LM33	CopG	LM33-contig_2_1672	Overnight	LB_NaCl	-0.51	0.48
+LM33	CopG	LM33-contig_2_1672	Overnight	LB_pH_5_25	0.73	0.098
+LM33	CopG	LM33-contig_2_1672	Overnight	LB_pH_8_75	0.86	0.69
+LM33	CopG	LM33-contig_2_1672	Overnight	M9_glucose	1.2	1.6e-5
+LM33	CopG	LM33-contig_2_1672	Overnight vs exponential	LB_20_C	-0.4	0.26
+LM33	CopG	LM33-contig_2_1672	Overnight vs exponential	LB_37_C	2.25	0.82
+LM33	CopG	LM33-contig_2_1672	Overnight vs exponential	LB_NaCl	1.17	4.6e-7
+LM33	CopG	LM33-contig_2_1672	Overnight vs exponential	LB_pH_5_25	1.19	1e-11
+LM33	CopG	LM33-contig_2_1672	Overnight vs exponential	LB_pH_8_75	-1.13	0.36
+LM33	CopG	LM33-contig_2_1672	Overnight vs exponential	M9_glucose	0.42	0.0019
+LM33	HTH1670	LM33-contig_2_1670	Exponential	LB_20_C	-2.8	0.36
+LM33	HTH1670	LM33-contig_2_1670	Exponential	LB_NaCl	-1.16	0.0015
+LM33	HTH1670	LM33-contig_2_1670	Exponential	LB_pH_5_25	-0.82	0.048
+LM33	HTH1670	LM33-contig_2_1670	Exponential	LB_pH_8_75	0.43	0.017
+LM33	HTH1670	LM33-contig_2_1670	Exponential	M9_glucose	-0.05	0.0065
+LM33	HTH1670	LM33-contig_2_1670	Overnight	LB_20_C	0.69	0.36
+LM33	HTH1670	LM33-contig_2_1670	Overnight	LB_NaCl	0.33	0.35
+LM33	HTH1670	LM33-contig_2_1670	Overnight	LB_pH_5_25	0.14	0.01
+LM33	HTH1670	LM33-contig_2_1670	Overnight	LB_pH_8_75	0.13	0.0013
+LM33	HTH1670	LM33-contig_2_1670	Overnight	M9_glucose	2.07	0.83
+LM33	HTH1670	LM33-contig_2_1670	Overnight vs exponential	LB_20_C	0.93	0.023
+LM33	HTH1670	LM33-contig_2_1670	Overnight vs exponential	LB_37_C	1.87	0.8
+LM33	HTH1670	LM33-contig_2_1670	Overnight vs exponential	LB_NaCl	-1.32	0.0016
+LM33	HTH1670	LM33-contig_2_1670	Overnight vs exponential	LB_pH_5_25	-2.07	0.11
+LM33	HTH1670	LM33-contig_2_1670	Overnight vs exponential	LB_pH_8_75	0.51	0.88
+LM33	HTH1670	LM33-contig_2_1670	Overnight vs exponential	M9_glucose	0.89	0.29
+NILS44	HTH	NILS44-contig_1_1515	Exponential	LB_20_C	0.71	0.65
+NILS44	HTH	NILS44-contig_1_1515	Exponential	LB_NaCl	-1.29	0.18
+NILS44	HTH	NILS44-contig_1_1515	Exponential	LB_pH_5_25	1.16	0.069
+NILS44	HTH	NILS44-contig_1_1515	Exponential	LB_pH_8_75	0.7	0.069
+NILS44	HTH	NILS44-contig_1_1515	Exponential	M9_glucose	-0.66	0.064
+NILS44	HTH	NILS44-contig_1_1515	Overnight	LB_20_C	2.86	0.2
+NILS44	HTH	NILS44-contig_1_1515	Overnight	LB_NaCl	-0.8	0.47
+NILS44	HTH	NILS44-contig_1_1515	Overnight	LB_pH_5_25	2.37	0.15
+NILS44	HTH	NILS44-contig_1_1515	Overnight	LB_pH_8_75	-1.16	0.017
+NILS44	HTH	NILS44-contig_1_1515	Overnight	M9_glucose	0.1	0.69
+NILS44	HTH	NILS44-contig_1_1515	Overnight vs exponential	LB_20_C	1.46	0.031
+NILS44	HTH	NILS44-contig_1_1515	Overnight vs exponential	LB_37_C	-2.01	0.94
+NILS44	HTH	NILS44-contig_1_1515	Overnight vs exponential	LB_NaCl	1.2	0.84
+NILS44	HTH	NILS44-contig_1_1515	Overnight vs exponential	LB_pH_5_25	0.86	0.94
+NILS44	HTH	NILS44-contig_1_1515	Overnight vs exponential	LB_pH_8_75	-1.01	0.0033
+NILS44	HTH	NILS44-contig_1_1515	Overnight vs exponential	M9_glucose	0.75	0.063

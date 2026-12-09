@@ -1,0 +1,65 @@
+##gff-version 3
+contig_1	Bakta	CDS	1000	1800	.	+	0	ID=S2_001;locus_tag=S2_001;product=protein 1%2C putative
+contig_1	Bakta	CDS	2000	2800	.	+	0	ID=S2_002;locus_tag=S2_002;product=protein 2%2C putative
+contig_1	Bakta	CDS	3000	3800	.	+	0	ID=S2_003;locus_tag=S2_003;product=protein 3%2C putative
+contig_1	Bakta	CDS	4000	4800	.	+	0	ID=S2_004;locus_tag=S2_004;product=HTH-type transcriptional regulator;gene=gn4
+contig_1	Bakta	CDS	5000	5800	.	-	0	ID=S2_005;locus_tag=S2_005;product=protein 5%2C putative
+contig_1	Bakta	CDS	6000	6800	.	-	0	ID=S2_006;locus_tag=S2_006;product=Response receiver domain-containing protein
+contig_1	Bakta	CDS	7000	7800	.	-	0	ID=S2_007;locus_tag=S2_007;product=protein 7%2C putative
+contig_1	Bakta	CDS	8000	8800	.	-	0	ID=S2_008;locus_tag=S2_008;product=protein 8%2C putative;gene=gn8
+contig_1	Bakta	CDS	9000	9800	.	+	0	ID=S2_009;locus_tag=S2_009;product=protein 9%2C putative
+contig_1	Bakta	CDS	10000	10800	.	+	0	ID=S2_010;locus_tag=S2_010;product=protein 10%2C putative
+contig_1	Bakta	CDS	11000	11800	.	+	0	ID=S2_011;locus_tag=S2_011;product=protein 11%2C putative
+contig_1	Bakta	CDS	12000	12800	.	+	0	ID=S2_012;locus_tag=S2_012;product=protein 12%2C putative;gene=gn12
+contig_1	Bakta	CDS	13000	13800	.	-	0	ID=S2_013;locus_tag=S2_013;product=protein 13%2C putative
+contig_1	Bakta	CDS	14000	14800	.	+	0	ID=S2_014;locus_tag=S2_014;product=protein 14%2C putative
+contig_1	Bakta	CDS	15000	15800	.	+	0	ID=S2_015;locus_tag=S2_015;product=protein 15%2C putative
+contig_1	Bakta	CDS	16000	16800	.	+	0	ID=S2_016;locus_tag=S2_016;product=protein 16%2C putative;gene=gn16
+contig_1	Bakta	CDS	17000	17800	.	+	0	ID=S2_017;locus_tag=S2_017;product=protein 17%2C putative
+contig_1	Bakta	CDS	18000	18800	.	+	0	ID=S2_018;locus_tag=S2_018;product=protein 18%2C putative
+contig_1	Bakta	CDS	19000	19800	.	-	0	ID=S2_019;locus_tag=S2_019;product=protein 19%2C putative
+contig_1	Bakta	CDS	20000	20800	.	-	0	ID=S2_020;locus_tag=S2_020;product=protein 20%2C putative;gene=gn20
+contig_1	Bakta	CDS	21000	21800	.	-	0	ID=S2_021;locus_tag=S2_021;product=protein 21%2C putative
+contig_1	Bakta	CDS	22000	22800	.	-	0	ID=S2_022;locus_tag=S2_022;product=protein 22%2C putative
+contig_1	Bakta	CDS	23000	23800	.	+	0	ID=S2_023;locus_tag=S2_023;product=protein 23%2C putative
+contig_1	Bakta	CDS	24000	24800	.	+	0	ID=S2_024;locus_tag=S2_024;product=protein 24%2C putative;gene=gn24
+contig_1	Bakta	CDS	25000	25800	.	+	0	ID=S2_025;locus_tag=S2_025;product=protein 25%2C putative
+contig_1	Bakta	CDS	26000	26800	.	+	0	ID=S2_026;locus_tag=S2_026;product=protein 26%2C putative
+contig_1	Bakta	CDS	27000	27800	.	-	0	ID=S2_027;locus_tag=S2_027;product=protein 27%2C putative
+contig_1	Bakta	CDS	28000	28800	.	-	0	ID=S2_028;locus_tag=S2_028;product=protein 28%2C putative;gene=gn28
+contig_1	Bakta	CDS	29000	29800	.	+	0	ID=S2_029;locus_tag=S2_029;product=protein 29%2C putative
+contig_1	Bakta	CDS	30000	30800	.	+	0	ID=S2_030;locus_tag=S2_030;product=protein 30%2C putative
+contig_1	Bakta	CDS	31000	31800	.	+	0	ID=S2_031;locus_tag=S2_031;product=protein 31%2C putative
+contig_1	Bakta	CDS	32000	32800	.	+	0	ID=S2_032;locus_tag=S2_032;product=protein 32%2C putative;gene=gn32
+contig_1	Bakta	CDS	33000	33800	.	+	0	ID=S2_033;locus_tag=S2_033;product=protein 33%2C putative
+contig_1	Bakta	CDS	34000	34800	.	-	0	ID=S2_034;locus_tag=S2_034;product=protein 34%2C putative
+contig_1	Bakta	CDS	35000	35800	.	+	0	ID=S2_035;locus_tag=S2_035;product=protein 35%2C putative
+contig_1	Bakta	CDS	36000	36800	.	+	0	ID=S2_036;locus_tag=S2_036;product=protein 36%2C putative;gene=gn36
+contig_1	Bakta	CDS	37000	37800	.	+	0	ID=S2_037;locus_tag=S2_037;product=protein 37%2C putative
+contig_1	Bakta	CDS	38000	38800	.	+	0	ID=S2_038;locus_tag=S2_038;product=protein 38%2C putative
+contig_1	Bakta	CDS	39000	39800	.	+	0	ID=S2_039;locus_tag=S2_039;product=protein 39%2C putative
+contig_1	Bakta	CDS	40000	40800	.	+	0	ID=S2_040;locus_tag=S2_040;product=protein 40%2C putative;gene=gn40
+contig_1	Bakta	CDS	41000	41800	.	-	0	ID=S2_041;locus_tag=S2_041;product=protein 41%2C putative
+contig_1	Bakta	CDS	42000	42800	.	-	0	ID=S2_042;locus_tag=S2_042;product=LysR family transcriptional regulator
+contig_1	Bakta	CDS	43000	43800	.	-	0	ID=S2_043;locus_tag=S2_043;product=protein 43%2C putative
+contig_1	Bakta	CDS	44000	44800	.	+	0	ID=S2_044;locus_tag=S2_044;product=dihydroxyacetone kinase operon transcriptional regulator;gene=dhaR
+contig_1	Bakta	CDS	45000	45800	.	+	0	ID=S2_045;locus_tag=S2_045;product=dihydroxyacetone kinase subunit K;gene=dhaK
+contig_1	Bakta	CDS	46000	46800	.	+	0	ID=S2_046;locus_tag=S2_046;product=protein 46%2C putative
+contig_1	Bakta	CDS	47000	47800	.	-	0	ID=S2_047;locus_tag=S2_047;product=protein 47%2C putative
+contig_1	Bakta	CDS	48000	48800	.	-	0	ID=S2_048;locus_tag=S2_048;product=protein 48%2C putative;gene=gn48
+contig_1	Bakta	CDS	49000	49800	.	-	0	ID=S2_049;locus_tag=S2_049;product=protein 49%2C putative
+contig_1	Bakta	CDS	50000	50800	.	+	0	ID=S2_050;locus_tag=S2_050;product=protein 50%2C putative
+contig_1	Bakta	CDS	51000	51800	.	+	0	ID=S2_051;locus_tag=S2_051;product=protein 51%2C putative
+contig_1	Bakta	CDS	52000	52800	.	+	0	ID=S2_052;locus_tag=S2_052;product=protein 52%2C putative;gene=gn52
+contig_1	Bakta	CDS	53000	53800	.	+	0	ID=S2_053;locus_tag=S2_053;product=protein 53%2C putative
+contig_1	Bakta	CDS	54000	54800	.	+	0	ID=S2_054;locus_tag=S2_054;product=protein 54%2C putative
+contig_1	Bakta	CDS	55000	55800	.	-	0	ID=S2_055;locus_tag=S2_055;product=protein 55%2C putative
+contig_1	Bakta	CDS	56000	56800	.	-	0	ID=S2_056;locus_tag=S2_056;product=protein 56%2C putative;gene=gn56
+contig_1	Bakta	CDS	57000	57800	.	+	0	ID=S2_057;locus_tag=S2_057;product=protein 57%2C putative
+contig_1	Bakta	CDS	58000	58800	.	+	0	ID=S2_058;locus_tag=S2_058;product=protein 58%2C putative
+contig_1	Bakta	CDS	59000	59800	.	+	0	ID=S2_059;locus_tag=S2_059;product=protein 59%2C putative
+contig_1	Bakta	CDS	60000	60800	.	+	0	ID=S2_060;locus_tag=S2_060;product=protein 60%2C putative;gene=gn60
+contig_1	Bakta	CDS	4100	4300	.	-	0	ID=S2_IS;locus_tag=S2_IS;product=transposase
+##FASTA
+>contig_1
+ACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGT

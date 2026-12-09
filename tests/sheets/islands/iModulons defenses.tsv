@@ -1,0 +1,26 @@
+reference	Chr	Geneid	defense_type	defense_subtype	defense_system	defense_genes_count	defense_annotation	in_expression_data	imodulons_gene_Id	gene_name	system_localization	element
+ecoli	chr	b0020	RM	RM_I	ecoli_sysB	4	RM__mock	TRUE	b0020		chromosome	
+ecoli	chr	b0021	RM	RM_I	ecoli_sysB	4	RM__mock	TRUE	b0021		chromosome	
+ecoli	chr	b0022	RM	RM_I	ecoli_sysB	4	RM__mock	TRUE	b0022		chromosome	
+ecoli	chr	b0023	RM	RM_I	ecoli_sysB	4	RM__mock	TRUE	b0023		chromosome	
+ecoli	chr	b0030	Cas	Cas_I	ecoli_sysA	3	Cas__mock	TRUE	b0030		chromosome	
+ecoli	chr	b0031	Cas	Cas_I	ecoli_sysA	3	Cas__mock	TRUE	b0031		chromosome	
+ecoli	chr	b0032	Cas	Cas_I	ecoli_sysA	3	Cas__mock	TRUE	b0032		chromosome	
+ecoli	chr	b0040	Gabija	Gabija_I	ecoli_sysD	2	Gabija__mock	TRUE	b0040		chromosome	
+ecoli	chr	b0041	Gabija	Gabija_I	ecoli_sysD	2	Gabija__mock	TRUE	b0041		chromosome	
+ecoli	chr	b0050	Zorya	Zorya_I	ecoli_sysC	4	Zorya__mock	TRUE	b0050		chromosome	
+ecoli	chr	b0051	Zorya	Zorya_I	ecoli_sysC	4	Zorya__mock	TRUE	b0051		chromosome	
+ecoli	chr	b0052	Zorya	Zorya_I	ecoli_sysC	4	Zorya__mock	TRUE	b0052		chromosome	
+ecoli	chr	b0140	Zorya	Zorya_I	ecoli_sysC	4	Zorya__mock	TRUE	b0140		chromosome	
+paeruginosa	chr	PA0020	RM	RM_I	paeruginosa_sysB	4	RM__mock	TRUE	PA0020		chromosome	
+paeruginosa	chr	PA0021	RM	RM_I	paeruginosa_sysB	4	RM__mock	TRUE	PA0021		chromosome	
+paeruginosa	chr	PA0022	RM	RM_I	paeruginosa_sysB	4	RM__mock	TRUE	PA0022		chromosome	
+paeruginosa	chr	PA0023	RM	RM_I	paeruginosa_sysB	4	RM__mock	TRUE	PA0023		chromosome	
+paeruginosa	chr	PA0030	Cas	Cas_I	paeruginosa_sysA	3	Cas__mock	TRUE	PA0030		chromosome	
+paeruginosa	chr	PA0031	Cas	Cas_I	paeruginosa_sysA	3	Cas__mock	TRUE	PA0031		chromosome	
+paeruginosa	chr	PA0032	Cas	Cas_I	paeruginosa_sysA	3	Cas__mock	TRUE	PA0032		chromosome	
+paeruginosa	chr	PA0040	Gabija	Gabija_I	paeruginosa_sysD	2	Gabija__mock	TRUE	PA0040		chromosome	
+paeruginosa	chr	PA0041	Gabija	Gabija_I	paeruginosa_sysD	2	Gabija__mock	TRUE	PA0041		chromosome	
+paeruginosa	chr	PA0050	Zorya	Zorya_I	paeruginosa_sysC	3	Zorya__mock	TRUE	PA0050		chromosome	
+paeruginosa	chr	PA0051	Zorya	Zorya_I	paeruginosa_sysC	3	Zorya__mock	TRUE	PA0051		chromosome	
+paeruginosa	chr	PA0052	Zorya	Zorya_I	paeruginosa_sysC	3	Zorya__mock	TRUE	PA0052		chromosome	

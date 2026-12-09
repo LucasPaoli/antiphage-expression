@@ -1,0 +1,21 @@
+context	reference	window	Geneid	gene_name	product	distance_bp	sheet_note	tf	indirect	flagged	dedicated_targets	candidate	kind	reason
+Island	ecoli	ecoli_I1	b0025	NA	XRE family transcriptional regulator	4100	NA	TRUE	FALSE	FALSE	NA	TRUE	TF	transcription factor
+Island	ecoli	ecoli_I1	b0026	dhaR	dihydroxyacetone kinase operon transcriptional regulator	3100	NA	TRUE	FALSE	FALSE	dhaK	FALSE	NA	TF of a dedicated operon in the window: dhaK
+Island	ecoli	ecoli_I1	b0035	hthR	HTH-type transcriptional regulator	0	NA	TRUE	FALSE	FALSE	NA	TRUE	TF	transcription factor
+Island	ecoli	ecoli_I1	b0045	NA	LysR family transcriptional regulator	3100	NA	TRUE	FALSE	FALSE	NA	TRUE	TF	transcription factor
+Island	paeruginosa	paeruginosa_I1	PA0025	NA	XRE family transcriptional regulator	4100	NA	TRUE	FALSE	FALSE	NA	TRUE	TF	transcription factor
+Island	paeruginosa	paeruginosa_I1	PA0026	dhaR	dihydroxyacetone kinase operon transcriptional regulator	3100	NA	TRUE	FALSE	FALSE	dhaK	FALSE	NA	TF of a dedicated operon in the window: dhaK
+Island	paeruginosa	paeruginosa_I1	PA0035	hthR	HTH-type transcriptional regulator	0	NA	TRUE	FALSE	FALSE	NA	TRUE	TF	transcription factor
+Island	paeruginosa	paeruginosa_I1	PA0045	NA	LysR family transcriptional regulator	3100	NA	TRUE	FALSE	FALSE	NA	TRUE	TF	transcription factor
+Lone system	ecoli	ecoli_sysB	b0025	NA	XRE family transcriptional regulator	1100	NA	TRUE	FALSE	FALSE	NA	TRUE	TF	transcription factor
+Lone system	ecoli	ecoli_sysB	b0026	dhaR	dihydroxyacetone kinase operon transcriptional regulator	2100	NA	TRUE	FALSE	FALSE	dhaK	FALSE	NA	TF of a dedicated operon in the window: dhaK
+Lone system	ecoli	ecoli_sysC	b0045	NA	LysR family transcriptional regulator	4100	NA	TRUE	FALSE	FALSE	NA	TRUE	TF	transcription factor
+Lone system	ecoli	ecoli_sysC	b0055	lrpA	transcriptional regulator (Lrp/AsnC family)	2100	NA	TRUE	FALSE	FALSE	NA	TRUE	TF	transcription factor
+Lone system	ecoli	ecoli_sysC	b0056	lrpB	transcriptional regulator (Lrp/AsnC family)	3100	NA	TRUE	FALSE	FALSE	NA	TRUE	TF	transcription factor
+Lone system	ecoli	ecoli_sysC	b0060	NA	hypothetical	7100	candidate_regulator	FALSE	FALSE	TRUE	NA	FALSE	NA	flagged in the Sheet, no TF family or domain in the product
+Lone system	ecoli	ecoli_sysC	b0061	NA	hypothetical	8100	candidate_regulator	FALSE	FALSE	TRUE	NA	FALSE	NA	flagged in the Sheet, no TF family or domain in the product
+Lone system	paeruginosa	paeruginosa_sysB	PA0025	NA	XRE family transcriptional regulator	1100	NA	TRUE	FALSE	FALSE	NA	TRUE	TF	transcription factor
+Lone system	paeruginosa	paeruginosa_sysB	PA0026	dhaR	dihydroxyacetone kinase operon transcriptional regulator	2100	NA	TRUE	FALSE	FALSE	dhaK	FALSE	NA	TF of a dedicated operon in the window: dhaK
+Lone system	paeruginosa	paeruginosa_sysC	PA0045	NA	LysR family transcriptional regulator	4100	NA	TRUE	FALSE	FALSE	NA	TRUE	TF	transcription factor
+Lone system	paeruginosa	paeruginosa_sysC	PA0060	NA	hypothetical	7100	candidate_regulator	FALSE	FALSE	TRUE	NA	FALSE	NA	flagged in the Sheet, no TF family or domain in the product
+Lone system	paeruginosa	paeruginosa_sysC	PA0061	NA	hypothetical	8100	candidate_regulator	FALSE	FALSE	TRUE	NA	FALSE	NA	flagged in the Sheet, no TF family or domain in the product

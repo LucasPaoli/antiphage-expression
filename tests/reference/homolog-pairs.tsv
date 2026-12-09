@@ -1,0 +1,145 @@
+relationship	samples	defense_system_1	defense_system_2	corr	n_conditions	method	adjustment	reference_1	defense_type_1	defense_subtype_1	reference_2	defense_type_2	defense_subtype_2	identity
+Different types	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_Gabija_3	-0.0569478197573665	12	pearson	raw	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	Gabija	Gabija	NA
+Different types	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_Gabija_3	-0.0769230769230769	12	spearman	raw	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	Gabija	Gabija	NA
+Different types	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_Gabija_3	0.055944055944056	12	spearman	AT adjusted	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	Gabija	Gabija	NA
+Different types	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_Gabija_3	0.144920107484572	12	pearson	AT adjusted	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	Gabija	Gabija	NA
+Different types	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_Lamassu-Fam_5	0.013986013986014	12	spearman	AT adjusted	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	Lamassu	Lamassu-Fam	NA
+Different types	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_Lamassu-Fam_5	0.130019587513319	12	pearson	AT adjusted	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	Lamassu	Lamassu-Fam	NA
+Different types	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_Lamassu-Fam_5	0.195406831575685	12	pearson	raw	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	Lamassu	Lamassu-Fam	NA
+Different types	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_Lamassu-Fam_5	0.265734265734266	12	spearman	raw	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	Lamassu	Lamassu-Fam	NA
+Different types	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_RM_Type_IV_2	-0.384615384615385	12	spearman	raw	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	RM	RM_Type_IV	NA
+Different types	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_RM_Type_IV_2	-0.41526347270897	12	pearson	raw	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	RM	RM_Type_IV	NA
+Different types	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_RM_Type_IV_2	-0.461538461538462	12	spearman	AT adjusted	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	RM	RM_Type_IV	NA
+Different types	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_RM_Type_IV_2	-0.526146478526567	12	pearson	AT adjusted	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	RM	RM_Type_IV	NA
+Different types	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_RM_Type_I_4	-0.0450430652856153	12	pearson	AT adjusted	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	RM	RM_Type_I	NA
+Different types	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_RM_Type_I_4	-0.0979020979020979	12	spearman	AT adjusted	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	RM	RM_Type_I	NA
+Different types	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_RM_Type_I_4	0.293706293706294	12	spearman	raw	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	RM	RM_Type_I	NA
+Different types	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_RM_Type_I_4	0.312224678200855	12	pearson	raw	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	RM	RM_Type_I	NA
+Different types	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_Zorya_TypeI_6	-0.181818181818182	12	spearman	raw	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	Zorya	Zorya_TypeI	NA
+Different types	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_Zorya_TypeI_6	-0.251367167820098	12	pearson	raw	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	Zorya	Zorya_TypeI	NA
+Different types	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_Zorya_TypeI_6	-0.301275475420725	12	pearson	AT adjusted	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	Zorya	Zorya_TypeI	NA
+Different types	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_Zorya_TypeI_6	-0.34965034965035	12	spearman	AT adjusted	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	Zorya	Zorya_TypeI	NA
+Different types	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_CAS_Class1-Subtype-I-E_1	-0.630208168433363	12	pearson	AT adjusted	BW25113	Gabija	Gabija	S2	Cas	CAS_Class1-Subtype-I-E	NA
+Different types	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_CAS_Class1-Subtype-I-E_1	-0.727272727272727	12	spearman	AT adjusted	BW25113	Gabija	Gabija	S2	Cas	CAS_Class1-Subtype-I-E	NA
+Different types	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_CAS_Class1-Subtype-I-E_1	0.363636363636364	12	spearman	raw	BW25113	Gabija	Gabija	S2	Cas	CAS_Class1-Subtype-I-E	NA
+Different types	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_CAS_Class1-Subtype-I-E_1	0.459691282725827	12	pearson	raw	BW25113	Gabija	Gabija	S2	Cas	CAS_Class1-Subtype-I-E	NA
+Different types	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_Lamassu-Fam_5	-0.122873867531372	12	pearson	raw	BW25113	Gabija	Gabija	S2	Lamassu	Lamassu-Fam	NA
+Different types	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_Lamassu-Fam_5	-0.272727272727273	12	spearman	raw	BW25113	Gabija	Gabija	S2	Lamassu	Lamassu-Fam	NA
+Different types	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_Lamassu-Fam_5	0.041958041958042	12	spearman	AT adjusted	BW25113	Gabija	Gabija	S2	Lamassu	Lamassu-Fam	NA
+Different types	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_Lamassu-Fam_5	0.183779031514068	12	pearson	AT adjusted	BW25113	Gabija	Gabija	S2	Lamassu	Lamassu-Fam	NA
+Different types	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_RM_Type_IV_2	-0.307692307692308	12	spearman	raw	BW25113	Gabija	Gabija	S2	RM	RM_Type_IV	NA
+Different types	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_RM_Type_IV_2	-0.320131851460352	12	pearson	raw	BW25113	Gabija	Gabija	S2	RM	RM_Type_IV	NA
+Different types	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_RM_Type_IV_2	0.230769230769231	12	spearman	AT adjusted	BW25113	Gabija	Gabija	S2	RM	RM_Type_IV	NA
+Different types	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_RM_Type_IV_2	0.25346334611964	12	pearson	AT adjusted	BW25113	Gabija	Gabija	S2	RM	RM_Type_IV	NA
+Different types	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_RM_Type_I_4	-0.0646489902697719	12	pearson	raw	BW25113	Gabija	Gabija	S2	RM	RM_Type_I	NA
+Different types	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_RM_Type_I_4	-0.180766059739922	12	pearson	AT adjusted	BW25113	Gabija	Gabija	S2	RM	RM_Type_I	NA
+Different types	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_RM_Type_I_4	-0.195804195804196	12	spearman	AT adjusted	BW25113	Gabija	Gabija	S2	RM	RM_Type_I	NA
+Different types	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_RM_Type_I_4	-0.202797202797203	12	spearman	raw	BW25113	Gabija	Gabija	S2	RM	RM_Type_I	NA
+Different types	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_Zorya_TypeI_6	-0.283714652738752	12	pearson	AT adjusted	BW25113	Gabija	Gabija	S2	Zorya	Zorya_TypeI	NA
+Different types	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_Zorya_TypeI_6	-0.286713286713287	12	spearman	AT adjusted	BW25113	Gabija	Gabija	S2	Zorya	Zorya_TypeI	NA
+Different types	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_Zorya_TypeI_6	-0.286713286713287	12	spearman	raw	BW25113	Gabija	Gabija	S2	Zorya	Zorya_TypeI	NA
+Different types	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_Zorya_TypeI_6	-0.407847666654016	12	pearson	raw	BW25113	Gabija	Gabija	S2	Zorya	Zorya_TypeI	NA
+Different types	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_CAS_Class1-Subtype-I-E_1	-0.020979020979021	12	spearman	raw	BW25113	Lamassu	Lamassu-Fam	S2	Cas	CAS_Class1-Subtype-I-E	NA
+Different types	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_CAS_Class1-Subtype-I-E_1	-0.0699300699300699	12	spearman	AT adjusted	BW25113	Lamassu	Lamassu-Fam	S2	Cas	CAS_Class1-Subtype-I-E	NA
+Different types	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_CAS_Class1-Subtype-I-E_1	-0.243695433235083	12	pearson	AT adjusted	BW25113	Lamassu	Lamassu-Fam	S2	Cas	CAS_Class1-Subtype-I-E	NA
+Different types	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_CAS_Class1-Subtype-I-E_1	0.103803485885412	12	pearson	raw	BW25113	Lamassu	Lamassu-Fam	S2	Cas	CAS_Class1-Subtype-I-E	NA
+Different types	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_Gabija_3	-0.0629370629370629	12	spearman	AT adjusted	BW25113	Lamassu	Lamassu-Fam	S2	Gabija	Gabija	NA
+Different types	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_Gabija_3	0.034965034965035	12	spearman	raw	BW25113	Lamassu	Lamassu-Fam	S2	Gabija	Gabija	NA
+Different types	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_Gabija_3	0.0737558297552508	12	pearson	raw	BW25113	Lamassu	Lamassu-Fam	S2	Gabija	Gabija	NA
+Different types	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_Gabija_3	0.212336952087405	12	pearson	AT adjusted	BW25113	Lamassu	Lamassu-Fam	S2	Gabija	Gabija	NA
+Different types	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_RM_Type_IV_2	-0.00699300699300699	12	spearman	raw	BW25113	Lamassu	Lamassu-Fam	S2	RM	RM_Type_IV	NA
+Different types	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_RM_Type_IV_2	-0.134272127186388	12	pearson	AT adjusted	BW25113	Lamassu	Lamassu-Fam	S2	RM	RM_Type_IV	NA
+Different types	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_RM_Type_IV_2	-0.258741258741259	12	spearman	AT adjusted	BW25113	Lamassu	Lamassu-Fam	S2	RM	RM_Type_IV	NA
+Different types	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_RM_Type_IV_2	0.0377051420630078	12	pearson	raw	BW25113	Lamassu	Lamassu-Fam	S2	RM	RM_Type_IV	NA
+Different types	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_RM_Type_I_4	-0.261781969507551	12	pearson	AT adjusted	BW25113	Lamassu	Lamassu-Fam	S2	RM	RM_Type_I	NA
+Different types	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_RM_Type_I_4	-0.440559440559441	12	spearman	AT adjusted	BW25113	Lamassu	Lamassu-Fam	S2	RM	RM_Type_I	NA
+Different types	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_RM_Type_I_4	0.0856691294500153	12	pearson	raw	BW25113	Lamassu	Lamassu-Fam	S2	RM	RM_Type_I	NA
+Different types	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_RM_Type_I_4	0.0909090909090909	12	spearman	raw	BW25113	Lamassu	Lamassu-Fam	S2	RM	RM_Type_I	NA
+Different types	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_Zorya_TypeI_6	-0.287615030824884	12	pearson	AT adjusted	BW25113	Lamassu	Lamassu-Fam	S2	Zorya	Zorya_TypeI	NA
+Different types	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_Zorya_TypeI_6	-0.290836953620286	12	pearson	raw	BW25113	Lamassu	Lamassu-Fam	S2	Zorya	Zorya_TypeI	NA
+Different types	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_Zorya_TypeI_6	-0.300699300699301	12	spearman	raw	BW25113	Lamassu	Lamassu-Fam	S2	Zorya	Zorya_TypeI	NA
+Different types	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_Zorya_TypeI_6	-0.426573426573427	12	spearman	AT adjusted	BW25113	Lamassu	Lamassu-Fam	S2	Zorya	Zorya_TypeI	NA
+Different types	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_CAS_Class1-Subtype-I-E_1	-0.253585199066044	12	pearson	raw	BW25113	RM	RM_Type_IV	S2	Cas	CAS_Class1-Subtype-I-E	NA
+Different types	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_CAS_Class1-Subtype-I-E_1	-0.314685314685315	12	spearman	raw	BW25113	RM	RM_Type_IV	S2	Cas	CAS_Class1-Subtype-I-E	NA
+Different types	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_CAS_Class1-Subtype-I-E_1	-0.36782100688229	12	pearson	AT adjusted	BW25113	RM	RM_Type_IV	S2	Cas	CAS_Class1-Subtype-I-E	NA
+Different types	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_CAS_Class1-Subtype-I-E_1	-0.370629370629371	12	spearman	AT adjusted	BW25113	RM	RM_Type_IV	S2	Cas	CAS_Class1-Subtype-I-E	NA
+Different types	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_Gabija_3	-0.175141008693872	12	pearson	AT adjusted	BW25113	RM	RM_Type_IV	S2	Gabija	Gabija	NA
+Different types	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_Gabija_3	-0.286713286713287	12	spearman	AT adjusted	BW25113	RM	RM_Type_IV	S2	Gabija	Gabija	NA
+Different types	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_Gabija_3	-0.321678321678322	12	spearman	raw	BW25113	RM	RM_Type_IV	S2	Gabija	Gabija	NA
+Different types	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_Gabija_3	-0.417230878614624	12	pearson	raw	BW25113	RM	RM_Type_IV	S2	Gabija	Gabija	NA
+Different types	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_Lamassu-Fam_5	-0.137218033984505	12	pearson	raw	BW25113	RM	RM_Type_IV	S2	Lamassu	Lamassu-Fam	NA
+Different types	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_Lamassu-Fam_5	0.00135106425871755	12	pearson	AT adjusted	BW25113	RM	RM_Type_IV	S2	Lamassu	Lamassu-Fam	NA
+Different types	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_Lamassu-Fam_5	0.027972027972028	12	spearman	raw	BW25113	RM	RM_Type_IV	S2	Lamassu	Lamassu-Fam	NA
+Different types	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_Lamassu-Fam_5	0.0629370629370629	12	spearman	AT adjusted	BW25113	RM	RM_Type_IV	S2	Lamassu	Lamassu-Fam	NA
+Different types	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_Zorya_TypeI_6	0.0909090909090909	12	spearman	raw	BW25113	RM	RM_Type_IV	S2	Zorya	Zorya_TypeI	NA
+Different types	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_Zorya_TypeI_6	0.218828974125835	12	pearson	raw	BW25113	RM	RM_Type_IV	S2	Zorya	Zorya_TypeI	NA
+Different types	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_Zorya_TypeI_6	0.440559440559441	12	spearman	AT adjusted	BW25113	RM	RM_Type_IV	S2	Zorya	Zorya_TypeI	NA
+Different types	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_Zorya_TypeI_6	0.534587375822747	12	pearson	AT adjusted	BW25113	RM	RM_Type_IV	S2	Zorya	Zorya_TypeI	NA
+Different types	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_CAS_Class1-Subtype-I-E_1	-0.587412587412588	12	spearman	raw	BW25113	RM	RM_Type_I	S2	Cas	CAS_Class1-Subtype-I-E	NA
+Different types	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_CAS_Class1-Subtype-I-E_1	-0.616960784266067	12	pearson	raw	BW25113	RM	RM_Type_I	S2	Cas	CAS_Class1-Subtype-I-E	NA
+Different types	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_CAS_Class1-Subtype-I-E_1	0.223776223776224	12	spearman	AT adjusted	BW25113	RM	RM_Type_I	S2	Cas	CAS_Class1-Subtype-I-E	NA
+Different types	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_CAS_Class1-Subtype-I-E_1	0.36742567640984	12	pearson	AT adjusted	BW25113	RM	RM_Type_I	S2	Cas	CAS_Class1-Subtype-I-E	NA
+Different types	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_Gabija_3	-0.153846153846154	12	spearman	raw	BW25113	RM	RM_Type_I	S2	Gabija	Gabija	NA
+Different types	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_Gabija_3	-0.16160090554781	12	pearson	raw	BW25113	RM	RM_Type_I	S2	Gabija	Gabija	NA
+Different types	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_Gabija_3	-0.181818181818182	12	spearman	AT adjusted	BW25113	RM	RM_Type_I	S2	Gabija	Gabija	NA
+Different types	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_Gabija_3	-0.266850143935351	12	pearson	AT adjusted	BW25113	RM	RM_Type_I	S2	Gabija	Gabija	NA
+Different types	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_Lamassu-Fam_5	-0.0121852697629226	12	pearson	raw	BW25113	RM	RM_Type_I	S2	Lamassu	Lamassu-Fam	NA
+Different types	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_Lamassu-Fam_5	-0.174825174825175	12	spearman	raw	BW25113	RM	RM_Type_I	S2	Lamassu	Lamassu-Fam	NA
+Different types	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_Lamassu-Fam_5	-0.382930141220632	12	pearson	AT adjusted	BW25113	RM	RM_Type_I	S2	Lamassu	Lamassu-Fam	NA
+Different types	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_Lamassu-Fam_5	-0.468531468531469	12	spearman	AT adjusted	BW25113	RM	RM_Type_I	S2	Lamassu	Lamassu-Fam	NA
+Different types	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_Zorya_TypeI_6	0.055944055944056	12	spearman	AT adjusted	BW25113	RM	RM_Type_I	S2	Zorya	Zorya_TypeI	NA
+Different types	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_Zorya_TypeI_6	0.134811987771926	12	pearson	AT adjusted	BW25113	RM	RM_Type_I	S2	Zorya	Zorya_TypeI	NA
+Different types	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_Zorya_TypeI_6	0.391752883584379	12	pearson	raw	BW25113	RM	RM_Type_I	S2	Zorya	Zorya_TypeI	NA
+Different types	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_Zorya_TypeI_6	0.524475524475525	12	spearman	raw	BW25113	RM	RM_Type_I	S2	Zorya	Zorya_TypeI	NA
+Different types	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_CAS_Class1-Subtype-I-E_1	0.249880421172843	12	pearson	raw	BW25113	Zorya	Zorya_TypeI	S2	Cas	CAS_Class1-Subtype-I-E	NA
+Different types	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_CAS_Class1-Subtype-I-E_1	0.272727272727273	12	spearman	raw	BW25113	Zorya	Zorya_TypeI	S2	Cas	CAS_Class1-Subtype-I-E	NA
+Different types	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_CAS_Class1-Subtype-I-E_1	0.608391608391608	12	spearman	AT adjusted	BW25113	Zorya	Zorya_TypeI	S2	Cas	CAS_Class1-Subtype-I-E	NA
+Different types	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_CAS_Class1-Subtype-I-E_1	0.683204250123725	12	pearson	AT adjusted	BW25113	Zorya	Zorya_TypeI	S2	Cas	CAS_Class1-Subtype-I-E	NA
+Different types	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_Gabija_3	-0.034965034965035	12	spearman	AT adjusted	BW25113	Zorya	Zorya_TypeI	S2	Gabija	Gabija	NA
+Different types	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_Gabija_3	0.117941779223868	12	pearson	AT adjusted	BW25113	Zorya	Zorya_TypeI	S2	Gabija	Gabija	NA
+Different types	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_Gabija_3	0.265734265734266	12	spearman	raw	BW25113	Zorya	Zorya_TypeI	S2	Gabija	Gabija	NA
+Different types	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_Gabija_3	0.526951213004775	12	pearson	raw	BW25113	Zorya	Zorya_TypeI	S2	Gabija	Gabija	NA
+Different types	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_Lamassu-Fam_5	-0.041958041958042	12	spearman	raw	BW25113	Zorya	Zorya_TypeI	S2	Lamassu	Lamassu-Fam	NA
+Different types	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_Lamassu-Fam_5	-0.0580390052051647	12	pearson	raw	BW25113	Zorya	Zorya_TypeI	S2	Lamassu	Lamassu-Fam	NA
+Different types	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_Lamassu-Fam_5	-0.299874687950264	12	pearson	AT adjusted	BW25113	Zorya	Zorya_TypeI	S2	Lamassu	Lamassu-Fam	NA
+Different types	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_Lamassu-Fam_5	-0.328671328671329	12	spearman	AT adjusted	BW25113	Zorya	Zorya_TypeI	S2	Lamassu	Lamassu-Fam	NA
+Different types	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_RM_Type_IV_2	-0.0769230769230769	12	spearman	raw	BW25113	Zorya	Zorya_TypeI	S2	RM	RM_Type_IV	NA
+Different types	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_RM_Type_IV_2	-0.118881118881119	12	spearman	AT adjusted	BW25113	Zorya	Zorya_TypeI	S2	RM	RM_Type_IV	NA
+Different types	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_RM_Type_IV_2	-0.200947055498439	12	pearson	AT adjusted	BW25113	Zorya	Zorya_TypeI	S2	RM	RM_Type_IV	NA
+Different types	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_RM_Type_IV_2	0.0599014661995063	12	pearson	raw	BW25113	Zorya	Zorya_TypeI	S2	RM	RM_Type_IV	NA
+Different types	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_RM_Type_I_4	-0.0973562737010251	12	pearson	raw	BW25113	Zorya	Zorya_TypeI	S2	RM	RM_Type_I	NA
+Different types	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_RM_Type_I_4	-0.188811188811189	12	spearman	raw	BW25113	Zorya	Zorya_TypeI	S2	RM	RM_Type_I	NA
+Different types	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_RM_Type_I_4	0.328671328671329	12	spearman	AT adjusted	BW25113	Zorya	Zorya_TypeI	S2	RM	RM_Type_I	NA
+Different types	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_RM_Type_I_4	0.45331994285457	12	pearson	AT adjusted	BW25113	Zorya	Zorya_TypeI	S2	RM	RM_Type_I	NA
+Same subtype	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_Lamassu-Fam_5	0.302473873767799	12	pearson	raw	BW25113	Lamassu	Lamassu-Fam	S2	Lamassu	Lamassu-Fam	NA
+Same subtype	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_Lamassu-Fam_5	0.461538461538462	12	spearman	raw	BW25113	Lamassu	Lamassu-Fam	S2	Lamassu	Lamassu-Fam	NA
+Same subtype	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_Lamassu-Fam_5	0.614383134430235	12	pearson	AT adjusted	BW25113	Lamassu	Lamassu-Fam	S2	Lamassu	Lamassu-Fam	NA
+Same subtype	conditions	BW25113-contig_1_Lamassu-Fam_5	S2-contig_1_Lamassu-Fam_5	0.699300699300699	12	spearman	AT adjusted	BW25113	Lamassu	Lamassu-Fam	S2	Lamassu	Lamassu-Fam	NA
+Same subtype	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_RM_Type_IV_2	-0.369876107559853	12	pearson	AT adjusted	BW25113	RM	RM_Type_IV	S2	RM	RM_Type_IV	NA
+Same subtype	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_RM_Type_IV_2	-0.405594405594406	12	spearman	AT adjusted	BW25113	RM	RM_Type_IV	S2	RM	RM_Type_IV	NA
+Same subtype	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_RM_Type_IV_2	0.181818181818182	12	spearman	raw	BW25113	RM	RM_Type_IV	S2	RM	RM_Type_IV	NA
+Same subtype	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_RM_Type_IV_2	0.296440024808036	12	pearson	raw	BW25113	RM	RM_Type_IV	S2	RM	RM_Type_IV	NA
+Same subtype	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_Zorya_TypeI_6	-0.195804195804196	12	spearman	raw	BW25113	Zorya	Zorya_TypeI	S2	Zorya	Zorya_TypeI	85
+Same subtype	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_Zorya_TypeI_6	-0.388872289450974	12	pearson	raw	BW25113	Zorya	Zorya_TypeI	S2	Zorya	Zorya_TypeI	85
+Same subtype	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_Zorya_TypeI_6	0.048951048951049	12	spearman	AT adjusted	BW25113	Zorya	Zorya_TypeI	S2	Zorya	Zorya_TypeI	85
+Same subtype	conditions	BW25113-contig_1_Zorya_TypeI_6	S2-contig_1_Zorya_TypeI_6	0.0558921500382821	12	pearson	AT adjusted	BW25113	Zorya	Zorya_TypeI	S2	Zorya	Zorya_TypeI	85
+Same type	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_RM_Type_I_4	0.102643823800483	12	pearson	AT adjusted	BW25113	RM	RM_Type_IV	S2	RM	RM_Type_I	NA
+Same type	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_RM_Type_I_4	0.125874125874126	12	spearman	AT adjusted	BW25113	RM	RM_Type_IV	S2	RM	RM_Type_I	NA
+Same type	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_RM_Type_I_4	0.447552447552448	12	spearman	raw	BW25113	RM	RM_Type_IV	S2	RM	RM_Type_I	NA
+Same type	conditions	BW25113-contig_1_RM_Type_IV_2	S2-contig_1_RM_Type_I_4	0.54015982739564	12	pearson	raw	BW25113	RM	RM_Type_IV	S2	RM	RM_Type_I	NA
+Same type	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_RM_Type_IV_2	-0.174825174825175	12	spearman	raw	BW25113	RM	RM_Type_I	S2	RM	RM_Type_IV	NA
+Same type	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_RM_Type_IV_2	-0.203604999828239	12	pearson	AT adjusted	BW25113	RM	RM_Type_I	S2	RM	RM_Type_IV	NA
+Same type	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_RM_Type_IV_2	-0.224417370758371	12	pearson	raw	BW25113	RM	RM_Type_I	S2	RM	RM_Type_IV	NA
+Same type	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_RM_Type_IV_2	0.041958041958042	12	spearman	AT adjusted	BW25113	RM	RM_Type_I	S2	RM	RM_Type_IV	NA
+Similar systems (> 90% identity)	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_CAS_Class1-Subtype-I-E_1	-0.000278312947356889	12	pearson	AT adjusted	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	Cas	CAS_Class1-Subtype-I-E	98
+Similar systems (> 90% identity)	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_CAS_Class1-Subtype-I-E_1	-0.174825174825175	12	spearman	AT adjusted	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	Cas	CAS_Class1-Subtype-I-E	98
+Similar systems (> 90% identity)	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_CAS_Class1-Subtype-I-E_1	-0.429283056951814	12	pearson	raw	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	Cas	CAS_Class1-Subtype-I-E	98
+Similar systems (> 90% identity)	conditions	BW25113-contig_1_CAS_Class1-Subtype-I-E_1	S2-contig_1_CAS_Class1-Subtype-I-E_1	-0.608391608391608	12	spearman	raw	BW25113	Cas	CAS_Class1-Subtype-I-E	S2	Cas	CAS_Class1-Subtype-I-E	98
+Similar systems (> 90% identity)	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_Gabija_3	-0.041958041958042	12	spearman	AT adjusted	BW25113	Gabija	Gabija	S2	Gabija	Gabija	99.2
+Similar systems (> 90% identity)	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_Gabija_3	-0.154040977603088	12	pearson	AT adjusted	BW25113	Gabija	Gabija	S2	Gabija	Gabija	99.2
+Similar systems (> 90% identity)	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_Gabija_3	-0.531468531468532	12	spearman	raw	BW25113	Gabija	Gabija	S2	Gabija	Gabija	99.2
+Similar systems (> 90% identity)	conditions	BW25113-contig_1_Gabija_3	S2-contig_1_Gabija_3	-0.649521695536026	12	pearson	raw	BW25113	Gabija	Gabija	S2	Gabija	Gabija	99.2
+Similar systems (> 90% identity)	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_RM_Type_I_4	0.0253411322331863	12	pearson	raw	BW25113	RM	RM_Type_I	S2	RM	RM_Type_I	96.5
+Similar systems (> 90% identity)	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_RM_Type_I_4	0.181818181818182	12	spearman	raw	BW25113	RM	RM_Type_I	S2	RM	RM_Type_I	96.5
+Similar systems (> 90% identity)	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_RM_Type_I_4	0.370629370629371	12	spearman	AT adjusted	BW25113	RM	RM_Type_I	S2	RM	RM_Type_I	96.5
+Similar systems (> 90% identity)	conditions	BW25113-contig_1_RM_Type_I_4	S2-contig_1_RM_Type_I_4	0.427648954553556	12	pearson	AT adjusted	BW25113	RM	RM_Type_I	S2	RM	RM_Type_I	96.5

@@ -1,0 +1,13 @@
+gene	start	end	length	strand	annotation_conjscan	annotation_description
+contig_1|provirus_28001_39900_1	1	900	900	1	NA	Phage tail fiber
+contig_1|provirus_28001_39900_2	1001	1900	900	1	NA	NA
+contig_1|provirus_28001_39900_3	2001	2900	900	1	NA	NA
+contig_1|provirus_28001_39900_4	3001	3900	900	1	NA	NA
+contig_1|provirus_28001_39900_5	4001	4900	900	1	NA	NA
+contig_1|provirus_28001_39900_6	5001	5900	900	1	NA	NA
+contig_1|provirus_28001_39900_7	6001	6900	900	1	NA	NA
+contig_1|provirus_28001_39900_8	7001	7900	900	1	NA	NA
+contig_1|provirus_28001_39900_9	8001	8900	900	1	NA	NA
+contig_1|provirus_28001_39900_10	9001	9900	900	1	NA	NA
+contig_1|provirus_28001_39900_11	10001	10900	900	1	NA	NA
+contig_1|provirus_28001_39900_12	11001	11900	900	1	NA	NA

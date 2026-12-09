@@ -1,0 +1,57 @@
+samples	method	panel	adjustment	group	n	statistic	value	p	shown
+conditions	pearson	a	AT adjusted	Per island	2	within minus elsewhere, median	-0.0299482495859412	NA	FALSE
+conditions	pearson	a	AT adjusted	Per locus	1	within minus elsewhere, median	-0.0299482495859412	NA	FALSE
+conditions	pearson	a	AT adjusted	Per strain	2	within minus elsewhere, median	-0.0299482495859412	NA	FALSE
+conditions	pearson	a	raw	Per island	2	within minus elsewhere, median	-0.0251021055056446	NA	FALSE
+conditions	pearson	a	raw	Per locus	1	within minus elsewhere, median	-0.0251021055056446	NA	FALSE
+conditions	pearson	a	raw	Per strain	2	within minus elsewhere, median	-0.0251021055056446	NA	FALSE
+conditions	pearson	c	AT adjusted	All regulator x system pairs vs Flanking genes (paired Wilcoxon)	19	system minus other, medians	-0.06468019750424	0.983946775433541	FALSE
+conditions	pearson	c	AT adjusted	All regulator x system pairs vs Random genes (paired Wilcoxon)	19	system minus other, medians	0.0287549234047777	0.174423511774839	FALSE
+conditions	pearson	c	AT adjusted	Island regulator x system pairs vs Random genes (paired Wilcoxon)	15	system minus other, medians	-0.0188474885694363	0.378674693023085	FALSE
+conditions	pearson	c	AT adjusted	Island regulators, median paired difference vs Random genes (Wilcoxon signed-rank)	5	system minus other, medians	0.00206548856374601	0.787406490666269	FALSE
+conditions	pearson	c	raw	All regulator x system pairs vs Flanking genes (paired Wilcoxon)	19	system minus other, medians	-0.0775376381195593	0.762792055812661	FALSE
+conditions	pearson	c	raw	All regulator x system pairs vs Random genes (paired Wilcoxon)	19	system minus other, medians	0.0032284435716607	0.146658145743074	FALSE
+conditions	pearson	c	raw	Island regulator x system pairs vs Random genes (paired Wilcoxon)	15	system minus other, medians	-0.0110953234470715	0.320255384944945	FALSE
+conditions	pearson	c	raw	Island regulators, median paired difference vs Random genes (Wilcoxon signed-rank)	5	system minus other, medians	-0.0216984915153433	0.787406490666269	FALSE
+conditions	spearman	a	AT adjusted	Per island	2	within minus elsewhere, median	-0.0624895804390107	NA	TRUE
+conditions	spearman	a	AT adjusted	Per locus	1	within minus elsewhere, median	-0.0624895804390107	NA	FALSE
+conditions	spearman	a	AT adjusted	Per strain	2	within minus elsewhere, median	-0.0624895804390107	NA	TRUE
+conditions	spearman	a	raw	Per island	2	within minus elsewhere, median	-0.0569046957488195	NA	FALSE
+conditions	spearman	a	raw	Per locus	1	within minus elsewhere, median	-0.0569046957488195	NA	FALSE
+conditions	spearman	a	raw	Per strain	2	within minus elsewhere, median	-0.0569046957488195	NA	FALSE
+conditions	spearman	c	AT adjusted	All regulator x system pairs vs Flanking genes (paired Wilcoxon)	19	system minus other, medians	-0.101861628230064	0.409391616351792	TRUE
+conditions	spearman	c	AT adjusted	All regulator x system pairs vs Random genes (paired Wilcoxon)	19	system minus other, medians	0.0361211447624335	0.262555750440031	TRUE
+conditions	spearman	c	AT adjusted	Island regulator x system pairs vs Random genes (paired Wilcoxon)	15	system minus other, medians	0.0195054181717145	0.477733720891573	TRUE
+conditions	spearman	c	AT adjusted	Island regulators, median paired difference vs Random genes (Wilcoxon signed-rank)	5	system minus other, medians	-0.0246179494303974	1	TRUE
+conditions	spearman	c	raw	All regulator x system pairs vs Flanking genes (paired Wilcoxon)	19	system minus other, medians	-0.080133370380661	0.559548925828013	FALSE
+conditions	spearman	c	raw	All regulator x system pairs vs Random genes (paired Wilcoxon)	19	system minus other, medians	0.0202278410669635	0.189818726942204	FALSE
+conditions	spearman	c	raw	Island regulator x system pairs vs Random genes (paired Wilcoxon)	15	system minus other, medians	0.0065851625451513	0.268066760405714	FALSE
+conditions	spearman	c	raw	Island regulators, median paired difference vs Random genes (Wilcoxon signed-rank)	5	system minus other, medians	-0.037454848569047	1	FALSE
+runs	pearson	a	AT adjusted	Per island	2	within minus elsewhere, median	-0.0363878426418361	NA	FALSE
+runs	pearson	a	AT adjusted	Per locus	1	within minus elsewhere, median	-0.0363878426418361	NA	FALSE
+runs	pearson	a	AT adjusted	Per strain	2	within minus elsewhere, median	-0.0363878426418361	NA	FALSE
+runs	pearson	a	raw	Per island	2	within minus elsewhere, median	-0.0240729359546806	NA	FALSE
+runs	pearson	a	raw	Per locus	1	within minus elsewhere, median	-0.0240729359546806	NA	FALSE
+runs	pearson	a	raw	Per strain	2	within minus elsewhere, median	-0.0240729359546806	NA	FALSE
+runs	pearson	c	AT adjusted	All regulator x system pairs vs Flanking genes (paired Wilcoxon)	19	system minus other, medians	-0.085446279065518	0.762792055812661	FALSE
+runs	pearson	c	AT adjusted	All regulator x system pairs vs Random genes (paired Wilcoxon)	19	system minus other, medians	0.0229097242182912	0.223865249875588	FALSE
+runs	pearson	c	AT adjusted	Island regulator x system pairs vs Random genes (paired Wilcoxon)	15	system minus other, medians	-0.0218437361993321	0.477733720891573	FALSE
+runs	pearson	c	AT adjusted	Island regulators, median paired difference vs Random genes (Wilcoxon signed-rank)	5	system minus other, medians	-0.00546632120672929	1	FALSE
+runs	pearson	c	raw	All regulator x system pairs vs Flanking genes (paired Wilcoxon)	19	system minus other, medians	-0.094863738881069	0.586944291976958	FALSE
+runs	pearson	c	raw	All regulator x system pairs vs Random genes (paired Wilcoxon)	19	system minus other, medians	0.0035848171619596	0.189818726942204	FALSE
+runs	pearson	c	raw	Island regulator x system pairs vs Random genes (paired Wilcoxon)	15	system minus other, medians	-0.00326877601014499	0.378674693023085	FALSE
+runs	pearson	c	raw	Island regulators, median paired difference vs Random genes (Wilcoxon signed-rank)	5	system minus other, medians	-0.0260544716791046	0.787406490666269	FALSE
+runs	spearman	a	AT adjusted	Per island	2	within minus elsewhere, median	-0.0468435308007501	NA	FALSE
+runs	spearman	a	AT adjusted	Per locus	1	within minus elsewhere, median	-0.0468435308007501	NA	FALSE
+runs	spearman	a	AT adjusted	Per strain	2	within minus elsewhere, median	-0.0468435308007501	NA	FALSE
+runs	spearman	a	raw	Per island	2	within minus elsewhere, median	-0.0339676366414337	NA	FALSE
+runs	spearman	a	raw	Per locus	1	within minus elsewhere, median	-0.0339676366414337	NA	FALSE
+runs	spearman	a	raw	Per strain	2	within minus elsewhere, median	-0.0339676366414337	NA	FALSE
+runs	spearman	c	AT adjusted	All regulator x system pairs vs Flanking genes (paired Wilcoxon)	19	system minus other, medians	-0.119355510799361	0.365227518501531	FALSE
+runs	spearman	c	AT adjusted	All regulator x system pairs vs Random genes (paired Wilcoxon)	19	system minus other, medians	0.010441697340093	0.28375258074658	FALSE
+runs	spearman	c	AT adjusted	Island regulator x system pairs vs Random genes (paired Wilcoxon)	15	system minus other, medians	-0.00208695048267248	0.477733720891573	FALSE
+runs	spearman	c	AT adjusted	Island regulators, median paired difference vs Random genes (Wilcoxon signed-rank)	5	system minus other, medians	-0.0270365997638725	1	FALSE
+runs	spearman	c	raw	All regulator x system pairs vs Flanking genes (paired Wilcoxon)	19	system minus other, medians	-0.086339329120077	0.365227518501531	FALSE
+runs	spearman	c	raw	All regulator x system pairs vs Random genes (paired Wilcoxon)	19	system minus other, medians	0.0184283630807698	0.28375258074658	FALSE
+runs	spearman	c	raw	Island regulator x system pairs vs Random genes (paired Wilcoxon)	15	system minus other, medians	-0.000875060768108893	0.378674693023085	FALSE
+runs	spearman	c	raw	Island regulators, median paired difference vs Random genes (Wilcoxon signed-rank)	5	system minus other, medians	-0.0304291964719772	0.787406490666269	FALSE

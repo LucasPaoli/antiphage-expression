@@ -1,0 +1,29 @@
+reference	Chr	genomad	island_name	Geneid	Strand	gene_type	defense_system	Product
+S1	contig_1	chromosome	S1_I1	S1_001	+	defense	S1_sysX	p
+S1	contig_1	chromosome	S1_I1	S1_002	+	defense	S1_sysX	p
+S1	contig_1	chromosome	S1_I1	S1_003	+	defense	S1_sysX	p
+S1	contig_1	chromosome	S1_I1	S1_004	+	embedded		p
+S1	contig_1	chromosome	S1_I1	S1_005	-	defense	S1_sysX	p
+S1	contig_1	chromosome	S1_I1	S1_006	-	embedded		p
+S1	contig_1	chromosome	S1_I1	S1_007	-	flanking		p
+S1	contig_1	chromosome	S1_I1	S1_008	-	flanking		p
+S1	contig_1	chromosome	S1_I1	S1_009	+	defense	S1_sysY	p
+S1	contig_1	chromosome	S1_I1	S1_010	+	defense	S1_sysY	p
+S1	contig_1	chromosome	S1_I1	S1_011	+	embedded		p
+S1	contig_1	chromosome	S1_I1	S1_012	+	defense	S1_sysZ	p
+S1	contig_1	chromosome	S1_I1	S1_013	-	flanking		p
+S1	contig_1	chromosome	S1_I1	S1_014	+	flanking		p
+S2	contig_1	chromosome	S2_I1	S2_001	+	defense	S2_sysX	p
+S2	contig_1	chromosome	S2_I1	S2_002	+	defense	S2_sysX	p
+S2	contig_1	chromosome	S2_I1	S2_003	+	defense	S2_sysX	p
+S2	contig_1	chromosome	S2_I1	S2_004	+	embedded		p
+S2	contig_1	chromosome	S2_I1	S2_005	-	defense	S2_sysX	p
+S2	contig_1	chromosome	S2_I1	S2_006	-	embedded		p
+S2	contig_1	chromosome	S2_I1	S2_007	-	flanking		p
+S2	contig_1	chromosome	S2_I1	S2_008	-	flanking		p
+S2	contig_1	chromosome	S2_I1	S2_009	+	defense	S2_sysY	p
+S2	contig_1	chromosome	S2_I1	S2_010	+	defense	S2_sysY	p
+S2	contig_1	chromosome	S2_I1	S2_011	+	embedded		p
+S2	contig_1	chromosome	S2_I1	S2_012	+	defense	S2_sysZ	p
+S2	contig_1	chromosome	S2_I1	S2_013	-	flanking		p
+S2	contig_1	chromosome	S2_I1	S2_014	+	flanking		p

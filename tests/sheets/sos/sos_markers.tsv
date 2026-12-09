@@ -1,0 +1,7 @@
+reference	gene_name	Geneid	background_q95_abs_corr
+ecoli	recA	b0010	0.3112488022357836
+ecoli	lexA	b0011	0.3182219417541545
+ecoli	sulA	b0012	0.2984991193201436
+paeruginosa	recA	PA0010	0.31230083285686894
+paeruginosa	lexA	PA0011	0.3106772557973684
+paeruginosa	sulA	PA0012	0.29980997572530343

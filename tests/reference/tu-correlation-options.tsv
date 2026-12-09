@@ -1,0 +1,33 @@
+type	samples	method	adjustment	n_pairs	median_corr	shown
+Adjacent, across TU boundary (genome)	conditions	pearson	raw	16	-0.00447962823733891	TRUE
+Adjacent, across TU boundary (genome)	conditions	spearman	raw	16	0.020755765490414	FALSE
+Adjacent, across TU boundary (genome)	runs	pearson	raw	16	-0.00089580017490736	FALSE
+Adjacent, across TU boundary (genome)	runs	spearman	raw	16	0.0188902007083825	FALSE
+Co-localized genes	conditions	pearson	raw	14	0.026851043200094	TRUE
+Co-localized genes	conditions	spearman	raw	14	0.0696582383995554	FALSE
+Co-localized genes	runs	pearson	raw	14	0.023136702947133	FALSE
+Co-localized genes	runs	spearman	raw	14	0.0667858879088826	FALSE
+Different TU, same strand	conditions	pearson	raw	1	-0.111009710349626	TRUE
+Different TU, same strand	conditions	spearman	raw	1	-0.100472353431509	FALSE
+Different TU, same strand	runs	pearson	raw	1	-0.102024916723258	FALSE
+Different TU, same strand	runs	spearman	raw	1	-0.106368497812348	FALSE
+Different defense systems	conditions	pearson	raw	28	0.0523390257193429	TRUE
+Different defense systems	conditions	spearman	raw	28	0.0456515698805224	FALSE
+Different defense systems	runs	pearson	raw	28	0.0478390298452364	FALSE
+Different defense systems	runs	spearman	raw	28	0.0351100770886867	FALSE
+Opposite strands	conditions	pearson	raw	5	0.103185676691487	TRUE
+Opposite strands	conditions	spearman	raw	5	0.0566268407891081	FALSE
+Opposite strands	runs	pearson	raw	5	0.0953141505181087	FALSE
+Opposite strands	runs	spearman	raw	5	0.0532120286130981	FALSE
+Random gene pairs	conditions	pearson	raw	600	-0.00869766293920992	TRUE
+Random gene pairs	conditions	spearman	raw	600	-0.0150319533203668	FALSE
+Random gene pairs	runs	pearson	raw	600	-0.00805071174039819	FALSE
+Random gene pairs	runs	spearman	raw	600	-0.00924022501562607	FALSE
+Same TU	conditions	pearson	raw	8	0.684565575490088	TRUE
+Same TU	conditions	spearman	raw	8	0.67204779105307	FALSE
+Same TU	runs	pearson	raw	8	0.68564984657375	FALSE
+Same TU	runs	spearman	raw	8	0.672386971317453	FALSE
+Same TU (genome)	conditions	pearson	raw	108	0.685391338720167	TRUE
+Same TU (genome)	conditions	spearman	raw	108	0.662739649902751	FALSE
+Same TU (genome)	runs	pearson	raw	108	0.685112948309465	FALSE
+Same TU (genome)	runs	spearman	raw	108	0.654476005278144	FALSE

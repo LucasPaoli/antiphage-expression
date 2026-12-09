@@ -1,0 +1,3 @@
+gene	start	end	length	strand	annotation_conjscan	annotation_description
+chr|provirus_20000_32000_1	20000	20900	900	1		
+chr|provirus_20000_32000_2	21000	21900	900	1		tail protein

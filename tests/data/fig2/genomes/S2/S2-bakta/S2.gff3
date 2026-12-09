@@ -1,0 +1,5 @@
+##gff-version 3
+contig_1	Bakta	CDS	5000	5800	.	+	0	ID=S2_0001;locus_tag=S2_0001;product=CRISPR-associated protein
+contig_1	Bakta	CDS	3000	3800	.	+	0	ID=S2_0002;locus_tag=S2_0002;product=CRISPR-associated protein
+contig_1	Bakta	CDS	5000	5800	.	+	0	ID=S2_0003;locus_tag=S2_0003;product=CRISPR-associated protein
+contig_1	Bakta	CDS	7000	7800	.	+	0	ID=S2_0004;locus_tag=S2_0004;product=CRISPR-associated protein

@@ -1,0 +1,31 @@
+sample	condition
+paeruginosa_s00	control
+paeruginosa_s01	control
+paeruginosa_s02	control
+paeruginosa_s03	MSG 1%NaCl
+paeruginosa_s04	MSG 1%NaCl
+paeruginosa_s05	MSG 1%NaCl
+paeruginosa_s06	MSG 2%NaCl
+paeruginosa_s07	MSG 2%NaCl
+paeruginosa_s08	MSG 2%NaCl
+paeruginosa_s09	MSG 3% NaCl
+paeruginosa_s10	MSG 3% NaCl
+paeruginosa_s11	MSG 3% NaCl
+paeruginosa_s12	MSG 5% NaCl
+paeruginosa_s13	MSG 5% NaCl
+paeruginosa_s14	MSG 5% NaCl
+paeruginosa_s15	MSG 7% NaCl
+paeruginosa_s16	MSG 7% NaCl
+paeruginosa_s17	MSG 7% NaCl
+paeruginosa_s18	ISP2 2% NaCl
+paeruginosa_s19	ISP2 2% NaCl
+paeruginosa_s20	ISP2 2% NaCl
+paeruginosa_s21	ISP2 3% NaCl
+paeruginosa_s22	ISP2 3% NaCl
+paeruginosa_s23	ISP2 3% NaCl
+paeruginosa_s24	ISP2 5% NaCl
+paeruginosa_s25	ISP2 5% NaCl
+paeruginosa_s26	ISP2 5% NaCl
+paeruginosa_s27	ISP2 7% NaCl
+paeruginosa_s28	ISP2 7% NaCl
+paeruginosa_s29	ISP2 7% NaCl

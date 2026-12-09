@@ -1,0 +1,13 @@
+reference	defense_system_1	defense_system_2	island_1	island_2	localization	corr
+ecoli	ecoli_sysA	ecoli_sysB	ecoli_I1	NA	Different islands	-0.009788760252922005
+ecoli	ecoli_sysA	ecoli_sysC	ecoli_I1	NA	Different islands	-0.15650021128923913
+ecoli	ecoli_sysA	ecoli_sysD	ecoli_I1	ecoli_I1	Same island	0.9711123224930139
+ecoli	ecoli_sysB	ecoli_sysC	NA	NA	Different islands	-0.044820482177780306
+ecoli	ecoli_sysB	ecoli_sysD	NA	ecoli_I1	Different islands	-0.0605341826372069
+ecoli	ecoli_sysC	ecoli_sysD	NA	ecoli_I1	Different islands	-0.16249592356113676
+paeruginosa	paeruginosa_sysA	paeruginosa_sysB	paeruginosa_I1	NA	Different islands	-0.2005012070819941
+paeruginosa	paeruginosa_sysA	paeruginosa_sysC	paeruginosa_I1	NA	Different islands	-0.31258964500668035
+paeruginosa	paeruginosa_sysA	paeruginosa_sysD	paeruginosa_I1	paeruginosa_I1	Same island	0.9627746136492863
+paeruginosa	paeruginosa_sysB	paeruginosa_sysC	NA	NA	Different islands	0.13723535019345384
+paeruginosa	paeruginosa_sysB	paeruginosa_sysD	NA	paeruginosa_I1	Different islands	-0.22949310790880564
+paeruginosa	paeruginosa_sysC	paeruginosa_sysD	NA	paeruginosa_I1	Different islands	-0.3671661479650237

@@ -1,0 +1,7 @@
+reference	sys_id	multi_gene	tu_structure
+S1	S1_sysX	TRUE	split
+S1	S1_sysY	TRUE	split
+S1	S1_sysZ	FALSE	single gene
+S2	S2_sysX	TRUE	split
+S2	S2_sysY	TRUE	split
+S2	S2_sysZ	FALSE	single gene

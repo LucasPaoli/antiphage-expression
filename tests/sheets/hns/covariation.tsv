@@ -1,0 +1,55 @@
+dataset	genome	defense_system	contrast	genes	n_genes	rho	defense_type
+iModulons	ecoli	CAS_1	delta-fis (control)	AT-rich genes	56	-0.047710184552289814	Cas
+iModulons	ecoli	CAS_1	delta-fis (control)	all genes	294	0.033305433007934475	Cas
+iModulons	ecoli	CAS_1	delta-fis (control)	other genes	238	0.03514404013816744	Cas
+iModulons	ecoli	CAS_1	delta-hfq (control)	AT-rich genes	56	-0.1524265208475735	Cas
+iModulons	ecoli	CAS_1	delta-hfq (control)	all genes	294	0.030762056659303972	Cas
+iModulons	ecoli	CAS_1	delta-hfq (control)	other genes	238	0.03358807640422833	Cas
+iModulons	ecoli	CAS_1	delta-hns	AT-rich genes	56	0.506971975393028	Cas
+iModulons	ecoli	CAS_1	delta-hns	all genes	294	0.8982068630078281	Cas
+iModulons	ecoli	CAS_1	delta-hns	other genes	238	0.863014661931718	Cas
+iModulons	ecoli	CAS_1	delta-hns (spike-in)	AT-rich genes	56	0.5373205741626794	Cas
+iModulons	ecoli	CAS_1	delta-hns (spike-in)	all genes	294	0.8939299674286328	Cas
+iModulons	ecoli	CAS_1	delta-hns (spike-in)	other genes	238	0.85685400689591	Cas
+iModulons	ecoli	CAS_1	delta-ihfA delta-infB (control)	AT-rich genes	56	-0.02686261107313739	Cas
+iModulons	ecoli	CAS_1	delta-ihfA delta-infB (control)	all genes	294	0.006796424823183164	Cas
+iModulons	ecoli	CAS_1	delta-ihfA delta-infB (control)	other genes	238	-0.013336514098250917	Cas
+iModulons	ecoli	CAS_1	delta-stpA delta-hns	AT-rich genes	56	0.3593984962406015	Cas
+iModulons	ecoli	CAS_1	delta-stpA delta-hns	all genes	294	0.8928476394317778	Cas
+iModulons	ecoli	CAS_1	delta-stpA delta-hns	other genes	238	0.8609602201136795	Cas
+iModulons	ecoli	Lit_2	delta-fis (control)	AT-rich genes	56	-0.12822966507177033	Lit
+iModulons	ecoli	Lit_2	delta-fis (control)	all genes	294	0.044186796023436274	Lit
+iModulons	ecoli	Lit_2	delta-fis (control)	other genes	238	0.061294556485800705	Lit
+iModulons	ecoli	Lit_2	delta-hfq (control)	AT-rich genes	56	-0.08796992481203007	Lit
+iModulons	ecoli	Lit_2	delta-hfq (control)	all genes	294	0.05462663343812679	Lit
+iModulons	ecoli	Lit_2	delta-hfq (control)	other genes	238	0.0666362832405882	Lit
+iModulons	ecoli	Lit_2	delta-hns	AT-rich genes	56	0.038755980861244016	Lit
+iModulons	ecoli	Lit_2	delta-hns	all genes	294	0.8688007857739034	Lit
+iModulons	ecoli	Lit_2	delta-hns	other genes	238	0.8475280160260702	Lit
+iModulons	ecoli	Lit_2	delta-hns (spike-in)	AT-rich genes	56	0.08380041011619958	Lit
+iModulons	ecoli	Lit_2	delta-hns (spike-in)	all genes	294	0.8577243959422144	Lit
+iModulons	ecoli	Lit_2	delta-hns (spike-in)	other genes	238	0.8333658976010295	Lit
+iModulons	ecoli	Lit_2	delta-ihfA delta-infB (control)	AT-rich genes	56	-0.2079289131920711	Lit
+iModulons	ecoli	Lit_2	delta-ihfA delta-infB (control)	all genes	294	0.029759533824520727	Lit
+iModulons	ecoli	Lit_2	delta-ihfA delta-infB (control)	other genes	238	0.040392302252186284	Lit
+iModulons	ecoli	Lit_2	delta-stpA delta-hns	AT-rich genes	56	-0.08462064251537935	Lit
+iModulons	ecoli	Lit_2	delta-stpA delta-hns	all genes	294	0.8680645949592887	Lit
+iModulons	ecoli	Lit_2	delta-stpA delta-hns	other genes	238	0.8500782655099006	Lit
+Picard-T	S1	S1_sys	delta-fis (control)	AT-rich genes	50	-0.25320528211284515	RM
+Picard-T	S1	S1_sys	delta-fis (control)	all genes	263	0.008060387932967967	RM
+Picard-T	S1	S1_sys	delta-fis (control)	other genes	213	0.01982907850914338	RM
+Picard-T	S1	S1_sys	delta-hfq (control)	AT-rich genes	50	-0.05296518607442977	RM
+Picard-T	S1	S1_sys	delta-hfq (control)	all genes	263	0.031017882068588826	RM
+Picard-T	S1	S1_sys	delta-hfq (control)	other genes	213	0.038028914094689815	RM
+Picard-T	S1	S1_sys	delta-hns	AT-rich genes	50	0.12028811524609843	RM
+Picard-T	S1	S1_sys	delta-hns	all genes	263	0.7646015784349165	RM
+Picard-T	S1	S1_sys	delta-hns	other genes	213	0.6997759790980054	RM
+Picard-T	S1	S1_sys	delta-hns (spike-in)	AT-rich genes	50	0.1923169267707083	RM
+Picard-T	S1	S1_sys	delta-hns (spike-in)	all genes	263	0.7745149518579988	RM
+Picard-T	S1	S1_sys	delta-hns (spike-in)	other genes	213	0.716870611785685	RM
+Picard-T	S1	S1_sys	delta-ihfA delta-infB (control)	AT-rich genes	50	-0.1255702280912365	RM
+Picard-T	S1	S1_sys	delta-ihfA delta-infB (control)	all genes	263	0.02023177820641031	RM
+Picard-T	S1	S1_sys	delta-ihfA delta-infB (control)	other genes	213	0.004528848279236343	RM
+Picard-T	S1	S1_sys	delta-stpA delta-hns	AT-rich genes	50	-0.01128451380552221	RM
+Picard-T	S1	S1_sys	delta-stpA delta-hns	all genes	263	0.7571916154550467	RM
+Picard-T	S1	S1_sys	delta-stpA delta-hns	other genes	213	0.7065524872032406	RM

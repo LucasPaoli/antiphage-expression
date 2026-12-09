@@ -1,0 +1,121 @@
+reference	contrast	run_accession	nacl_percent	profile	clr	defense_type
+paeruginosa	ISP2, NaCl series	paeruginosa_s18	2	paeruginosa_sys1	-0.4910674552374674	RM
+paeruginosa	ISP2, NaCl series	paeruginosa_s18	2	paeruginosa_sys2	-1.5681676702443796	Gabija
+paeruginosa	ISP2, NaCl series	paeruginosa_s18	2	paeruginosa_sys3	-2.792786447230242	Zorya
+paeruginosa	ISP2, NaCl series	paeruginosa_s18	2	salt-responsive genes	-0.6524929143103669	NA
+paeruginosa	ISP2, NaCl series	paeruginosa_s19	2	paeruginosa_sys1	0.8243562551938287	RM
+paeruginosa	ISP2, NaCl series	paeruginosa_s19	2	paeruginosa_sys2	1.1952866804219338	Gabija
+paeruginosa	ISP2, NaCl series	paeruginosa_s19	2	paeruginosa_sys3	-1.9552907973681173	Zorya
+paeruginosa	ISP2, NaCl series	paeruginosa_s19	2	salt-responsive genes	-1.0349034076971253	NA
+paeruginosa	ISP2, NaCl series	paeruginosa_s20	2	paeruginosa_sys1	-0.8732900729937003	RM
+paeruginosa	ISP2, NaCl series	paeruginosa_s20	2	paeruginosa_sys2	0.7262356973682317	Gabija
+paeruginosa	ISP2, NaCl series	paeruginosa_s20	2	paeruginosa_sys3	1.7490335130544055	Zorya
+paeruginosa	ISP2, NaCl series	paeruginosa_s20	2	salt-responsive genes	-0.9296080736028416	NA
+paeruginosa	ISP2, NaCl series	paeruginosa_s21	3	paeruginosa_sys1	1.6151674195212524	RM
+paeruginosa	ISP2, NaCl series	paeruginosa_s21	3	paeruginosa_sys2	0.3435178696364879	Gabija
+paeruginosa	ISP2, NaCl series	paeruginosa_s21	3	paeruginosa_sys3	5.353344465759438	Zorya
+paeruginosa	ISP2, NaCl series	paeruginosa_s21	3	salt-responsive genes	-0.24300531266370073	NA
+paeruginosa	ISP2, NaCl series	paeruginosa_s22	3	paeruginosa_sys1	-1.2494315279277783	RM
+paeruginosa	ISP2, NaCl series	paeruginosa_s22	3	paeruginosa_sys2	-1.5615186742514962	Gabija
+paeruginosa	ISP2, NaCl series	paeruginosa_s22	3	paeruginosa_sys3	3.1469022850923847	Zorya
+paeruginosa	ISP2, NaCl series	paeruginosa_s22	3	salt-responsive genes	0.011578925049312334	NA
+paeruginosa	ISP2, NaCl series	paeruginosa_s23	3	paeruginosa_sys1	2.5994645370688083	RM
+paeruginosa	ISP2, NaCl series	paeruginosa_s23	3	paeruginosa_sys2	-0.6564079123276931	Gabija
+paeruginosa	ISP2, NaCl series	paeruginosa_s23	3	paeruginosa_sys3	-4.190857282605009	Zorya
+paeruginosa	ISP2, NaCl series	paeruginosa_s23	3	salt-responsive genes	0.39000448142457034	NA
+paeruginosa	ISP2, NaCl series	paeruginosa_s24	5	paeruginosa_sys1	1.437641861364371	RM
+paeruginosa	ISP2, NaCl series	paeruginosa_s24	5	paeruginosa_sys2	0.4830439106483026	Gabija
+paeruginosa	ISP2, NaCl series	paeruginosa_s24	5	paeruginosa_sys3	0.45288302908586653	Zorya
+paeruginosa	ISP2, NaCl series	paeruginosa_s24	5	salt-responsive genes	-0.14605715603262148	NA
+paeruginosa	ISP2, NaCl series	paeruginosa_s25	5	paeruginosa_sys1	-2.1567461483435735	RM
+paeruginosa	ISP2, NaCl series	paeruginosa_s25	5	paeruginosa_sys2	1.3901972455629683	Gabija
+paeruginosa	ISP2, NaCl series	paeruginosa_s25	5	paeruginosa_sys3	-0.062331696095888844	Zorya
+paeruginosa	ISP2, NaCl series	paeruginosa_s25	5	salt-responsive genes	1.2392912597624122	NA
+paeruginosa	ISP2, NaCl series	paeruginosa_s26	5	paeruginosa_sys1	2.0911832611308103	RM
+paeruginosa	ISP2, NaCl series	paeruginosa_s26	5	paeruginosa_sys2	-1.2140575673623335	Gabija
+paeruginosa	ISP2, NaCl series	paeruginosa_s26	5	paeruginosa_sys3	3.7194932664494207	Zorya
+paeruginosa	ISP2, NaCl series	paeruginosa_s26	5	salt-responsive genes	-0.9278978736407782	NA
+paeruginosa	ISP2, NaCl series	paeruginosa_s27	7	paeruginosa_sys1	-2.421451211972061	RM
+paeruginosa	ISP2, NaCl series	paeruginosa_s27	7	paeruginosa_sys2	1.5461008542843715	Gabija
+paeruginosa	ISP2, NaCl series	paeruginosa_s27	7	paeruginosa_sys3	-1.4820954662017511	Zorya
+paeruginosa	ISP2, NaCl series	paeruginosa_s27	7	salt-responsive genes	1.0184026448506516	NA
+paeruginosa	ISP2, NaCl series	paeruginosa_s28	7	paeruginosa_sys1	-1.496663089549059	RM
+paeruginosa	ISP2, NaCl series	paeruginosa_s28	7	paeruginosa_sys2	0.3460335439926211	Gabija
+paeruginosa	ISP2, NaCl series	paeruginosa_s28	7	paeruginosa_sys3	6.419223556282871	Zorya
+paeruginosa	ISP2, NaCl series	paeruginosa_s28	7	salt-responsive genes	0.7865288219840985	NA
+paeruginosa	ISP2, NaCl series	paeruginosa_s29	7	paeruginosa_sys1	1.561418765388531	RM
+paeruginosa	ISP2, NaCl series	paeruginosa_s29	7	paeruginosa_sys2	0.06032871613626869	Gabija
+paeruginosa	ISP2, NaCl series	paeruginosa_s29	7	paeruginosa_sys3	-0.011138460070072746	Zorya
+paeruginosa	ISP2, NaCl series	paeruginosa_s29	7	salt-responsive genes	1.0638878649518793	NA
+paeruginosa	MSG, NaCl series	paeruginosa_s00	0	paeruginosa_sys1	-0.20069676098502598	RM
+paeruginosa	MSG, NaCl series	paeruginosa_s00	0	paeruginosa_sys2	-1.574087959041928	Gabija
+paeruginosa	MSG, NaCl series	paeruginosa_s00	0	paeruginosa_sys3	0.4963080430958213	Zorya
+paeruginosa	MSG, NaCl series	paeruginosa_s00	0	salt-responsive genes	-0.6206627067297549	NA
+paeruginosa	MSG, NaCl series	paeruginosa_s01	0	paeruginosa_sys1	0.031829892624182954	RM
+paeruginosa	MSG, NaCl series	paeruginosa_s01	0	paeruginosa_sys2	0.6823180913242122	Gabija
+paeruginosa	MSG, NaCl series	paeruginosa_s01	0	paeruginosa_sys3	3.3163806491651977	Zorya
+paeruginosa	MSG, NaCl series	paeruginosa_s01	0	salt-responsive genes	-0.8947117823318018	NA
+paeruginosa	MSG, NaCl series	paeruginosa_s02	0	paeruginosa_sys1	-2.420022183216245	RM
+paeruginosa	MSG, NaCl series	paeruginosa_s02	0	paeruginosa_sys2	1.9630324807699264	Gabija
+paeruginosa	MSG, NaCl series	paeruginosa_s02	0	paeruginosa_sys3	-2.2419017166506023	Zorya
+paeruginosa	MSG, NaCl series	paeruginosa_s02	0	salt-responsive genes	-0.9625123382580676	NA
+paeruginosa	MSG, NaCl series	paeruginosa_s03	1	paeruginosa_sys1	-1.0936582948121538	RM
+paeruginosa	MSG, NaCl series	paeruginosa_s03	1	paeruginosa_sys2	1.1753362083240084	Gabija
+paeruginosa	MSG, NaCl series	paeruginosa_s03	1	paeruginosa_sys3	-2.090519448422338	Zorya
+paeruginosa	MSG, NaCl series	paeruginosa_s03	1	salt-responsive genes	-0.19585608077539618	NA
+paeruginosa	MSG, NaCl series	paeruginosa_s04	1	paeruginosa_sys1	-2.6473703450364807	RM
+paeruginosa	MSG, NaCl series	paeruginosa_s04	1	paeruginosa_sys2	0.349778299478272	Gabija
+paeruginosa	MSG, NaCl series	paeruginosa_s04	1	paeruginosa_sys3	0.8387147553865224	Zorya
+paeruginosa	MSG, NaCl series	paeruginosa_s04	1	salt-responsive genes	-0.6405350736836153	NA
+paeruginosa	MSG, NaCl series	paeruginosa_s05	1	paeruginosa_sys1	-1.5996024101737878	RM
+paeruginosa	MSG, NaCl series	paeruginosa_s05	1	paeruginosa_sys2	-0.0047414932243015	Gabija
+paeruginosa	MSG, NaCl series	paeruginosa_s05	1	paeruginosa_sys3	2.389681881536404	Zorya
+paeruginosa	MSG, NaCl series	paeruginosa_s05	1	salt-responsive genes	-1.1383705466084924	NA
+paeruginosa	MSG, NaCl series	paeruginosa_s06	2	paeruginosa_sys1	2.1159257027706935	RM
+paeruginosa	MSG, NaCl series	paeruginosa_s06	2	paeruginosa_sys2	-2.430048684290054	Gabija
+paeruginosa	MSG, NaCl series	paeruginosa_s06	2	paeruginosa_sys3	1.030560501480705	Zorya
+paeruginosa	MSG, NaCl series	paeruginosa_s06	2	salt-responsive genes	-0.07545107960070341	NA
+paeruginosa	MSG, NaCl series	paeruginosa_s07	2	paeruginosa_sys1	-1.1378572927505957	RM
+paeruginosa	MSG, NaCl series	paeruginosa_s07	2	paeruginosa_sys2	-0.1254482433596342	Gabija
+paeruginosa	MSG, NaCl series	paeruginosa_s07	2	paeruginosa_sys3	-1.6835996877376431	Zorya
+paeruginosa	MSG, NaCl series	paeruginosa_s07	2	salt-responsive genes	-0.14228860764714094	NA
+paeruginosa	MSG, NaCl series	paeruginosa_s08	2	paeruginosa_sys1	-0.03449245335165414	RM
+paeruginosa	MSG, NaCl series	paeruginosa_s08	2	paeruginosa_sys2	-1.0829858828472612	Gabija
+paeruginosa	MSG, NaCl series	paeruginosa_s08	2	paeruginosa_sys3	3.0071281401980663	Zorya
+paeruginosa	MSG, NaCl series	paeruginosa_s08	2	salt-responsive genes	0.22866798104806135	NA
+paeruginosa	MSG, NaCl series	paeruginosa_s09	3	paeruginosa_sys1	1.860731285783618	RM
+paeruginosa	MSG, NaCl series	paeruginosa_s09	3	paeruginosa_sys2	0.5909924036975771	Gabija
+paeruginosa	MSG, NaCl series	paeruginosa_s09	3	paeruginosa_sys3	2.8050750870357524	Zorya
+paeruginosa	MSG, NaCl series	paeruginosa_s09	3	salt-responsive genes	0.31884842748327374	NA
+paeruginosa	MSG, NaCl series	paeruginosa_s10	3	paeruginosa_sys1	-1.8852377314481532	RM
+paeruginosa	MSG, NaCl series	paeruginosa_s10	3	paeruginosa_sys2	2.135029953013632	Gabija
+paeruginosa	MSG, NaCl series	paeruginosa_s10	3	paeruginosa_sys3	-0.6446385974286712	Zorya
+paeruginosa	MSG, NaCl series	paeruginosa_s10	3	salt-responsive genes	0.3694225661449637	NA
+paeruginosa	MSG, NaCl series	paeruginosa_s11	3	paeruginosa_sys1	-1.5910626226287994	RM
+paeruginosa	MSG, NaCl series	paeruginosa_s11	3	paeruginosa_sys2	1.503645272689034	Gabija
+paeruginosa	MSG, NaCl series	paeruginosa_s11	3	paeruginosa_sys3	6.715404707285309	Zorya
+paeruginosa	MSG, NaCl series	paeruginosa_s11	3	salt-responsive genes	-0.6792709661164036	NA
+paeruginosa	MSG, NaCl series	paeruginosa_s12	5	paeruginosa_sys1	1.9888375999489027	RM
+paeruginosa	MSG, NaCl series	paeruginosa_s12	5	paeruginosa_sys2	1.0017254593980234	Gabija
+paeruginosa	MSG, NaCl series	paeruginosa_s12	5	paeruginosa_sys3	2.1677949969969097	Zorya
+paeruginosa	MSG, NaCl series	paeruginosa_s12	5	salt-responsive genes	0.8155413088236498	NA
+paeruginosa	MSG, NaCl series	paeruginosa_s13	5	paeruginosa_sys1	-0.04388186890087341	RM
+paeruginosa	MSG, NaCl series	paeruginosa_s13	5	paeruginosa_sys2	0.4068768146064229	Gabija
+paeruginosa	MSG, NaCl series	paeruginosa_s13	5	paeruginosa_sys3	-1.425374334097817	Zorya
+paeruginosa	MSG, NaCl series	paeruginosa_s13	5	salt-responsive genes	0.15748753334033078	NA
+paeruginosa	MSG, NaCl series	paeruginosa_s14	5	paeruginosa_sys1	2.3532553644522585	RM
+paeruginosa	MSG, NaCl series	paeruginosa_s14	5	paeruginosa_sys2	-1.1230397078824326	Gabija
+paeruginosa	MSG, NaCl series	paeruginosa_s14	5	paeruginosa_sys3	-0.5163092646575322	Zorya
+paeruginosa	MSG, NaCl series	paeruginosa_s14	5	salt-responsive genes	1.087659740386179	NA
+paeruginosa	MSG, NaCl series	paeruginosa_s15	7	paeruginosa_sys1	0.2560251988559939	RM
+paeruginosa	MSG, NaCl series	paeruginosa_s15	7	paeruginosa_sys2	1.3873297704515553	Gabija
+paeruginosa	MSG, NaCl series	paeruginosa_s15	7	paeruginosa_sys3	-2.650183895299877	Zorya
+paeruginosa	MSG, NaCl series	paeruginosa_s15	7	salt-responsive genes	0.48874378241911565	NA
+paeruginosa	MSG, NaCl series	paeruginosa_s16	7	paeruginosa_sys1	-0.3332313493883636	RM
+paeruginosa	MSG, NaCl series	paeruginosa_s16	7	paeruginosa_sys2	-1.7256873323266133	Gabija
+paeruginosa	MSG, NaCl series	paeruginosa_s16	7	paeruginosa_sys3	0.502829627212389	Zorya
+paeruginosa	MSG, NaCl series	paeruginosa_s16	7	salt-responsive genes	0.0028590440899293468	NA
+paeruginosa	MSG, NaCl series	paeruginosa_s17	7	paeruginosa_sys1	-3.268709909569625	RM
+paeruginosa	MSG, NaCl series	paeruginosa_s17	7	paeruginosa_sys2	1.2436317359296305	Gabija
+paeruginosa	MSG, NaCl series	paeruginosa_s17	7	paeruginosa_sys3	-1.9893000882088896	Zorya
+paeruginosa	MSG, NaCl series	paeruginosa_s17	7	salt-responsive genes	0.36020164156430956	NA

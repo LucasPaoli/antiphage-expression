@@ -1,0 +1,7 @@
+reference	tu_id	tu_systems	tu_position	tu_n_genes	relative_to_defense_genes	Geneid	gene_name	product	ostir_tir_percentile	median_clr
+S1	S1_TU03	S1_sysX	1	4	upstream	S1_008	gn8	protein 8, putative	78.3	0.2460012336681477
+S1	S1_TU03	S1_sysX	2	4	upstream	S1_007		protein 7, putative	66.7	0.36986519185284983
+S1	S1_TU03	S1_sysX	3	4	upstream	S1_006		protein 6, putative	50	0.2627751935414711
+S2	S2_TU03	S2_sysX	1	4	upstream	S2_008	gn8	protein 8, putative	NA	-0.4666311258306164
+S2	S2_TU03	S2_sysX	2	4	upstream	S2_007		protein 7, putative	NA	-0.6203316430892243
+S2	S2_TU03	S2_sysX	3	4	upstream	S2_006		protein 6, putative	NA	-0.4922133789570092

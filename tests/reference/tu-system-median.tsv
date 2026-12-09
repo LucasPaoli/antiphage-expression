@@ -1,0 +1,8 @@
+kind	size	n_groups	n_points	r2_with_gene	r2_leave_one_out
+Defense systems	2 genes	2	240	0.845866826583853	0.47849544692474
+Defense systems	4 genes	2	480	0.498799509551139	0.249263984325524
+Defense systems	all	4	720	0.601702231029164	0.316685789001137
+TUs (genome, no defense gene)	2 genes	14	1680	0.853425860435088	0.499639355297128
+TUs (genome, no defense gene)	3 genes	12	2160	0.752611093700522	0.553215277630041
+TUs (genome, no defense gene)	4 genes	6	1440	0.75063782340472	0.537813039175363
+TUs (genome, no defense gene)	all	32	5280	0.785575368332413	0.529433244804224

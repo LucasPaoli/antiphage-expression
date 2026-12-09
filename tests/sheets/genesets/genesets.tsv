@@ -1,0 +1,71 @@
+dataset	genome	set_id	n_genes	n_defense_genes_removed	set_name	category	function
+Picard-T	S1	-10	12	0	GC decile 10	GC content	NA
+Picard-T	S1	-9	11	0	GC decile 9	GC content	NA
+Picard-T	S1	-8	11	0	GC decile 8	GC content	NA
+Picard-T	S1	-7	11	0	GC decile 7	GC content	NA
+Picard-T	S1	-6	11	0	GC decile 6	GC content	NA
+Picard-T	S1	-5	11	0	GC decile 5	GC content	NA
+Picard-T	S1	-4	11	0	GC decile 4	GC content	NA
+Picard-T	S1	-3	11	0	GC decile 3	GC content	NA
+Picard-T	S1	-2	11	0	GC decile 2	GC content	NA
+Picard-T	S1	-1	11	0	GC decile 1	GC content	NA
+Picard-T	S1	0	6	0	Fur	Metal	iron
+Picard-T	S1	1	6	0	ArgR	AA	arg
+Picard-T	S1	2	8	0	NtrC	N	N
+Picard-T	S1	3	3	0	small	x	x
+Picard-T	S2	-10	12	0	GC decile 10	GC content	NA
+Picard-T	S2	-9	11	0	GC decile 9	GC content	NA
+Picard-T	S2	-8	11	0	GC decile 8	GC content	NA
+Picard-T	S2	-7	11	0	GC decile 7	GC content	NA
+Picard-T	S2	-6	11	0	GC decile 6	GC content	NA
+Picard-T	S2	-5	11	0	GC decile 5	GC content	NA
+Picard-T	S2	-4	11	0	GC decile 4	GC content	NA
+Picard-T	S2	-3	11	0	GC decile 3	GC content	NA
+Picard-T	S2	-2	11	0	GC decile 2	GC content	NA
+Picard-T	S2	-1	11	0	GC decile 1	GC content	NA
+Picard-T	S2	0	6	0	Fur	Metal	iron
+Picard-T	S2	1	6	0	ArgR	AA	arg
+Picard-T	S2	2	8	0	NtrC	N	N
+Picard-T	S2	3	3	0	small	x	x
+iModulons	ecoli	-10	12	0	GC decile 10	GC content	NA
+iModulons	ecoli	-9	11	0	GC decile 9	GC content	NA
+iModulons	ecoli	-8	11	0	GC decile 8	GC content	NA
+iModulons	ecoli	-7	11	0	GC decile 7	GC content	NA
+iModulons	ecoli	-6	11	0	GC decile 6	GC content	NA
+iModulons	ecoli	-5	11	0	GC decile 5	GC content	NA
+iModulons	ecoli	-4	11	0	GC decile 4	GC content	NA
+iModulons	ecoli	-3	11	0	GC decile 3	GC content	NA
+iModulons	ecoli	-2	11	0	GC decile 2	GC content	NA
+iModulons	ecoli	-1	11	0	GC decile 1	GC content	NA
+iModulons	ecoli	0	6	0	Fur	Metal	iron
+iModulons	ecoli	1	6	0	ArgR	AA	arg
+iModulons	ecoli	2	8	1	NtrC	N	N
+iModulons	ecoli	3	3	0	small	x	x
+iModulons	paeruginosa	-10	12	0	GC decile 10	GC content	NA
+iModulons	paeruginosa	-9	11	0	GC decile 9	GC content	NA
+iModulons	paeruginosa	-8	11	0	GC decile 8	GC content	NA
+iModulons	paeruginosa	-7	11	0	GC decile 7	GC content	NA
+iModulons	paeruginosa	-6	11	0	GC decile 6	GC content	NA
+iModulons	paeruginosa	-5	11	0	GC decile 5	GC content	NA
+iModulons	paeruginosa	-4	11	0	GC decile 4	GC content	NA
+iModulons	paeruginosa	-3	11	0	GC decile 3	GC content	NA
+iModulons	paeruginosa	-2	11	0	GC decile 2	GC content	NA
+iModulons	paeruginosa	-1	11	0	GC decile 1	GC content	NA
+iModulons	paeruginosa	0	6	0	LasR	QS	las
+iModulons	paeruginosa	1	6	0	RhlR	QS	rhl
+iModulons	paeruginosa	2	8	1	AlgU	Stress	alg
+iModulons	paeruginosa	3	3	0	tiny	x	x
+iModulons	salmonella	-10	12	0	GC decile 10	GC content	NA
+iModulons	salmonella	-9	11	0	GC decile 9	GC content	NA
+iModulons	salmonella	-8	11	0	GC decile 8	GC content	NA
+iModulons	salmonella	-7	11	0	GC decile 7	GC content	NA
+iModulons	salmonella	-6	11	0	GC decile 6	GC content	NA
+iModulons	salmonella	-5	11	0	GC decile 5	GC content	NA
+iModulons	salmonella	-4	11	0	GC decile 4	GC content	NA
+iModulons	salmonella	-3	11	0	GC decile 3	GC content	NA
+iModulons	salmonella	-2	11	0	GC decile 2	GC content	NA
+iModulons	salmonella	-1	11	0	GC decile 1	GC content	NA
+iModulons	salmonella	0	6	0	Fur-S	Metal	Fur
+iModulons	salmonella	1	6	0	ArgR-S	AA	ArgR
+iModulons	salmonella	2	8	1	iModulon 2	NA	NA
+iModulons	salmonella	3	3	0	iModulon 3	NA	NA

@@ -1,0 +1,19 @@
+genome	defense_system	gene_group	n_genes	mean_corr_phase_adjusted
+S1	S1_sys1	AT-rich, H-NS target	1	-0.14868753389135614
+S1	S1_sys2	AT-rich, H-NS target	1	0.5167945423874254
+S1	S1_sys3	AT-rich, H-NS target	1	-0.11678743315825789
+S1	S1_sys1	AT-rich, other	21	-0.006571684882570994
+S1	S1_sys2	AT-rich, other	21	0.28876193870056155
+S1	S1_sys3	AT-rich, other	21	-0.05678441690038112
+S1	S1_sys1	other, H-NS target	5	-0.19315662094064864
+S1	S1_sys2	other, H-NS target	5	-0.1170293560281426
+S1	S1_sys3	other, H-NS target	5	-0.0690089604604668
+S2	S2_sys1	AT-rich, H-NS target	2	-0.13457724963034523
+S2	S2_sys2	AT-rich, H-NS target	2	0.26352286922051155
+S2	S2_sys3	AT-rich, H-NS target	2	0.30170551175190036
+S2	S2_sys1	AT-rich, other	20	-0.28408899217038996
+S2	S2_sys2	AT-rich, other	20	0.43936363880241597
+S2	S2_sys3	AT-rich, other	20	0.22344566170483748
+S2	S2_sys1	other, H-NS target	4	-0.08092245009981537
+S2	S2_sys2	other, H-NS target	4	0.11151519687851129
+S2	S2_sys3	other, H-NS target	4	0.06493353146691566

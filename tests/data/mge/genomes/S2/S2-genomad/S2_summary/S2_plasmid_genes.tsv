@@ -1,0 +1,21 @@
+gene	start	end	length	strand	annotation_conjscan	annotation_description
+contig_2_1	1	900	900	1		
+contig_2_2	1001	1900	900	1		
+contig_2_3	2001	2900	900	1		
+contig_2_4	3001	3900	900	1		
+contig_2_5	4001	4900	900	1		
+contig_2_6	5001	5900	900	1		
+contig_2_7	6001	6900	900	1		
+contig_2_8	7001	7900	900	1		
+contig_2_9	8001	8900	900	1		
+contig_2_10	9001	9900	900	1		
+contig_2_11	10001	10900	900	1	T_virB4	
+contig_2_12	11001	11900	900	1	T_virB4	
+contig_2_13	12001	12900	900	1	T_virB4	
+contig_2_14	13001	13900	900	1		
+contig_2_15	14001	14900	900	1		
+contig_2_16	15001	15900	900	1		
+contig_2_17	16001	16900	900	1		
+contig_2_18	17001	17900	900	1		
+contig_2_19	18001	18900	900	1		
+contig_2_20	19001	19900	900	1		

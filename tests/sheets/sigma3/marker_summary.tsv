@@ -1,0 +1,91 @@
+dataset	genome	defense_system	sigma_factor	adjustment	n_markers	n_beyond_95	median_corr	median_percentile
+Picard-T	S1	S1_sys1	RpoE	AT adjusted	3	1	-0.2358	50
+Picard-T	S1	S1_sys1	RpoE	phase + AT adjusted	3	1	-0.2842	75
+Picard-T	S1	S1_sys1	RpoE	phase adjusted	3	1	-0.2573	75
+Picard-T	S1	S1_sys1	RpoE	raw	3	0	-0.2088	50
+Picard-T	S1	S1_sys1	RpoH	AT adjusted	2	2	0.777	100
+Picard-T	S1	S1_sys1	RpoH	phase + AT adjusted	2	2	0.7978	100
+Picard-T	S1	S1_sys1	RpoH	phase adjusted	2	2	0.7732	100
+Picard-T	S1	S1_sys1	RpoH	raw	2	2	0.7587	100
+Picard-T	S1	S1_sys1	RpoS	AT adjusted	7	2	0.021	54.55
+Picard-T	S1	S1_sys1	RpoS	phase + AT adjusted	7	2	-4e-4	58.33
+Picard-T	S1	S1_sys1	RpoS	phase adjusted	7	2	-0.0015	58.33
+Picard-T	S1	S1_sys1	RpoS	raw	7	2	0.0242	58.33
+Picard-T	S1	S1_sys2	RpoE	AT adjusted	3	2	-0.3231	100
+Picard-T	S1	S1_sys2	RpoE	phase + AT adjusted	3	0	-0.323	80
+Picard-T	S1	S1_sys2	RpoE	phase adjusted	3	0	-0.2605	70
+Picard-T	S1	S1_sys2	RpoE	raw	3	1	-0.2551	80
+Picard-T	S1	S1_sys2	RpoH	AT adjusted	2	0	-0.0272	20
+Picard-T	S1	S1_sys2	RpoH	phase + AT adjusted	2	0	-0.0274	5
+Picard-T	S1	S1_sys2	RpoH	phase adjusted	2	0	-0.1752	45
+Picard-T	S1	S1_sys2	RpoH	raw	2	0	-0.1681	45
+Picard-T	S1	S1_sys2	RpoS	AT adjusted	7	1	-0.0353	10
+Picard-T	S1	S1_sys2	RpoS	phase + AT adjusted	7	2	-0.0404	20
+Picard-T	S1	S1_sys2	RpoS	phase adjusted	7	3	-0.0944	70
+Picard-T	S1	S1_sys2	RpoS	raw	7	1	-0.1001	40
+Picard-T	S1	S1_sys3	RpoE	AT adjusted	3	1	-0.2132	50
+Picard-T	S1	S1_sys3	RpoE	phase + AT adjusted	3	1	-0.3037	83.33
+Picard-T	S1	S1_sys3	RpoE	phase adjusted	3	1	-0.2928	75
+Picard-T	S1	S1_sys3	RpoE	raw	3	1	-0.1677	33.33
+Picard-T	S1	S1_sys3	RpoH	AT adjusted	2	0	0.2136	58.33
+Picard-T	S1	S1_sys3	RpoH	phase + AT adjusted	2	0	0.2356	75
+Picard-T	S1	S1_sys3	RpoH	phase adjusted	2	0	0.2586	87.5
+Picard-T	S1	S1_sys3	RpoH	raw	2	0	0.2405	83.33
+Picard-T	S1	S1_sys3	RpoS	AT adjusted	7	1	0.1437	72.73
+Picard-T	S1	S1_sys3	RpoS	phase + AT adjusted	7	2	0.0848	63.64
+Picard-T	S1	S1_sys3	RpoS	phase adjusted	7	2	0.1213	72.73
+Picard-T	S1	S1_sys3	RpoS	raw	7	1	0.1805	72.73
+Picard-T	S2	S2_sys1	RpoE	AT adjusted	3	1	-0.1592	36.36
+Picard-T	S2	S2_sys1	RpoE	phase + AT adjusted	3	1	-0.1373	54.55
+Picard-T	S2	S2_sys1	RpoE	phase adjusted	3	1	-0.1536	90.91
+Picard-T	S2	S2_sys1	RpoE	raw	3	2	-0.1497	100
+Picard-T	S2	S2_sys1	RpoH	AT adjusted	2	1	0.7428	95.45
+Picard-T	S2	S2_sys1	RpoH	phase + AT adjusted	2	1	0.7857	95.45
+Picard-T	S2	S2_sys1	RpoH	phase adjusted	2	1	0.8165	95.45
+Picard-T	S2	S2_sys1	RpoH	raw	2	1	0.7898	95.45
+Picard-T	S2	S2_sys1	RpoS	AT adjusted	7	2	-0.1406	72.73
+Picard-T	S2	S2_sys1	RpoS	phase + AT adjusted	7	1	-0.1142	80
+Picard-T	S2	S2_sys1	RpoS	phase adjusted	7	1	-0.0944	54.55
+Picard-T	S2	S2_sys1	RpoS	raw	7	2	-0.0834	54.55
+Picard-T	S2	S2_sys2	RpoE	AT adjusted	3	0	-0.179	33.33
+Picard-T	S2	S2_sys2	RpoE	phase + AT adjusted	3	0	-0.2118	63.64
+Picard-T	S2	S2_sys2	RpoE	phase adjusted	3	1	0.0025	58.33
+Picard-T	S2	S2_sys2	RpoE	raw	3	0	0.0939	66.67
+Picard-T	S2	S2_sys2	RpoH	AT adjusted	2	0	0.0563	4.17
+Picard-T	S2	S2_sys2	RpoH	phase + AT adjusted	2	0	0.0792	25
+Picard-T	S2	S2_sys2	RpoH	phase adjusted	2	0	-0.2393	70.83
+Picard-T	S2	S2_sys2	RpoH	raw	2	0	-0.2841	58.33
+Picard-T	S2	S2_sys2	RpoS	AT adjusted	7	1	0.0794	66.67
+Picard-T	S2	S2_sys2	RpoS	phase + AT adjusted	7	0	0.0801	58.33
+Picard-T	S2	S2_sys2	RpoS	phase adjusted	7	2	-0.0508	66.67
+Picard-T	S2	S2_sys2	RpoS	raw	7	2	-0.0941	50
+Picard-T	S2	S2_sys3	RpoE	AT adjusted	3	0	-0.1975	45.45
+Picard-T	S2	S2_sys3	RpoE	phase + AT adjusted	3	0	-0.155	75
+Picard-T	S2	S2_sys3	RpoE	phase adjusted	3	0	-0.0574	16.67
+Picard-T	S2	S2_sys3	RpoE	raw	3	0	0.0513	16.67
+Picard-T	S2	S2_sys3	RpoH	AT adjusted	2	2	-0.3266	100
+Picard-T	S2	S2_sys3	RpoH	phase + AT adjusted	2	0	-0.2794	91.67
+Picard-T	S2	S2_sys3	RpoH	phase adjusted	2	2	-0.398	100
+Picard-T	S2	S2_sys3	RpoH	raw	2	2	-0.4568	100
+Picard-T	S2	S2_sys3	RpoS	AT adjusted	7	0	-0.0374	16.67
+Picard-T	S2	S2_sys3	RpoS	phase + AT adjusted	7	0	-0.006	58.33
+Picard-T	S2	S2_sys3	RpoS	phase adjusted	7	0	0.0283	75
+Picard-T	S2	S2_sys3	RpoS	raw	7	0	-0.0509	50
+iModulons	ecoli	ecoli_sys1	RpoE	AT adjusted	3	0	-0.242	72.73
+iModulons	ecoli	ecoli_sys1	RpoE	raw	3	0	-0.1979	27.27
+iModulons	ecoli	ecoli_sys1	RpoH	AT adjusted	2	2	0.7562	100
+iModulons	ecoli	ecoli_sys1	RpoH	raw	2	2	0.732	100
+iModulons	ecoli	ecoli_sys1	RpoS	AT adjusted	7	2	-0.1557	83.33
+iModulons	ecoli	ecoli_sys1	RpoS	raw	7	2	-0.1576	75
+iModulons	ecoli	ecoli_sys2	RpoE	AT adjusted	3	0	-0.0491	66.67
+iModulons	ecoli	ecoli_sys2	RpoE	raw	3	1	-0.3288	91.67
+iModulons	ecoli	ecoli_sys2	RpoH	AT adjusted	2	0	-0.0102	4.17
+iModulons	ecoli	ecoli_sys2	RpoH	raw	2	1	-0.2672	70.83
+iModulons	ecoli	ecoli_sys2	RpoS	AT adjusted	7	1	0.0157	50
+iModulons	ecoli	ecoli_sys2	RpoS	raw	7	3	-0.0316	83.33
+iModulons	ecoli	ecoli_sys3	RpoE	AT adjusted	3	0	-0.057	20
+iModulons	ecoli	ecoli_sys3	RpoE	raw	3	0	-0.0255	10
+iModulons	ecoli	ecoli_sys3	RpoH	AT adjusted	2	0	0.1346	45
+iModulons	ecoli	ecoli_sys3	RpoH	raw	2	0	0.146	55
+iModulons	ecoli	ecoli_sys3	RpoS	AT adjusted	7	0	-0.0729	50
+iModulons	ecoli	ecoli_sys3	RpoS	raw	7	0	-0.0558	40

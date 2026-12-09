@@ -1,0 +1,211 @@
+dataset	genome	defense_system	adjustment	Geneid	corr	defense_type	gene_name	product
+Picard-T	S1	S1_sys1	raw	S1_0014	0.8350452677681832	RM	gn14	protein 14
+Picard-T	S1	S1_sys1	raw	S1_0012	0.8090762252783986	RM	gn12	protein 12
+Picard-T	S1	S1_sys1	raw	S1_0011	0.7723331266319644	RM	gn11	protein 11
+Picard-T	S1	S1_sys1	raw	S1_0010	0.7385214261797527	RM	gn10	protein 10
+Picard-T	S1	S1_sys1	raw	S1_0015	0.7349305622846866	RM	gn15	protein 15
+Picard-T	S1	S1_sys1	raw	S1_0013	0.7083145990394741	RM	gn13	protein 13
+Picard-T	S1	S1_sys1	raw	S1_0074	-0.45412119892912867	RM	gn74	protein 74
+Picard-T	S1	S1_sys1	raw	S1_0046	-0.45382940967531066	RM	gn46	protein 46
+Picard-T	S1	S1_sys1	raw	S1_0040	-0.44852509542110913	RM	gn40	protein 40
+Picard-T	S1	S1_sys1	raw	S1_0090	-0.429778753129359	RM	dup	protein 90
+Picard-T	S1	S1_sys2	raw	S1_0058	-0.6915138197827688	Gabija	gn58	protein 58
+Picard-T	S1	S1_sys2	raw	S1_0094	0.581149640242107	Gabija	NA	protein 94
+Picard-T	S1	S1_sys2	raw	S1_0083	0.5174162124943911	Gabija	NA	protein 83
+Picard-T	S1	S1_sys2	raw	S1_0047	0.509451460744001	Gabija	gn47	protein 47
+Picard-T	S1	S1_sys2	raw	S1_0001	0.5038817342157317	Gabija	gn1	protein 1
+Picard-T	S1	S1_sys2	raw	S1_0084	0.49740343025864275	Gabija	NA	protein 84
+Picard-T	S1	S1_sys2	raw	S1_0026	0.4798303604859052	Gabija	gn26	protein 26
+Picard-T	S1	S1_sys2	raw	S1_0004	-0.47597023838637137	Gabija	gn4	protein 4
+Picard-T	S1	S1_sys2	raw	S1_0037	0.47140286140409826	Gabija	gn37	protein 37
+Picard-T	S1	S1_sys2	raw	S1_0061	-0.45574477746048125	Gabija	gn61	protein 61
+Picard-T	S1	S1_sys3	raw	S1_0010	0.5427729204936674	Zorya	gn10	protein 10
+Picard-T	S1	S1_sys3	raw	S1_0073	-0.48278126562699425	Zorya	gn73	protein 73
+Picard-T	S1	S1_sys3	raw	S1_0074	-0.4618188976055141	Zorya	gn74	protein 74
+Picard-T	S1	S1_sys3	raw	S1_0118	-0.40736911092866956	Zorya	NA	protein 118
+Picard-T	S1	S1_sys3	raw	S1_0011	0.3931530106426395	Zorya	gn11	protein 11
+Picard-T	S1	S1_sys3	raw	S1_0014	0.39165142722189317	Zorya	gn14	protein 14
+Picard-T	S1	S1_sys3	raw	S1_0047	-0.38009917507228225	Zorya	gn47	protein 47
+Picard-T	S1	S1_sys3	raw	S1_0006	0.3742030749679366	Zorya	gn6	protein 6
+Picard-T	S1	S1_sys3	raw	S1_0015	0.3670462577236683	Zorya	gn15	protein 15
+Picard-T	S1	S1_sys3	raw	S1_0042	-0.36162737465583644	Zorya	gn42	protein 42
+Picard-T	S1	S1_sys1	phase adjusted	S1_0014	0.8405049228394816	RM	gn14	protein 14
+Picard-T	S1	S1_sys1	phase adjusted	S1_0012	0.8104059055073918	RM	gn12	protein 12
+Picard-T	S1	S1_sys1	phase adjusted	S1_0011	0.8092330650094243	RM	gn11	protein 11
+Picard-T	S1	S1_sys1	phase adjusted	S1_0015	0.8062628312139155	RM	gn15	protein 15
+Picard-T	S1	S1_sys1	phase adjusted	S1_0010	0.7504243206266009	RM	gn10	protein 10
+Picard-T	S1	S1_sys1	phase adjusted	S1_0013	0.7359955626375804	RM	gn13	protein 13
+Picard-T	S1	S1_sys1	phase adjusted	S1_0074	-0.4893636839875484	RM	gn74	protein 74
+Picard-T	S1	S1_sys1	phase adjusted	S1_0040	-0.48434571872284893	RM	gn40	protein 40
+Picard-T	S1	S1_sys1	phase adjusted	S1_0046	-0.46117306598740077	RM	gn46	protein 46
+Picard-T	S1	S1_sys1	phase adjusted	S1_0090	-0.42962845696896246	RM	dup	protein 90
+Picard-T	S1	S1_sys2	phase adjusted	S1_0058	-0.7203250647337686	Gabija	gn58	protein 58
+Picard-T	S1	S1_sys2	phase adjusted	S1_0094	0.5806448963631672	Gabija	NA	protein 94
+Picard-T	S1	S1_sys2	phase adjusted	S1_0004	-0.5468080101295467	Gabija	gn4	protein 4
+Picard-T	S1	S1_sys2	phase adjusted	S1_0083	0.5238173179111365	Gabija	NA	protein 83
+Picard-T	S1	S1_sys2	phase adjusted	S1_0061	-0.5180848671872574	Gabija	gn61	protein 61
+Picard-T	S1	S1_sys2	phase adjusted	S1_0001	0.5167945423874254	Gabija	gn1	protein 1
+Picard-T	S1	S1_sys2	phase adjusted	S1_0047	0.5117392452225938	Gabija	gn47	protein 47
+Picard-T	S1	S1_sys2	phase adjusted	S1_0084	0.49860949075368294	Gabija	NA	protein 84
+Picard-T	S1	S1_sys2	phase adjusted	S1_0026	0.49620432402404474	Gabija	gn26	protein 26
+Picard-T	S1	S1_sys2	phase adjusted	S1_0091	-0.4907697388727591	Gabija	dup	protein 91
+Picard-T	S1	S1_sys3	phase adjusted	S1_0010	0.5229618512414728	Zorya	gn10	protein 10
+Picard-T	S1	S1_sys3	phase adjusted	S1_0073	-0.4719745154065271	Zorya	gn73	protein 73
+Picard-T	S1	S1_sys3	phase adjusted	S1_0011	0.46270164828210203	Zorya	gn11	protein 11
+Picard-T	S1	S1_sys3	phase adjusted	S1_0074	-0.43152517868580303	Zorya	gn74	protein 74
+Picard-T	S1	S1_sys3	phase adjusted	S1_0014	0.41269674068507295	Zorya	gn14	protein 14
+Picard-T	S1	S1_sys3	phase adjusted	S1_0118	-0.412690435978043	Zorya	NA	protein 118
+Picard-T	S1	S1_sys3	phase adjusted	S1_0098	-0.3986361705039797	Zorya	NA	protein 98
+Picard-T	S1	S1_sys3	phase adjusted	S1_0059	-0.36190116728812366	Zorya	gn59	protein 59
+Picard-T	S1	S1_sys3	phase adjusted	S1_0047	-0.3575659122860091	Zorya	gn47	protein 47
+Picard-T	S1	S1_sys3	phase adjusted	S1_0018	-0.3510181490436604	Zorya	gn18	protein 18
+Picard-T	S2	S2_sys1	raw	S2_0010	0.8611265049852096	RM	gn10	protein 10
+Picard-T	S2	S2_sys1	raw	S2_0015	0.846046886125728	RM	gn15	protein 15
+Picard-T	S2	S2_sys1	raw	S2_0011	0.8213230314917979	RM	gn11	protein 11
+Picard-T	S2	S2_sys1	raw	S2_0012	0.8001097022666666	RM	gn12	protein 12
+Picard-T	S2	S2_sys1	raw	S2_0013	0.7794677012124884	RM	gn13	protein 13
+Picard-T	S2	S2_sys1	raw	S2_0014	0.7352990820096826	RM	gn14	protein 14
+Picard-T	S2	S2_sys1	raw	S2_0043	-0.5189290526437054	RM	gn43	protein 43
+Picard-T	S2	S2_sys1	raw	S2_0072	-0.4920847805092378	RM	gn72	protein 72
+Picard-T	S2	S2_sys1	raw	S2_0023	-0.4836062435690707	RM	gn23	protein 23
+Picard-T	S2	S2_sys1	raw	S2_0051	-0.4750905234752307	RM	gn51	protein 51
+Picard-T	S2	S2_sys2	raw	S2_0069	0.7362727605672806	Gabija	gn69	protein 69
+Picard-T	S2	S2_sys2	raw	S2_0099	-0.7130522456421997	Gabija	NA	protein 99
+Picard-T	S2	S2_sys2	raw	S2_0017	-0.7061271885080395	Gabija	gn17	protein 17
+Picard-T	S2	S2_sys2	raw	S2_0065	-0.6882184115115799	Gabija	gn65	protein 65
+Picard-T	S2	S2_sys2	raw	S2_0066	-0.6686375516313666	Gabija	gn66	protein 66
+Picard-T	S2	S2_sys2	raw	S2_0113	0.6583418998938035	Gabija	NA	protein 113
+Picard-T	S2	S2_sys2	raw	S2_0070	0.6399080154115964	Gabija	gn70	protein 70
+Picard-T	S2	S2_sys2	raw	S2_0034	0.6373439058025987	Gabija	gn34	protein 34
+Picard-T	S2	S2_sys2	raw	S2_0067	-0.6258241674931228	Gabija	gn67	protein 67
+Picard-T	S2	S2_sys2	raw	S2_0031	0.618767136841529	Gabija	gn31	protein 31
+Picard-T	S2	S2_sys3	raw	S2_0053	-0.6124129872401513	Zorya	gn53	protein 53
+Picard-T	S2	S2_sys3	raw	S2_0063	-0.6067683076865361	Zorya	gn63	protein 63
+Picard-T	S2	S2_sys3	raw	S2_0110	0.5585800251821713	Zorya	NA	protein 110
+Picard-T	S2	S2_sys3	raw	S2_0036	0.5404589481189929	Zorya	gn36	protein 36
+Picard-T	S2	S2_sys3	raw	S2_0065	-0.5333049867106444	Zorya	gn65	protein 65
+Picard-T	S2	S2_sys3	raw	S2_0031	0.5005508952865854	Zorya	gn31	protein 31
+Picard-T	S2	S2_sys3	raw	S2_0050	-0.47942392730654565	Zorya	gn50	protein 50
+Picard-T	S2	S2_sys3	raw	S2_0099	-0.4749994100604524	Zorya	NA	protein 99
+Picard-T	S2	S2_sys3	raw	S2_0013	-0.4696630349369747	Zorya	gn13	protein 13
+Picard-T	S2	S2_sys3	raw	S2_0014	-0.4598757784691374	Zorya	gn14	protein 14
+Picard-T	S2	S2_sys1	phase adjusted	S2_0010	0.8662872239976886	RM	gn10	protein 10
+Picard-T	S2	S2_sys1	phase adjusted	S2_0015	0.8612625800326456	RM	gn15	protein 15
+Picard-T	S2	S2_sys1	phase adjusted	S2_0012	0.835062794341643	RM	gn12	protein 12
+Picard-T	S2	S2_sys1	phase adjusted	S2_0011	0.8274130852871022	RM	gn11	protein 11
+Picard-T	S2	S2_sys1	phase adjusted	S2_0014	0.8133402869899519	RM	gn14	protein 14
+Picard-T	S2	S2_sys1	phase adjusted	S2_0013	0.7979434866340787	RM	gn13	protein 13
+Picard-T	S2	S2_sys1	phase adjusted	S2_0051	-0.6113265093820671	RM	gn51	protein 51
+Picard-T	S2	S2_sys1	phase adjusted	S2_0043	-0.518496155085142	RM	gn43	protein 43
+Picard-T	S2	S2_sys1	phase adjusted	S2_0072	-0.5003702118806723	RM	gn72	protein 72
+Picard-T	S2	S2_sys1	phase adjusted	S2_0023	-0.4859889395658208	RM	gn23	protein 23
+Picard-T	S2	S2_sys2	phase adjusted	S2_0000	0.7820501735613057	Gabija	gn0	protein 0
+Picard-T	S2	S2_sys2	phase adjusted	S2_0046	0.7506966016483378	Gabija	gn46	protein 46
+Picard-T	S2	S2_sys2	phase adjusted	S2_0099	-0.7379948458179859	Gabija	NA	protein 99
+Picard-T	S2	S2_sys2	phase adjusted	S2_0069	0.7324232733847188	Gabija	gn69	protein 69
+Picard-T	S2	S2_sys2	phase adjusted	S2_0017	-0.6945447463954498	Gabija	gn17	protein 17
+Picard-T	S2	S2_sys2	phase adjusted	S2_0065	-0.6816424762912546	Gabija	gn65	protein 65
+Picard-T	S2	S2_sys2	phase adjusted	S2_0066	-0.6514882696792426	Gabija	gn66	protein 66
+Picard-T	S2	S2_sys2	phase adjusted	S2_0034	0.6501133465100478	Gabija	gn34	protein 34
+Picard-T	S2	S2_sys2	phase adjusted	S2_0047	-0.6446748585595319	Gabija	gn47	protein 47
+Picard-T	S2	S2_sys2	phase adjusted	S2_0113	0.6428346799125187	Gabija	NA	protein 113
+Picard-T	S2	S2_sys3	phase adjusted	S2_0053	-0.5436525454743496	Zorya	gn53	protein 53
+Picard-T	S2	S2_sys3	phase adjusted	S2_0063	-0.539324571804437	Zorya	gn63	protein 63
+Picard-T	S2	S2_sys3	phase adjusted	S2_0001	0.5392134142991114	Zorya	gn1	protein 1
+Picard-T	S2	S2_sys3	phase adjusted	S2_0000	0.5289142713348769	Zorya	gn0	protein 0
+Picard-T	S2	S2_sys3	phase adjusted	S2_0065	-0.5249928130565061	Zorya	gn65	protein 65
+Picard-T	S2	S2_sys3	phase adjusted	S2_0099	-0.5223042574827816	Zorya	NA	protein 99
+Picard-T	S2	S2_sys3	phase adjusted	S2_0046	0.5134457868634708	Zorya	gn46	protein 46
+Picard-T	S2	S2_sys3	phase adjusted	S2_0036	0.48811299824721244	Zorya	gn36	protein 36
+Picard-T	S2	S2_sys3	phase adjusted	S2_0082	0.48031127686103775	Zorya	NA	protein 82
+Picard-T	S2	S2_sys3	phase adjusted	S2_0110	0.464069152045355	Zorya	NA	protein 110
+iModulons	ecoli	ecoli_sys1	raw	b0011	0.8200688779206359	RM	gn11	product 11
+iModulons	ecoli	ecoli_sys1	raw	b0015	0.8120448194659947	RM	gn15	product 15
+iModulons	ecoli	ecoli_sys1	raw	b0014	0.7799865277894272	RM	gn14	product 14
+iModulons	ecoli	ecoli_sys1	raw	b0012	0.7424454849766083	RM	gn12	product 12
+iModulons	ecoli	ecoli_sys1	raw	b0013	0.7215747675188606	RM	gn13	product 13
+iModulons	ecoli	ecoli_sys1	raw	b0010	0.6677584850626889	RM	gn10	product 10
+iModulons	ecoli	ecoli_sys1	raw	b0036	-0.4470975611318377	RM	gn36	product 36
+iModulons	ecoli	ecoli_sys1	raw	b0039	-0.3597122550791606	RM	gn39	product 39
+iModulons	ecoli	ecoli_sys1	raw	b0027	-0.35397948612986424	RM	gn27	product 27
+iModulons	ecoli	ecoli_sys1	raw	b0002	-0.3533302648980687	RM	gn2	product 2
+iModulons	ecoli	ecoli_sys2	raw	b0001	-0.8402064856565064	Gabija	gn1	product 1
+iModulons	ecoli	ecoli_sys2	raw	b0083	-0.8367826517642009	Gabija	NA	product 83
+iModulons	ecoli	ecoli_sys2	raw	b0060	0.7672971539626391	Gabija	gn60	product 60
+iModulons	ecoli	ecoli_sys2	raw	b0084	-0.7080403744486838	Gabija	NA	product 84
+iModulons	ecoli	ecoli_sys2	raw	b0087	-0.7035465801605555	Gabija	NA	product 87
+iModulons	ecoli	ecoli_sys2	raw	b0079	0.6769243383929409	Gabija	gn79	product 79
+iModulons	ecoli	ecoli_sys2	raw	b0070	0.6565908068317443	Gabija	gn70	product 70
+iModulons	ecoli	ecoli_sys2	raw	b0075	0.6419248949604611	Gabija	gn75	product 75
+iModulons	ecoli	ecoli_sys2	raw	b0069	-0.6349140285734978	Gabija	gn69	product 69
+iModulons	ecoli	ecoli_sys2	raw	b0042	0.60773308291256245	Gabija	gn42	product 42
+iModulons	ecoli	ecoli_sys3	raw	b0114	-0.43170535371665336	Zorya	NA	product 114
+iModulons	ecoli	ecoli_sys3	raw	b0116	-0.4055699649836572	Zorya	NA	product 116
+iModulons	ecoli	ecoli_sys3	raw	b0021	-0.39143958451773	Zorya	gn21	product 21
+iModulons	ecoli	ecoli_sys3	raw	b0020	-0.33962264978668416	Zorya	gn20	product 20
+iModulons	ecoli	ecoli_sys3	raw	b0017	-0.3088867952840706	Zorya	gn17	product 17
+iModulons	ecoli	ecoli_sys3	raw	b0089	-0.28741302673979	Zorya	NA	product 89
+iModulons	ecoli	ecoli_sys3	raw	b0045	0.28548397537402226	Zorya	gn45	product 45
+iModulons	ecoli	ecoli_sys3	raw	b0023	-0.2819585314866896	Zorya	gn23	product 23
+iModulons	ecoli	ecoli_sys3	raw	b0084	-0.2792243750075538	Zorya	NA	product 84
+iModulons	ecoli	ecoli_sys3	raw	b0024	-0.259441117654915	Zorya	gn24	product 24
+iModulons	paeruginosa	paeruginosa_sys1	raw	PA0010	0.8651706805290718	RM	NA	product 10
+iModulons	paeruginosa	paeruginosa_sys1	raw	PA0013	0.851926409763731	RM	NA	product 13
+iModulons	paeruginosa	paeruginosa_sys1	raw	PA0012	0.8418072763940718	RM	NA	product 12
+iModulons	paeruginosa	paeruginosa_sys1	raw	PA0014	0.8140956504924147	RM	NA	product 14
+iModulons	paeruginosa	paeruginosa_sys1	raw	PA0015	0.7905079732122492	RM	NA	product 15
+iModulons	paeruginosa	paeruginosa_sys1	raw	PA0011	0.7882361347499368	RM	NA	product 11
+iModulons	paeruginosa	paeruginosa_sys1	raw	PA0069	-0.5604527252666808	RM	NA	product 69
+iModulons	paeruginosa	paeruginosa_sys1	raw	PA0083	-0.517618731540371	RM	NA	product 83
+iModulons	paeruginosa	paeruginosa_sys1	raw	PA0027	-0.4651270454146303	RM	NA	product 27
+iModulons	paeruginosa	paeruginosa_sys1	raw	PA0054	-0.4613545675894849	RM	NA	product 54
+iModulons	paeruginosa	paeruginosa_sys2	raw	PA0060	0.5924714168855635	Gabija	NA	product 60
+iModulons	paeruginosa	paeruginosa_sys2	raw	PA0037	-0.5730524291702206	Gabija	NA	product 37
+iModulons	paeruginosa	paeruginosa_sys2	raw	PA0088	0.5420743965855231	Gabija	NA	product 88
+iModulons	paeruginosa	paeruginosa_sys2	raw	PA0049	-0.5285630263042371	Gabija	NA	product 49
+iModulons	paeruginosa	paeruginosa_sys2	raw	PA0032	0.5059814069876089	Gabija	NA	product 32
+iModulons	paeruginosa	paeruginosa_sys2	raw	PA0007	0.49189472474607004	Gabija	NA	product 7
+iModulons	paeruginosa	paeruginosa_sys2	raw	PA0028	-0.4578502218438193	Gabija	NA	product 28
+iModulons	paeruginosa	paeruginosa_sys2	raw	PA0099	0.4556338015281112	Gabija	NA	product 99
+iModulons	paeruginosa	paeruginosa_sys2	raw	PA0070	-0.4553876406204549	Gabija	NA	product 70
+iModulons	paeruginosa	paeruginosa_sys2	raw	PA0021	0.4477041324439407	Gabija	NA	product 21
+iModulons	paeruginosa	paeruginosa_sys3	raw	PA0097	-0.5328772375478427	Zorya	NA	product 97
+iModulons	paeruginosa	paeruginosa_sys3	raw	PA0019	0.4184702722383018	Zorya	NA	product 19
+iModulons	paeruginosa	paeruginosa_sys3	raw	PA0031	-0.37496386835547707	Zorya	NA	product 31
+iModulons	paeruginosa	paeruginosa_sys3	raw	PA0044	-0.3616329163154952	Zorya	NA	product 44
+iModulons	paeruginosa	paeruginosa_sys3	raw	PA0090	-0.3306354168366416	Zorya	NA	product 90
+iModulons	paeruginosa	paeruginosa_sys3	raw	PA0022	0.31923463983594674	Zorya	NA	product 22
+iModulons	paeruginosa	paeruginosa_sys3	raw	PA0045	-0.3144193876966789	Zorya	NA	product 45
+iModulons	paeruginosa	paeruginosa_sys3	raw	PA0118	-0.31008234872081625	Zorya	NA	product 118
+iModulons	paeruginosa	paeruginosa_sys3	raw	PA0082	-0.29378463646617903	Zorya	NA	product 82
+iModulons	paeruginosa	paeruginosa_sys3	raw	PA0024	0.29199950430872196	Zorya	NA	product 24
+iModulons	salmonella	salmonella_sys1	raw	STM0012	0.8628859282726615	RM	NA	product 12
+iModulons	salmonella	salmonella_sys1	raw	STM0014	0.8433101107955678	RM	NA	product 14
+iModulons	salmonella	salmonella_sys1	raw	STM0015	0.8341071514968094	RM	NA	product 15
+iModulons	salmonella	salmonella_sys1	raw	STM0013	0.8101776973775773	RM	NA	product 13
+iModulons	salmonella	salmonella_sys1	raw	STM0010	0.795728547074911	RM	NA	product 10
+iModulons	salmonella	salmonella_sys1	raw	STM0011	0.7939805455524139	RM	NA	product 11
+iModulons	salmonella	salmonella_sys1	raw	STM0060	-0.43622949820519014	RM	NA	product 60
+iModulons	salmonella	salmonella_sys1	raw	STM0047	-0.41064009495337805	RM	NA	product 47
+iModulons	salmonella	salmonella_sys1	raw	STM0031	-0.39213241913949787	RM	NA	product 31
+iModulons	salmonella	salmonella_sys1	raw	STM0112	-0.3875163122292166	RM	NA	product 112
+iModulons	salmonella	salmonella_sys2	raw	STM0084	0.6612910884458575	Gabija	NA	product 84
+iModulons	salmonella	salmonella_sys2	raw	STM0056	0.6415243176148616	Gabija	NA	product 56
+iModulons	salmonella	salmonella_sys2	raw	STM0050	-0.6218819880132679	Gabija	NA	product 50
+iModulons	salmonella	salmonella_sys2	raw	STM0110	0.6213833271146187	Gabija	NA	product 110
+iModulons	salmonella	salmonella_sys2	raw	STM0071	-0.5957807118871183	Gabija	NA	product 71
+iModulons	salmonella	salmonella_sys2	raw	STM0030	-0.5636073544399824	Gabija	recA	product 30
+iModulons	salmonella	salmonella_sys2	raw	STM0116	-0.5445743675537378	Gabija	NA	product 116
+iModulons	salmonella	salmonella_sys2	raw	STM0119	0.5437343302052451	Gabija	NA	product 119
+iModulons	salmonella	salmonella_sys2	raw	STM0074	0.5219328403924803	Gabija	NA	product 74
+iModulons	salmonella	salmonella_sys2	raw	STM0035	0.5168736314327079	Gabija	NA	product 35
+iModulons	salmonella	salmonella_sys3	raw	STM0052	-0.3591028774087512	Zorya	NA	product 52
+iModulons	salmonella	salmonella_sys3	raw	STM0082	0.3303039287176026	Zorya	NA	product 82
+iModulons	salmonella	salmonella_sys3	raw	STM0044	0.31995220379187356	Zorya	NA	product 44
+iModulons	salmonella	salmonella_sys3	raw	STM0072	0.3091909212574682	Zorya	NA	product 72
+iModulons	salmonella	salmonella_sys3	raw	STM0086	-0.2983659381742949	Zorya	NA	product 86
+iModulons	salmonella	salmonella_sys3	raw	STM0092	-0.27216373793931914	Zorya	NA	product 92
+iModulons	salmonella	salmonella_sys3	raw	STM0091	0.2704807613255014	Zorya	NA	product 91
+iModulons	salmonella	salmonella_sys3	raw	STM0068	-0.26623190087900384	Zorya	NA	product 68
+iModulons	salmonella	salmonella_sys3	raw	STM0040	-0.23841302956377966	Zorya	NA	product 40
+iModulons	salmonella	salmonella_sys3	raw	STM0081	-0.2320344088130712	Zorya	NA	product 81

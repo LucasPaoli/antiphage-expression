@@ -1,0 +1,7 @@
+reference	Chr	Geneid	defense_type	defense_subtype	defense_system	defense_genes_count	defense_annotation	in_expression_data	imodulons_gene_Id	gene_name	system_localization	element
+ecoli	chr	b0201	Cas	Cas	CAS_1	4	Cas__mock	TRUE	b0201		chromosome	
+ecoli	chr	b0171	Cas	Cas	CAS_1	4	Cas__mock	TRUE	b0171		chromosome	
+ecoli	chr	b0048	Cas	Cas	CAS_1	4	Cas__mock	TRUE	b0048		chromosome	
+ecoli	chr	b0047	Cas	Cas	CAS_1	4	Cas__mock	TRUE	b0047		chromosome	
+ecoli	chr	b0293	Lit	Lit	Lit_2	2	Lit__mock	TRUE	b0293		chromosome	
+ecoli	chr	b0211	Lit	Lit	Lit_2	2	Lit__mock	TRUE	b0211		chromosome	

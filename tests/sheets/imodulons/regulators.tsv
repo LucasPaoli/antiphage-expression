@@ -1,0 +1,9 @@
+reference	island_name	regulator	type	target	corr
+ecoli	ecoli_I1	b0060	regulator vs island	ecoli_sysA	0.9858600099796462
+ecoli	ecoli_I1	b0060	regulator vs island	ecoli_sysD	0.9664352447084132
+ecoli	ecoli_I1	b0060	regulator vs nearby	median	-0.2097372580545381
+ecoli	ecoli_I1	b0060	regulator vs all	median	-0.10761894833578022
+paeruginosa	paeruginosa_I1	PA0060	regulator vs island	paeruginosa_sysA	0.9784540415769646
+paeruginosa	paeruginosa_I1	PA0060	regulator vs island	paeruginosa_sysD	0.9568596326408285
+paeruginosa	paeruginosa_I1	PA0060	regulator vs nearby	median	0.11910708547107625
+paeruginosa	paeruginosa_I1	PA0060	regulator vs all	median	-0.10838985187141176

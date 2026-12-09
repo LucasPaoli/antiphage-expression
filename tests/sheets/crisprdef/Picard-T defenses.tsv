@@ -1,0 +1,9 @@
+reference	Chr	Geneid	defense_system	defense_type	defense_subtype	defense_genes_count	defense_annotation	system_localization	element
+BW25113	contig_1	BW25113_0001	BW25113_cas	CRISPR-Cas	CAS_Class1-Subtype-I-E	4	cas3	chromosome	
+BW25113	contig_1	BW25113_0002	BW25113_cas	CRISPR-Cas	CAS_Class1-Subtype-I-E	4	cas8e	chromosome	
+BW25113	contig_1	BW25113_0003	BW25113_cas	CRISPR-Cas	CAS_Class1-Subtype-I-E	4	cas7	chromosome	
+BW25113	contig_1	BW25113_0004	BW25113_cas	CRISPR-Cas	CAS_Class1-Subtype-I-E	4	cas1	chromosome	
+S2	contig_1	S2_0001	S2_cas	CRISPR-Cas	CAS_Class1-Subtype-I-E	4	cas3	chromosome	
+S2	contig_1	S2_0002	S2_cas	CRISPR-Cas	CAS_Class1-Subtype-I-E	4	cas8e	chromosome	
+S2	contig_1	S2_0003	S2_cas	CRISPR-Cas	CAS_Class1-Subtype-I-E	4	cas7	chromosome	
+S2	contig_1	S2_0004	S2_cas	CRISPR-Cas	CAS_Class1-Subtype-I-E	4	cas1	chromosome	

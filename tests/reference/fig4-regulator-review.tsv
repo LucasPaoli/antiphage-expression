@@ -1,0 +1,12 @@
+context	reference	window	Geneid	gene_name	product	distance_bp	sheet_note	tf	indirect	flagged	dedicated_targets	candidate	kind	reason	tested
+Island	S1	S1_I1	S1_004	alpA	HTH-type transcriptional regulator	0	candidate_regulator	TRUE	FALSE	TRUE	NA	TRUE	TF	transcription factor	FALSE
+Island	S1	S1_I1	S1_006	NA	Response receiver domain-containing protein	0	response_receiver	FALSE	TRUE	FALSE	NA	TRUE	indirect	indirect regulator (Sheet note)	FALSE
+Island	S1	S1_I1	S1_013	NA	HTH-type transcriptional regulator	0	NA	TRUE	FALSE	FALSE	NA	TRUE	TF	transcription factor	FALSE
+Island	S2	S2_I1	S2_004	gn4	HTH-type transcriptional regulator	0	candidate_regulator	TRUE	FALSE	TRUE	NA	TRUE	TF	transcription factor	FALSE
+Island	S2	S2_I1	S2_006	NA	Response receiver domain-containing protein	0	response_receiver	FALSE	TRUE	FALSE	NA	TRUE	indirect	indirect regulator (Sheet note)	FALSE
+Lone system	S1	S1_sysL	S1_042	NA	LysR family transcriptional regulator	200	NA	TRUE	FALSE	FALSE	NA	TRUE	TF	transcription factor	FALSE
+Lone system	S1	S1_sysL	S1_044	dhaR	dihydroxyacetone kinase operon transcriptional regulator	2200	NA	TRUE	FALSE	FALSE	dhaK	FALSE	NA	TF of a dedicated operon in the window: dhaK	FALSE
+Lone system	S1	S1_sysL	S1_046	alpA	AlpA family phage regulatory protein	4200	NA	TRUE	FALSE	FALSE	NA	TRUE	TF	transcription factor	FALSE
+Lone system	S1	S1_sysL	S1_047	alpA	AlpA family phage regulatory protein	5200	NA	TRUE	FALSE	FALSE	NA	TRUE	TF	transcription factor	FALSE
+Lone system	S2	S2_sysL	S2_042	NA	LysR family transcriptional regulator	200	NA	TRUE	FALSE	FALSE	NA	TRUE	TF	transcription factor	FALSE
+Lone system	S2	S2_sysL	S2_044	dhaR	dihydroxyacetone kinase operon transcriptional regulator	2200	NA	TRUE	FALSE	FALSE	dhaK	FALSE	NA	TF of a dedicated operon in the window: dhaK	FALSE

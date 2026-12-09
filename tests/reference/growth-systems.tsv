@@ -1,0 +1,265 @@
+dataset	genome	samples	centring	method	marker	adjustment	defense_system	gc_decile	corr	n_markers	background_median_abs	abs_percentile	signed_percentile	gc_matched_percentile	defense_type
+Picard-T	S1	conditions	none	pearson	markers	AT adjusted	S1_sys1	4	0.97169649179212	12	0.125914796727382	100	100	100	RM
+Picard-T	S1	conditions	none	pearson	markers	AT adjusted	S1_sys2	8	-0.0892613751360289	12	0.125914796727382	37.3737373737374	27.2727272727273	NA	Gabija
+Picard-T	S1	conditions	none	pearson	markers	AT adjusted	S1_sys3	7	0.208165640320241	12	0.125914796727382	75.7575757575758	84.8484848484848	81.8181818181818	Zorya
+Picard-T	S1	conditions	none	pearson	markers	raw	S1_sys1	4	0.970123654510825	12	0.125639222729666	100	100	100	RM
+Picard-T	S1	conditions	none	pearson	markers	raw	S1_sys2	8	0.0211797360255235	12	0.125639222729666	13.1313131313131	50.5050505050505	NA	Gabija
+Picard-T	S1	conditions	none	pearson	markers	raw	S1_sys3	7	0.162105736007538	12	0.125639222729666	62.6262626262626	78.7878787878788	63.6363636363636	Zorya
+Picard-T	S1	conditions	none	spearman	markers	AT adjusted	S1_sys1	4	0.961290322580645	12	0.102558398220245	100	100	100	RM
+Picard-T	S1	conditions	none	spearman	markers	AT adjusted	S1_sys2	8	0.0140155728587319	12	0.102558398220245	6.06060606060606	48.4848484848485	NA	Gabija
+Picard-T	S1	conditions	none	spearman	markers	AT adjusted	S1_sys3	7	0.18754171301446	12	0.102558398220245	77.7777777777778	87.8787878787879	81.8181818181818	Zorya
+Picard-T	S1	conditions	none	spearman	markers	raw	S1_sys1	4	0.944827586206896	12	0.119021134593993	100	100	100	RM
+Picard-T	S1	conditions	none	spearman	markers	raw	S1_sys2	8	0.0985539488320356	12	0.119021134593993	39.3939393939394	67.6767676767677	NA	Gabija
+Picard-T	S1	conditions	none	spearman	markers	raw	S1_sys3	7	0.121690767519466	12	0.119021134593993	51.5151515151515	72.7272727272727	45.4545454545455	Zorya
+Picard-T	S1	runs	none	pearson	markers	AT adjusted	S1_sys1	4	0.970954994345241	12	0.115588893987321	100	100	100	RM
+Picard-T	S1	runs	none	pearson	markers	AT adjusted	S1_sys2	8	-0.0861385722860416	12	0.115588893987321	37.3737373737374	27.2727272727273	NA	Gabija
+Picard-T	S1	runs	none	pearson	markers	AT adjusted	S1_sys3	7	0.197865213128059	12	0.115588893987321	75.7575757575758	85.8585858585859	81.8181818181818	Zorya
+Picard-T	S1	runs	none	pearson	markers	raw	S1_sys1	4	0.972487577559788	12	0.125531574703207	100	100	100	RM
+Picard-T	S1	runs	none	pearson	markers	raw	S1_sys2	8	0.0370531301903456	12	0.125531574703207	19.1919191919192	55.5555555555556	NA	Gabija
+Picard-T	S1	runs	none	pearson	markers	raw	S1_sys3	7	0.153028285201738	12	0.125531574703207	59.5959595959596	76.7676767676768	54.5454545454545	Zorya
+Picard-T	S1	runs	none	spearman	markers	AT adjusted	S1_sys1	4	0.949041400388997	12	0.102861906085024	100	100	100	RM
+Picard-T	S1	runs	none	spearman	markers	AT adjusted	S1_sys2	8	0.0619060850236177	12	0.102861906085024	27.2727272727273	57.5757575757576	NA	Gabija
+Picard-T	S1	runs	none	spearman	markers	AT adjusted	S1_sys3	7	0.181439288691303	12	0.102861906085024	75.7575757575758	85.8585858585859	72.7272727272727	Zorya
+Picard-T	S1	runs	none	spearman	markers	raw	S1_sys1	4	0.9536537927202	12	0.122589608224507	100	100	100	RM
+Picard-T	S1	runs	none	spearman	markers	raw	S1_sys2	8	0.116643512086691	12	0.122589608224507	48.4848484848485	71.7171717171717	NA	Gabija
+Picard-T	S1	runs	none	spearman	markers	raw	S1_sys3	7	0.0965268130036121	12	0.122589608224507	40.4040404040404	65.6565656565657	27.2727272727273	Zorya
+Picard-T	S2	conditions	none	pearson	markers	AT adjusted	S2_sys1	6	0.389439511171414	12	0.136979110894411	96.969696969697	100	100	RM
+Picard-T	S2	conditions	none	pearson	markers	AT adjusted	S2_sys2	7	0.146884320954178	12	0.136979110894411	53.5353535353535	87.8787878787879	NA	Gabija
+Picard-T	S2	conditions	none	pearson	markers	AT adjusted	S2_sys3	2	0.163773891771812	12	0.136979110894411	61.6161616161616	91.9191919191919	80	Zorya
+Picard-T	S2	conditions	none	pearson	markers	raw	S2_sys1	6	0.343260628445122	12	0.119717162179238	94.9494949494949	98.989898989899	100	RM
+Picard-T	S2	conditions	none	pearson	markers	raw	S2_sys2	7	-0.0102486009648054	12	0.119717162179238	9.09090909090909	66.6666666666667	NA	Gabija
+Picard-T	S2	conditions	none	pearson	markers	raw	S2_sys3	2	0.0966679159758012	12	0.119717162179238	41.4141414141414	84.8484848484848	80	Zorya
+Picard-T	S2	conditions	none	spearman	markers	AT adjusted	S2_sys1	6	0.389543937708565	12	0.121690767519466	97.979797979798	100	100	RM
+Picard-T	S2	conditions	none	spearman	markers	AT adjusted	S2_sys2	7	0.2146829810901	12	0.121690767519466	74.7474747474748	93.9393939393939	NA	Gabija
+Picard-T	S2	conditions	none	spearman	markers	AT adjusted	S2_sys3	2	0.109677419354839	12	0.121690767519466	44.4444444444444	85.8585858585859	90	Zorya
+Picard-T	S2	conditions	none	spearman	markers	raw	S2_sys1	6	0.317908787541713	12	0.125250278086763	94.9494949494949	98.989898989899	100	RM
+Picard-T	S2	conditions	none	spearman	markers	raw	S2_sys2	7	-0.0380422691879867	12	0.125250278086763	16.1616161616162	61.6161616161616	NA	Gabija
+Picard-T	S2	conditions	none	spearman	markers	raw	S2_sys3	2	0.0660734149054505	12	0.125250278086763	24.2424242424242	80.8080808080808	80	Zorya
+Picard-T	S2	runs	none	pearson	markers	AT adjusted	S2_sys1	6	0.363512737106303	12	0.127289336642921	94.9494949494949	100	100	RM
+Picard-T	S2	runs	none	pearson	markers	AT adjusted	S2_sys2	7	0.19263707375285	12	0.127289336642921	68.6868686868687	91.9191919191919	NA	Gabija
+Picard-T	S2	runs	none	pearson	markers	AT adjusted	S2_sys3	2	0.1893200207523	12	0.127289336642921	67.6767676767677	90.9090909090909	80	Zorya
+Picard-T	S2	runs	none	pearson	markers	raw	S2_sys1	6	0.347611503403751	12	0.119021687032537	96.969696969697	100	100	RM
+Picard-T	S2	runs	none	pearson	markers	raw	S2_sys2	7	-0.00273845218629146	12	0.119021687032537	0	70.7070707070707	NA	Gabija
+Picard-T	S2	runs	none	pearson	markers	raw	S2_sys3	2	0.106784869861311	12	0.119021687032537	44.4444444444444	84.8484848484848	90	Zorya
+Picard-T	S2	runs	none	spearman	markers	AT adjusted	S2_sys1	6	0.359877743817727	12	0.125812725757155	96.969696969697	100	100	RM
+Picard-T	S2	runs	none	spearman	markers	AT adjusted	S2_sys2	7	0.211503195332037	12	0.125812725757155	74.7474747474748	93.9393939393939	NA	Gabija
+Picard-T	S2	runs	none	spearman	markers	AT adjusted	S2_sys3	2	0.13198110586274	12	0.125812725757155	51.5151515151515	84.8484848484848	80	Zorya
+Picard-T	S2	runs	none	spearman	markers	raw	S2_sys1	6	0.324034454015004	12	0.124645734926369	95.959595959596	98.989898989899	100	RM
+Picard-T	S2	runs	none	spearman	markers	raw	S2_sys2	7	-0.0496248958043901	12	0.124645734926369	22.2222222222222	56.5656565656566	NA	Gabija
+Picard-T	S2	runs	none	spearman	markers	raw	S2_sys3	2	0.0666296193387052	12	0.124645734926369	31.3131313131313	80.8080808080808	80	Zorya
+iModulons	ecoli	conditions	project centred	pearson	markers	AT adjusted	ecoli_sys1	4	0.979750289363096	12	0.111984768433106	100	100	NA	RM
+iModulons	ecoli	conditions	project centred	pearson	markers	AT adjusted	ecoli_sys2	2	0.201121358317729	12	0.111984768433106	74.7474747474748	84.8484848484848	72.7272727272727	Gabija
+iModulons	ecoli	conditions	project centred	pearson	markers	AT adjusted	ecoli_sys3	5	0.0973216731797981	12	0.111984768433106	47.4747474747475	66.6666666666667	50	Zorya
+iModulons	ecoli	conditions	project centred	pearson	markers	raw	ecoli_sys1	4	0.98050538612677	12	0.0926717810101918	100	100	NA	RM
+iModulons	ecoli	conditions	project centred	pearson	markers	raw	ecoli_sys2	2	0.17426113795745	12	0.0926717810101918	71.7171717171717	83.8383838383838	72.7272727272727	Gabija
+iModulons	ecoli	conditions	project centred	pearson	markers	raw	ecoli_sys3	5	0.0996596169645863	12	0.0926717810101918	50.5050505050505	70.7070707070707	50	Zorya
+iModulons	ecoli	conditions	project centred	spearman	markers	AT adjusted	ecoli_sys1	4	0.973545966228893	12	0.108818011257036	100	100	NA	RM
+iModulons	ecoli	conditions	project centred	spearman	markers	AT adjusted	ecoli_sys2	2	0.19249530956848	12	0.108818011257036	74.7474747474748	85.8585858585859	81.8181818181818	Gabija
+iModulons	ecoli	conditions	project centred	spearman	markers	AT adjusted	ecoli_sys3	5	0.0863039399624765	12	0.108818011257036	42.4242424242424	65.6565656565657	50	Zorya
+iModulons	ecoli	conditions	project centred	spearman	markers	raw	ecoli_sys1	4	0.971669793621013	12	0.108818011257036	100	100	NA	RM
+iModulons	ecoli	conditions	project centred	spearman	markers	raw	ecoli_sys2	2	0.13639774859287	12	0.108818011257036	61.6161616161616	77.7777777777778	72.7272727272727	Gabija
+iModulons	ecoli	conditions	project centred	spearman	markers	raw	ecoli_sys3	5	0.0609756097560976	12	0.108818011257036	24.2424242424242	56.5656565656566	50	Zorya
+iModulons	ecoli	conditions	reference centred	pearson	markers	AT adjusted	ecoli_sys1	4	0.978413084010894	12	0.104261735483923	100	100	NA	RM
+iModulons	ecoli	conditions	reference centred	pearson	markers	AT adjusted	ecoli_sys2	2	0.188290700006243	12	0.104261735483923	73.7373737373737	84.8484848484848	72.7272727272727	Gabija
+iModulons	ecoli	conditions	reference centred	pearson	markers	AT adjusted	ecoli_sys3	5	0.0895525442224108	12	0.104261735483923	47.4747474747475	68.6868686868687	50	Zorya
+iModulons	ecoli	conditions	reference centred	pearson	markers	raw	ecoli_sys1	4	0.979995188075269	12	0.092764288006156	100	100	NA	RM
+iModulons	ecoli	conditions	reference centred	pearson	markers	raw	ecoli_sys2	2	0.163943499235624	12	0.092764288006156	70.7070707070707	81.8181818181818	72.7272727272727	Gabija
+iModulons	ecoli	conditions	reference centred	pearson	markers	raw	ecoli_sys3	5	0.0909883595624225	12	0.092764288006156	49.4949494949495	69.6969696969697	50	Zorya
+iModulons	ecoli	conditions	reference centred	spearman	markers	AT adjusted	ecoli_sys1	4	0.977298311444653	12	0.09906191369606	100	100	NA	RM
+iModulons	ecoli	conditions	reference centred	spearman	markers	AT adjusted	ecoli_sys2	2	0.192870544090056	12	0.09906191369606	76.7676767676768	86.8686868686869	81.8181818181818	Gabija
+iModulons	ecoli	conditions	reference centred	spearman	markers	AT adjusted	ecoli_sys3	5	0.0868667917448405	12	0.09906191369606	45.4545454545455	69.6969696969697	60	Zorya
+iModulons	ecoli	conditions	reference centred	spearman	markers	raw	ecoli_sys1	4	0.973170731707317	12	0.108067542213884	100	100	NA	RM
+iModulons	ecoli	conditions	reference centred	spearman	markers	raw	ecoli_sys2	2	0.132645403377111	12	0.108067542213884	60.6060606060606	77.7777777777778	72.7272727272727	Gabija
+iModulons	ecoli	conditions	reference centred	spearman	markers	raw	ecoli_sys3	5	0.0602251407129456	12	0.108067542213884	28.2828282828283	62.6262626262626	50	Zorya
+iModulons	ecoli	conditions	uncentred	pearson	markers	AT adjusted	ecoli_sys1	4	0.98027562451702	12	0.102993052097153	100	100	NA	RM
+iModulons	ecoli	conditions	uncentred	pearson	markers	AT adjusted	ecoli_sys2	2	0.236612164955277	12	0.102993052097153	81.8181818181818	89.8989898989899	81.8181818181818	Gabija
+iModulons	ecoli	conditions	uncentred	pearson	markers	AT adjusted	ecoli_sys3	5	0.0948552075391463	12	0.102993052097153	46.4646464646465	66.6666666666667	50	Zorya
+iModulons	ecoli	conditions	uncentred	pearson	markers	raw	ecoli_sys1	4	0.980916622393564	12	0.093180537263871	100	100	NA	RM
+iModulons	ecoli	conditions	uncentred	pearson	markers	raw	ecoli_sys2	2	0.16292051524522	12	0.093180537263871	69.6969696969697	81.8181818181818	72.7272727272727	Gabija
+iModulons	ecoli	conditions	uncentred	pearson	markers	raw	ecoli_sys3	5	0.0956854735079497	12	0.093180537263871	50.5050505050505	70.7070707070707	50	Zorya
+iModulons	ecoli	conditions	uncentred	spearman	markers	AT adjusted	ecoli_sys1	4	0.973733583489681	12	0.114821763602251	100	100	NA	RM
+iModulons	ecoli	conditions	uncentred	spearman	markers	AT adjusted	ecoli_sys2	2	0.224577861163227	12	0.114821763602251	79.7979797979798	88.8888888888889	72.7272727272727	Gabija
+iModulons	ecoli	conditions	uncentred	spearman	markers	AT adjusted	ecoli_sys3	5	0.0878048780487805	12	0.114821763602251	39.3939393939394	64.6464646464647	50	Zorya
+iModulons	ecoli	conditions	uncentred	spearman	markers	raw	ecoli_sys1	4	0.979174484052533	12	0.110506566604128	100	100	NA	RM
+iModulons	ecoli	conditions	uncentred	spearman	markers	raw	ecoli_sys2	2	0.14671669793621	12	0.110506566604128	62.6262626262626	78.7878787878788	72.7272727272727	Gabija
+iModulons	ecoli	conditions	uncentred	spearman	markers	raw	ecoli_sys3	5	0.0536585365853659	12	0.110506566604128	22.2222222222222	55.5555555555556	50	Zorya
+iModulons	ecoli	samples	project centred	pearson	markers	AT adjusted	ecoli_sys1	4	0.979750289363096	12	0.111984768433106	100	100	NA	RM
+iModulons	ecoli	samples	project centred	pearson	markers	AT adjusted	ecoli_sys2	2	0.201121358317729	12	0.111984768433106	74.7474747474748	84.8484848484848	72.7272727272727	Gabija
+iModulons	ecoli	samples	project centred	pearson	markers	AT adjusted	ecoli_sys3	5	0.0973216731797981	12	0.111984768433106	47.4747474747475	66.6666666666667	50	Zorya
+iModulons	ecoli	samples	project centred	pearson	markers	raw	ecoli_sys1	4	0.98050538612677	12	0.0926717810101918	100	100	NA	RM
+iModulons	ecoli	samples	project centred	pearson	markers	raw	ecoli_sys2	2	0.17426113795745	12	0.0926717810101918	71.7171717171717	83.8383838383838	72.7272727272727	Gabija
+iModulons	ecoli	samples	project centred	pearson	markers	raw	ecoli_sys3	5	0.0996596169645863	12	0.0926717810101918	50.5050505050505	70.7070707070707	50	Zorya
+iModulons	ecoli	samples	project centred	spearman	markers	AT adjusted	ecoli_sys1	4	0.973545966228893	12	0.108818011257036	100	100	NA	RM
+iModulons	ecoli	samples	project centred	spearman	markers	AT adjusted	ecoli_sys2	2	0.19249530956848	12	0.108818011257036	74.7474747474748	85.8585858585859	81.8181818181818	Gabija
+iModulons	ecoli	samples	project centred	spearman	markers	AT adjusted	ecoli_sys3	5	0.0863039399624765	12	0.108818011257036	42.4242424242424	65.6565656565657	50	Zorya
+iModulons	ecoli	samples	project centred	spearman	markers	raw	ecoli_sys1	4	0.971669793621013	12	0.108818011257036	100	100	NA	RM
+iModulons	ecoli	samples	project centred	spearman	markers	raw	ecoli_sys2	2	0.13639774859287	12	0.108818011257036	61.6161616161616	77.7777777777778	72.7272727272727	Gabija
+iModulons	ecoli	samples	project centred	spearman	markers	raw	ecoli_sys3	5	0.0609756097560976	12	0.108818011257036	24.2424242424242	56.5656565656566	50	Zorya
+iModulons	ecoli	samples	reference centred	pearson	markers	AT adjusted	ecoli_sys1	4	0.978413084010894	12	0.104261735483923	100	100	NA	RM
+iModulons	ecoli	samples	reference centred	pearson	markers	AT adjusted	ecoli_sys2	2	0.188290700006243	12	0.104261735483923	73.7373737373737	84.8484848484848	72.7272727272727	Gabija
+iModulons	ecoli	samples	reference centred	pearson	markers	AT adjusted	ecoli_sys3	5	0.0895525442224108	12	0.104261735483923	47.4747474747475	68.6868686868687	50	Zorya
+iModulons	ecoli	samples	reference centred	pearson	markers	raw	ecoli_sys1	4	0.979995188075269	12	0.092764288006156	100	100	NA	RM
+iModulons	ecoli	samples	reference centred	pearson	markers	raw	ecoli_sys2	2	0.163943499235624	12	0.092764288006156	70.7070707070707	81.8181818181818	72.7272727272727	Gabija
+iModulons	ecoli	samples	reference centred	pearson	markers	raw	ecoli_sys3	5	0.0909883595624225	12	0.092764288006156	49.4949494949495	69.6969696969697	50	Zorya
+iModulons	ecoli	samples	reference centred	spearman	markers	AT adjusted	ecoli_sys1	4	0.977298311444653	12	0.09906191369606	100	100	NA	RM
+iModulons	ecoli	samples	reference centred	spearman	markers	AT adjusted	ecoli_sys2	2	0.192870544090056	12	0.09906191369606	76.7676767676768	86.8686868686869	81.8181818181818	Gabija
+iModulons	ecoli	samples	reference centred	spearman	markers	AT adjusted	ecoli_sys3	5	0.0868667917448405	12	0.09906191369606	45.4545454545455	69.6969696969697	60	Zorya
+iModulons	ecoli	samples	reference centred	spearman	markers	raw	ecoli_sys1	4	0.973170731707317	12	0.108067542213884	100	100	NA	RM
+iModulons	ecoli	samples	reference centred	spearman	markers	raw	ecoli_sys2	2	0.132645403377111	12	0.108067542213884	60.6060606060606	77.7777777777778	72.7272727272727	Gabija
+iModulons	ecoli	samples	reference centred	spearman	markers	raw	ecoli_sys3	5	0.0602251407129456	12	0.108067542213884	28.2828282828283	62.6262626262626	50	Zorya
+iModulons	ecoli	samples	uncentred	pearson	markers	AT adjusted	ecoli_sys1	4	0.98027562451702	12	0.102993052097153	100	100	NA	RM
+iModulons	ecoli	samples	uncentred	pearson	markers	AT adjusted	ecoli_sys2	2	0.236612164955277	12	0.102993052097153	81.8181818181818	89.8989898989899	81.8181818181818	Gabija
+iModulons	ecoli	samples	uncentred	pearson	markers	AT adjusted	ecoli_sys3	5	0.0948552075391463	12	0.102993052097153	46.4646464646465	66.6666666666667	50	Zorya
+iModulons	ecoli	samples	uncentred	pearson	markers	raw	ecoli_sys1	4	0.980916622393564	12	0.093180537263871	100	100	NA	RM
+iModulons	ecoli	samples	uncentred	pearson	markers	raw	ecoli_sys2	2	0.16292051524522	12	0.093180537263871	69.6969696969697	81.8181818181818	72.7272727272727	Gabija
+iModulons	ecoli	samples	uncentred	pearson	markers	raw	ecoli_sys3	5	0.0956854735079497	12	0.093180537263871	50.5050505050505	70.7070707070707	50	Zorya
+iModulons	ecoli	samples	uncentred	spearman	markers	AT adjusted	ecoli_sys1	4	0.973733583489681	12	0.114821763602251	100	100	NA	RM
+iModulons	ecoli	samples	uncentred	spearman	markers	AT adjusted	ecoli_sys2	2	0.224577861163227	12	0.114821763602251	79.7979797979798	88.8888888888889	72.7272727272727	Gabija
+iModulons	ecoli	samples	uncentred	spearman	markers	AT adjusted	ecoli_sys3	5	0.0878048780487805	12	0.114821763602251	39.3939393939394	64.6464646464647	50	Zorya
+iModulons	ecoli	samples	uncentred	spearman	markers	raw	ecoli_sys1	4	0.979174484052533	12	0.110506566604128	100	100	NA	RM
+iModulons	ecoli	samples	uncentred	spearman	markers	raw	ecoli_sys2	2	0.14671669793621	12	0.110506566604128	62.6262626262626	78.7878787878788	72.7272727272727	Gabija
+iModulons	ecoli	samples	uncentred	spearman	markers	raw	ecoli_sys3	5	0.0536585365853659	12	0.110506566604128	22.2222222222222	55.5555555555556	50	Zorya
+iModulons	paeruginosa	conditions	project centred	pearson	markers	AT adjusted	paeruginosa_sys1	6	-0.088495009533236	12	0.118030391323177	39.3939393939394	27.2727272727273	40	RM
+iModulons	paeruginosa	conditions	project centred	pearson	markers	AT adjusted	paeruginosa_sys2	6	0.10084520717713	12	0.118030391323177	45.4545454545455	69.6969696969697	50	Gabija
+iModulons	paeruginosa	conditions	project centred	pearson	markers	AT adjusted	paeruginosa_sys3	5	-0.273593092666947	12	0.118030391323177	91.9191919191919	4.04040404040404	9.09090909090909	Zorya
+iModulons	paeruginosa	conditions	project centred	pearson	markers	raw	paeruginosa_sys1	6	-0.175496042498886	12	0.107981858682337	74.7474747474748	9.09090909090909	20	RM
+iModulons	paeruginosa	conditions	project centred	pearson	markers	raw	paeruginosa_sys2	6	0.214213713694477	12	0.107981858682337	83.8383838383838	88.8888888888889	80	Gabija
+iModulons	paeruginosa	conditions	project centred	pearson	markers	raw	paeruginosa_sys3	5	-0.269076701513029	12	0.107981858682337	89.8989898989899	3.03030303030303	9.09090909090909	Zorya
+iModulons	paeruginosa	conditions	project centred	spearman	markers	AT adjusted	paeruginosa_sys1	6	-0.125515947467167	12	0.132457786116323	47.4747474747475	23.2323232323232	30	RM
+iModulons	paeruginosa	conditions	project centred	spearman	markers	AT adjusted	paeruginosa_sys2	6	0.143339587242026	12	0.132457786116323	54.5454545454545	73.7373737373737	60	Gabija
+iModulons	paeruginosa	conditions	project centred	spearman	markers	AT adjusted	paeruginosa_sys3	5	-0.252908067542214	12	0.132457786116323	86.8686868686869	6.06060606060606	18.1818181818182	Zorya
+iModulons	paeruginosa	conditions	project centred	spearman	markers	raw	paeruginosa_sys1	6	-0.209568480300188	12	0.113696060037523	79.7979797979798	7.07070707070707	20	RM
+iModulons	paeruginosa	conditions	project centred	spearman	markers	raw	paeruginosa_sys2	6	0.242401500938086	12	0.113696060037523	86.8686868686869	91.9191919191919	90	Gabija
+iModulons	paeruginosa	conditions	project centred	spearman	markers	raw	paeruginosa_sys3	5	-0.266604127579737	12	0.113696060037523	89.8989898989899	4.04040404040404	9.09090909090909	Zorya
+iModulons	paeruginosa	conditions	reference centred	pearson	markers	AT adjusted	paeruginosa_sys1	6	-0.0983893200273905	12	0.123376677387461	41.4141414141414	26.2626262626263	40	RM
+iModulons	paeruginosa	conditions	reference centred	pearson	markers	AT adjusted	paeruginosa_sys2	6	0.137448339532691	12	0.123376677387461	60.6060606060606	77.7777777777778	70	Gabija
+iModulons	paeruginosa	conditions	reference centred	pearson	markers	AT adjusted	paeruginosa_sys3	5	-0.265191503868419	12	0.123376677387461	88.8888888888889	5.05050505050505	9.09090909090909	Zorya
+iModulons	paeruginosa	conditions	reference centred	pearson	markers	raw	paeruginosa_sys1	6	-0.1678190070299	12	0.103362788000924	73.7373737373737	10.1010101010101	20	RM
+iModulons	paeruginosa	conditions	reference centred	pearson	markers	raw	paeruginosa_sys2	6	0.220467623366143	12	0.103362788000924	82.8282828282828	88.8888888888889	80	Gabija
+iModulons	paeruginosa	conditions	reference centred	pearson	markers	raw	paeruginosa_sys3	5	-0.258970338464556	12	0.103362788000924	89.8989898989899	4.04040404040404	9.09090909090909	Zorya
+iModulons	paeruginosa	conditions	reference centred	spearman	markers	AT adjusted	paeruginosa_sys1	6	-0.104878048780488	12	0.121200750469043	44.4444444444444	22.2222222222222	30	RM
+iModulons	paeruginosa	conditions	reference centred	spearman	markers	AT adjusted	paeruginosa_sys2	6	0.20187617260788	12	0.121200750469043	77.7777777777778	89.8989898989899	80	Gabija
+iModulons	paeruginosa	conditions	reference centred	spearman	markers	AT adjusted	paeruginosa_sys3	5	-0.247279549718574	12	0.121200750469043	87.8787878787879	7.07070707070707	27.2727272727273	Zorya
+iModulons	paeruginosa	conditions	reference centred	spearman	markers	raw	paeruginosa_sys1	6	-0.209005628517824	12	0.112757973733583	82.8282828282828	7.07070707070707	20	RM
+iModulons	paeruginosa	conditions	reference centred	spearman	markers	raw	paeruginosa_sys2	6	0.254033771106942	12	0.112757973733583	86.8686868686869	92.9292929292929	90	Gabija
+iModulons	paeruginosa	conditions	reference centred	spearman	markers	raw	paeruginosa_sys3	5	-0.260787992495309	12	0.112757973733583	87.8787878787879	5.05050505050505	9.09090909090909	Zorya
+iModulons	paeruginosa	conditions	uncentred	pearson	markers	AT adjusted	paeruginosa_sys1	6	-0.0846356281509165	12	0.120025712134844	35.3535353535354	30.3030303030303	50	RM
+iModulons	paeruginosa	conditions	uncentred	pearson	markers	AT adjusted	paeruginosa_sys2	6	0.103052489662555	12	0.120025712134844	44.4444444444444	68.6868686868687	50	Gabija
+iModulons	paeruginosa	conditions	uncentred	pearson	markers	AT adjusted	paeruginosa_sys3	5	-0.274902520672673	12	0.120025712134844	92.9292929292929	3.03030303030303	9.09090909090909	Zorya
+iModulons	paeruginosa	conditions	uncentred	pearson	markers	raw	paeruginosa_sys1	6	-0.181963967617854	12	0.105059453730904	76.7676767676768	8.08080808080808	20	RM
+iModulons	paeruginosa	conditions	uncentred	pearson	markers	raw	paeruginosa_sys2	6	0.205568673058936	12	0.105059453730904	81.8181818181818	87.8787878787879	80	Gabija
+iModulons	paeruginosa	conditions	uncentred	pearson	markers	raw	paeruginosa_sys3	5	-0.269163543428487	12	0.105059453730904	89.8989898989899	3.03030303030303	9.09090909090909	Zorya
+iModulons	paeruginosa	conditions	uncentred	spearman	markers	AT adjusted	paeruginosa_sys1	6	-0.117636022514071	12	0.124953095684803	46.4646464646465	23.2323232323232	30	RM
+iModulons	paeruginosa	conditions	uncentred	spearman	markers	AT adjusted	paeruginosa_sys2	6	0.137898686679174	12	0.124953095684803	54.5454545454545	73.7373737373737	70	Gabija
+iModulons	paeruginosa	conditions	uncentred	spearman	markers	AT adjusted	paeruginosa_sys3	5	-0.271294559099437	12	0.124953095684803	90.9090909090909	5.05050505050505	9.09090909090909	Zorya
+iModulons	paeruginosa	conditions	uncentred	spearman	markers	raw	paeruginosa_sys1	6	-0.210881801125704	12	0.115947467166979	79.7979797979798	7.07070707070707	20	RM
+iModulons	paeruginosa	conditions	uncentred	spearman	markers	raw	paeruginosa_sys2	6	0.228705440900563	12	0.115947467166979	85.8585858585859	91.9191919191919	90	Gabija
+iModulons	paeruginosa	conditions	uncentred	spearman	markers	raw	paeruginosa_sys3	5	-0.277485928705441	12	0.115947467166979	91.9191919191919	2.02020202020202	0	Zorya
+iModulons	paeruginosa	samples	project centred	pearson	markers	AT adjusted	paeruginosa_sys1	6	-0.088495009533236	12	0.118030391323177	39.3939393939394	27.2727272727273	40	RM
+iModulons	paeruginosa	samples	project centred	pearson	markers	AT adjusted	paeruginosa_sys2	6	0.10084520717713	12	0.118030391323177	45.4545454545455	69.6969696969697	50	Gabija
+iModulons	paeruginosa	samples	project centred	pearson	markers	AT adjusted	paeruginosa_sys3	5	-0.273593092666947	12	0.118030391323177	91.9191919191919	4.04040404040404	9.09090909090909	Zorya
+iModulons	paeruginosa	samples	project centred	pearson	markers	raw	paeruginosa_sys1	6	-0.175496042498886	12	0.107981858682337	74.7474747474748	9.09090909090909	20	RM
+iModulons	paeruginosa	samples	project centred	pearson	markers	raw	paeruginosa_sys2	6	0.214213713694477	12	0.107981858682337	83.8383838383838	88.8888888888889	80	Gabija
+iModulons	paeruginosa	samples	project centred	pearson	markers	raw	paeruginosa_sys3	5	-0.269076701513029	12	0.107981858682337	89.8989898989899	3.03030303030303	9.09090909090909	Zorya
+iModulons	paeruginosa	samples	project centred	spearman	markers	AT adjusted	paeruginosa_sys1	6	-0.125515947467167	12	0.132457786116323	47.4747474747475	23.2323232323232	30	RM
+iModulons	paeruginosa	samples	project centred	spearman	markers	AT adjusted	paeruginosa_sys2	6	0.143339587242026	12	0.132457786116323	54.5454545454545	73.7373737373737	60	Gabija
+iModulons	paeruginosa	samples	project centred	spearman	markers	AT adjusted	paeruginosa_sys3	5	-0.252908067542214	12	0.132457786116323	86.8686868686869	6.06060606060606	18.1818181818182	Zorya
+iModulons	paeruginosa	samples	project centred	spearman	markers	raw	paeruginosa_sys1	6	-0.209568480300188	12	0.113696060037523	79.7979797979798	7.07070707070707	20	RM
+iModulons	paeruginosa	samples	project centred	spearman	markers	raw	paeruginosa_sys2	6	0.242401500938086	12	0.113696060037523	86.8686868686869	91.9191919191919	90	Gabija
+iModulons	paeruginosa	samples	project centred	spearman	markers	raw	paeruginosa_sys3	5	-0.266604127579737	12	0.113696060037523	89.8989898989899	4.04040404040404	9.09090909090909	Zorya
+iModulons	paeruginosa	samples	reference centred	pearson	markers	AT adjusted	paeruginosa_sys1	6	-0.0983893200273905	12	0.123376677387461	41.4141414141414	26.2626262626263	40	RM
+iModulons	paeruginosa	samples	reference centred	pearson	markers	AT adjusted	paeruginosa_sys2	6	0.137448339532691	12	0.123376677387461	60.6060606060606	77.7777777777778	70	Gabija
+iModulons	paeruginosa	samples	reference centred	pearson	markers	AT adjusted	paeruginosa_sys3	5	-0.265191503868419	12	0.123376677387461	88.8888888888889	5.05050505050505	9.09090909090909	Zorya
+iModulons	paeruginosa	samples	reference centred	pearson	markers	raw	paeruginosa_sys1	6	-0.1678190070299	12	0.103362788000924	73.7373737373737	10.1010101010101	20	RM
+iModulons	paeruginosa	samples	reference centred	pearson	markers	raw	paeruginosa_sys2	6	0.220467623366143	12	0.103362788000924	82.8282828282828	88.8888888888889	80	Gabija
+iModulons	paeruginosa	samples	reference centred	pearson	markers	raw	paeruginosa_sys3	5	-0.258970338464556	12	0.103362788000924	89.8989898989899	4.04040404040404	9.09090909090909	Zorya
+iModulons	paeruginosa	samples	reference centred	spearman	markers	AT adjusted	paeruginosa_sys1	6	-0.104878048780488	12	0.121200750469043	44.4444444444444	22.2222222222222	30	RM
+iModulons	paeruginosa	samples	reference centred	spearman	markers	AT adjusted	paeruginosa_sys2	6	0.20187617260788	12	0.121200750469043	77.7777777777778	89.8989898989899	80	Gabija
+iModulons	paeruginosa	samples	reference centred	spearman	markers	AT adjusted	paeruginosa_sys3	5	-0.247279549718574	12	0.121200750469043	87.8787878787879	7.07070707070707	27.2727272727273	Zorya
+iModulons	paeruginosa	samples	reference centred	spearman	markers	raw	paeruginosa_sys1	6	-0.209005628517824	12	0.112757973733583	82.8282828282828	7.07070707070707	20	RM
+iModulons	paeruginosa	samples	reference centred	spearman	markers	raw	paeruginosa_sys2	6	0.254033771106942	12	0.112757973733583	86.8686868686869	92.9292929292929	90	Gabija
+iModulons	paeruginosa	samples	reference centred	spearman	markers	raw	paeruginosa_sys3	5	-0.260787992495309	12	0.112757973733583	87.8787878787879	5.05050505050505	9.09090909090909	Zorya
+iModulons	paeruginosa	samples	uncentred	pearson	markers	AT adjusted	paeruginosa_sys1	6	-0.0846356281509165	12	0.120025712134844	35.3535353535354	30.3030303030303	50	RM
+iModulons	paeruginosa	samples	uncentred	pearson	markers	AT adjusted	paeruginosa_sys2	6	0.103052489662555	12	0.120025712134844	44.4444444444444	68.6868686868687	50	Gabija
+iModulons	paeruginosa	samples	uncentred	pearson	markers	AT adjusted	paeruginosa_sys3	5	-0.274902520672673	12	0.120025712134844	92.9292929292929	3.03030303030303	9.09090909090909	Zorya
+iModulons	paeruginosa	samples	uncentred	pearson	markers	raw	paeruginosa_sys1	6	-0.181963967617854	12	0.105059453730904	76.7676767676768	8.08080808080808	20	RM
+iModulons	paeruginosa	samples	uncentred	pearson	markers	raw	paeruginosa_sys2	6	0.205568673058936	12	0.105059453730904	81.8181818181818	87.8787878787879	80	Gabija
+iModulons	paeruginosa	samples	uncentred	pearson	markers	raw	paeruginosa_sys3	5	-0.269163543428487	12	0.105059453730904	89.8989898989899	3.03030303030303	9.09090909090909	Zorya
+iModulons	paeruginosa	samples	uncentred	spearman	markers	AT adjusted	paeruginosa_sys1	6	-0.117636022514071	12	0.124953095684803	46.4646464646465	23.2323232323232	30	RM
+iModulons	paeruginosa	samples	uncentred	spearman	markers	AT adjusted	paeruginosa_sys2	6	0.137898686679174	12	0.124953095684803	54.5454545454545	73.7373737373737	70	Gabija
+iModulons	paeruginosa	samples	uncentred	spearman	markers	AT adjusted	paeruginosa_sys3	5	-0.271294559099437	12	0.124953095684803	90.9090909090909	5.05050505050505	9.09090909090909	Zorya
+iModulons	paeruginosa	samples	uncentred	spearman	markers	raw	paeruginosa_sys1	6	-0.210881801125704	12	0.115947467166979	79.7979797979798	7.07070707070707	20	RM
+iModulons	paeruginosa	samples	uncentred	spearman	markers	raw	paeruginosa_sys2	6	0.228705440900563	12	0.115947467166979	85.8585858585859	91.9191919191919	90	Gabija
+iModulons	paeruginosa	samples	uncentred	spearman	markers	raw	paeruginosa_sys3	5	-0.277485928705441	12	0.115947467166979	91.9191919191919	2.02020202020202	0	Zorya
+iModulons	salmonella	conditions	project centred	pearson	markers	AT adjusted	salmonella_sys1	6	0.187675369208785	12	0.119056538661355	72.7272727272727	91.9191919191919	NA	RM
+iModulons	salmonella	conditions	project centred	pearson	markers	AT adjusted	salmonella_sys2	9	0.0866169441452734	12	0.119056538661355	43.4343434343434	79.7979797979798	90.9090909090909	Gabija
+iModulons	salmonella	conditions	project centred	pearson	markers	AT adjusted	salmonella_sys3	5	0.0258804497906877	12	0.119056538661355	14.1414141414141	65.6565656565657	NA	Zorya
+iModulons	salmonella	conditions	project centred	pearson	markers	raw	salmonella_sys1	6	0.170854941279972	12	0.116255846068567	72.7272727272727	90.9090909090909	NA	RM
+iModulons	salmonella	conditions	project centred	pearson	markers	raw	salmonella_sys2	9	0.162938105496087	12	0.116255846068567	68.6868686868687	88.8888888888889	90.9090909090909	Gabija
+iModulons	salmonella	conditions	project centred	pearson	markers	raw	salmonella_sys3	5	0.00729077406101598	12	0.116255846068567	8.08080808080808	58.5858585858586	NA	Zorya
+iModulons	salmonella	conditions	project centred	spearman	markers	AT adjusted	salmonella_sys1	6	0.151969981238274	12	0.120825515947467	57.5757575757576	83.8383838383838	NA	RM
+iModulons	salmonella	conditions	project centred	spearman	markers	AT adjusted	salmonella_sys2	9	0.00825515947467167	12	0.120825515947467	4.04040404040404	60.6060606060606	54.5454545454545	Gabija
+iModulons	salmonella	conditions	project centred	spearman	markers	AT adjusted	salmonella_sys3	5	-0.0943714821763602	12	0.120825515947467	41.4141414141414	37.3737373737374	NA	Zorya
+iModulons	salmonella	conditions	project centred	spearman	markers	raw	salmonella_sys1	6	0.124765478424015	12	0.116510318949343	54.5454545454545	82.8282828282828	NA	RM
+iModulons	salmonella	conditions	project centred	spearman	markers	raw	salmonella_sys2	9	0.137335834896811	12	0.116510318949343	57.5757575757576	83.8383838383838	90.9090909090909	Gabija
+iModulons	salmonella	conditions	project centred	spearman	markers	raw	salmonella_sys3	5	-0.0778611632270169	12	0.116510318949343	34.3434343434343	40.4040404040404	NA	Zorya
+iModulons	salmonella	conditions	reference centred	pearson	markers	AT adjusted	salmonella_sys1	6	0.172121072151498	12	0.115055684450112	66.6666666666667	88.8888888888889	NA	RM
+iModulons	salmonella	conditions	reference centred	pearson	markers	AT adjusted	salmonella_sys2	9	0.108943157264369	12	0.115055684450112	46.4646464646465	79.7979797979798	90.9090909090909	Gabija
+iModulons	salmonella	conditions	reference centred	pearson	markers	AT adjusted	salmonella_sys3	5	0.0282534493255593	12	0.115055684450112	18.1818181818182	65.6565656565657	NA	Zorya
+iModulons	salmonella	conditions	reference centred	pearson	markers	raw	salmonella_sys1	6	0.167072520510232	12	0.115083963104255	69.6969696969697	88.8888888888889	NA	RM
+iModulons	salmonella	conditions	reference centred	pearson	markers	raw	salmonella_sys2	9	0.161349309311849	12	0.115083963104255	68.6868686868687	88.8888888888889	90.9090909090909	Gabija
+iModulons	salmonella	conditions	reference centred	pearson	markers	raw	salmonella_sys3	5	0.0138144271001634	12	0.115083963104255	9.09090909090909	58.5858585858586	NA	Zorya
+iModulons	salmonella	conditions	reference centred	spearman	markers	AT adjusted	salmonella_sys1	6	0.133771106941839	12	0.121575984990619	56.5656565656566	84.8484848484848	NA	RM
+iModulons	salmonella	conditions	reference centred	spearman	markers	AT adjusted	salmonella_sys2	9	0.074108818011257	12	0.121575984990619	33.3333333333333	72.7272727272727	54.5454545454545	Gabija
+iModulons	salmonella	conditions	reference centred	spearman	markers	AT adjusted	salmonella_sys3	5	-0.115947467166979	12	0.121575984990619	47.4747474747475	33.3333333333333	NA	Zorya
+iModulons	salmonella	conditions	reference centred	spearman	markers	raw	salmonella_sys1	6	0.1093808630394	12	0.107879924953096	50.5050505050505	82.8282828282828	NA	RM
+iModulons	salmonella	conditions	reference centred	spearman	markers	raw	salmonella_sys2	9	0.142401500938086	12	0.107879924953096	61.6161616161616	85.8585858585859	90.9090909090909	Gabija
+iModulons	salmonella	conditions	reference centred	spearman	markers	raw	salmonella_sys3	5	-0.0724202626641651	12	0.107879924953096	34.3434343434343	40.4040404040404	NA	Zorya
+iModulons	salmonella	conditions	uncentred	pearson	markers	AT adjusted	salmonella_sys1	6	0.18967903537038	12	0.113771699089566	71.7171717171717	91.9191919191919	NA	RM
+iModulons	salmonella	conditions	uncentred	pearson	markers	AT adjusted	salmonella_sys2	9	0.0877566460370895	12	0.113771699089566	42.4242424242424	78.7878787878788	81.8181818181818	Gabija
+iModulons	salmonella	conditions	uncentred	pearson	markers	AT adjusted	salmonella_sys3	5	0.0322957816772178	12	0.113771699089566	16.1616161616162	65.6565656565657	NA	Zorya
+iModulons	salmonella	conditions	uncentred	pearson	markers	raw	salmonella_sys1	6	0.177874924875841	12	0.117041461645615	73.7373737373737	90.9090909090909	NA	RM
+iModulons	salmonella	conditions	uncentred	pearson	markers	raw	salmonella_sys2	9	0.169470887425682	12	0.117041461645615	70.7070707070707	88.8888888888889	90.9090909090909	Gabija
+iModulons	salmonella	conditions	uncentred	pearson	markers	raw	salmonella_sys3	5	0.00123422051787944	12	0.117041461645615	1.01010101010101	55.5555555555556	NA	Zorya
+iModulons	salmonella	conditions	uncentred	spearman	markers	AT adjusted	salmonella_sys1	6	0.141838649155722	12	0.118198874296435	59.5959595959596	84.8484848484848	NA	RM
+iModulons	salmonella	conditions	uncentred	spearman	markers	AT adjusted	salmonella_sys2	9	0.00881801125703565	12	0.118198874296435	2.02020202020202	61.6161616161616	54.5454545454545	Gabija
+iModulons	salmonella	conditions	uncentred	spearman	markers	AT adjusted	salmonella_sys3	5	-0.11219512195122	12	0.118198874296435	49.4949494949495	34.3434343434343	NA	Zorya
+iModulons	salmonella	conditions	uncentred	spearman	markers	raw	salmonella_sys1	6	0.133020637898687	12	0.110694183864916	56.5656565656566	83.8383838383838	NA	RM
+iModulons	salmonella	conditions	uncentred	spearman	markers	raw	salmonella_sys2	9	0.150093808630394	12	0.110694183864916	62.6262626262626	85.8585858585859	90.9090909090909	Gabija
+iModulons	salmonella	conditions	uncentred	spearman	markers	raw	salmonella_sys3	5	-0.0859287054409005	12	0.110694183864916	39.3939393939394	37.3737373737374	NA	Zorya
+iModulons	salmonella	samples	project centred	pearson	markers	AT adjusted	salmonella_sys1	6	0.187675369208785	12	0.119056538661355	72.7272727272727	91.9191919191919	NA	RM
+iModulons	salmonella	samples	project centred	pearson	markers	AT adjusted	salmonella_sys2	9	0.0866169441452734	12	0.119056538661355	43.4343434343434	79.7979797979798	90.9090909090909	Gabija
+iModulons	salmonella	samples	project centred	pearson	markers	AT adjusted	salmonella_sys3	5	0.0258804497906877	12	0.119056538661355	14.1414141414141	65.6565656565657	NA	Zorya
+iModulons	salmonella	samples	project centred	pearson	markers	raw	salmonella_sys1	6	0.170854941279972	12	0.116255846068567	72.7272727272727	90.9090909090909	NA	RM
+iModulons	salmonella	samples	project centred	pearson	markers	raw	salmonella_sys2	9	0.162938105496087	12	0.116255846068567	68.6868686868687	88.8888888888889	90.9090909090909	Gabija
+iModulons	salmonella	samples	project centred	pearson	markers	raw	salmonella_sys3	5	0.00729077406101598	12	0.116255846068567	8.08080808080808	58.5858585858586	NA	Zorya
+iModulons	salmonella	samples	project centred	spearman	markers	AT adjusted	salmonella_sys1	6	0.151969981238274	12	0.120825515947467	57.5757575757576	83.8383838383838	NA	RM
+iModulons	salmonella	samples	project centred	spearman	markers	AT adjusted	salmonella_sys2	9	0.00825515947467167	12	0.120825515947467	4.04040404040404	60.6060606060606	54.5454545454545	Gabija
+iModulons	salmonella	samples	project centred	spearman	markers	AT adjusted	salmonella_sys3	5	-0.0943714821763602	12	0.120825515947467	41.4141414141414	37.3737373737374	NA	Zorya
+iModulons	salmonella	samples	project centred	spearman	markers	raw	salmonella_sys1	6	0.124765478424015	12	0.116510318949343	54.5454545454545	82.8282828282828	NA	RM
+iModulons	salmonella	samples	project centred	spearman	markers	raw	salmonella_sys2	9	0.137335834896811	12	0.116510318949343	57.5757575757576	83.8383838383838	90.9090909090909	Gabija
+iModulons	salmonella	samples	project centred	spearman	markers	raw	salmonella_sys3	5	-0.0778611632270169	12	0.116510318949343	34.3434343434343	40.4040404040404	NA	Zorya
+iModulons	salmonella	samples	reference centred	pearson	markers	AT adjusted	salmonella_sys1	6	0.172121072151498	12	0.115055684450112	66.6666666666667	88.8888888888889	NA	RM
+iModulons	salmonella	samples	reference centred	pearson	markers	AT adjusted	salmonella_sys2	9	0.108943157264369	12	0.115055684450112	46.4646464646465	79.7979797979798	90.9090909090909	Gabija
+iModulons	salmonella	samples	reference centred	pearson	markers	AT adjusted	salmonella_sys3	5	0.0282534493255593	12	0.115055684450112	18.1818181818182	65.6565656565657	NA	Zorya
+iModulons	salmonella	samples	reference centred	pearson	markers	raw	salmonella_sys1	6	0.167072520510232	12	0.115083963104255	69.6969696969697	88.8888888888889	NA	RM
+iModulons	salmonella	samples	reference centred	pearson	markers	raw	salmonella_sys2	9	0.161349309311849	12	0.115083963104255	68.6868686868687	88.8888888888889	90.9090909090909	Gabija
+iModulons	salmonella	samples	reference centred	pearson	markers	raw	salmonella_sys3	5	0.0138144271001634	12	0.115083963104255	9.09090909090909	58.5858585858586	NA	Zorya
+iModulons	salmonella	samples	reference centred	spearman	markers	AT adjusted	salmonella_sys1	6	0.133771106941839	12	0.121575984990619	56.5656565656566	84.8484848484848	NA	RM
+iModulons	salmonella	samples	reference centred	spearman	markers	AT adjusted	salmonella_sys2	9	0.074108818011257	12	0.121575984990619	33.3333333333333	72.7272727272727	54.5454545454545	Gabija
+iModulons	salmonella	samples	reference centred	spearman	markers	AT adjusted	salmonella_sys3	5	-0.115947467166979	12	0.121575984990619	47.4747474747475	33.3333333333333	NA	Zorya
+iModulons	salmonella	samples	reference centred	spearman	markers	raw	salmonella_sys1	6	0.1093808630394	12	0.107879924953096	50.5050505050505	82.8282828282828	NA	RM
+iModulons	salmonella	samples	reference centred	spearman	markers	raw	salmonella_sys2	9	0.142401500938086	12	0.107879924953096	61.6161616161616	85.8585858585859	90.9090909090909	Gabija
+iModulons	salmonella	samples	reference centred	spearman	markers	raw	salmonella_sys3	5	-0.0724202626641651	12	0.107879924953096	34.3434343434343	40.4040404040404	NA	Zorya
+iModulons	salmonella	samples	uncentred	pearson	markers	AT adjusted	salmonella_sys1	6	0.18967903537038	12	0.113771699089566	71.7171717171717	91.9191919191919	NA	RM
+iModulons	salmonella	samples	uncentred	pearson	markers	AT adjusted	salmonella_sys2	9	0.0877566460370895	12	0.113771699089566	42.4242424242424	78.7878787878788	81.8181818181818	Gabija
+iModulons	salmonella	samples	uncentred	pearson	markers	AT adjusted	salmonella_sys3	5	0.0322957816772178	12	0.113771699089566	16.1616161616162	65.6565656565657	NA	Zorya
+iModulons	salmonella	samples	uncentred	pearson	markers	raw	salmonella_sys1	6	0.177874924875841	12	0.117041461645615	73.7373737373737	90.9090909090909	NA	RM
+iModulons	salmonella	samples	uncentred	pearson	markers	raw	salmonella_sys2	9	0.169470887425682	12	0.117041461645615	70.7070707070707	88.8888888888889	90.9090909090909	Gabija
+iModulons	salmonella	samples	uncentred	pearson	markers	raw	salmonella_sys3	5	0.00123422051787944	12	0.117041461645615	1.01010101010101	55.5555555555556	NA	Zorya
+iModulons	salmonella	samples	uncentred	spearman	markers	AT adjusted	salmonella_sys1	6	0.141838649155722	12	0.118198874296435	59.5959595959596	84.8484848484848	NA	RM
+iModulons	salmonella	samples	uncentred	spearman	markers	AT adjusted	salmonella_sys2	9	0.00881801125703565	12	0.118198874296435	2.02020202020202	61.6161616161616	54.5454545454545	Gabija
+iModulons	salmonella	samples	uncentred	spearman	markers	AT adjusted	salmonella_sys3	5	-0.11219512195122	12	0.118198874296435	49.4949494949495	34.3434343434343	NA	Zorya
+iModulons	salmonella	samples	uncentred	spearman	markers	raw	salmonella_sys1	6	0.133020637898687	12	0.110694183864916	56.5656565656566	83.8383838383838	NA	RM
+iModulons	salmonella	samples	uncentred	spearman	markers	raw	salmonella_sys2	9	0.150093808630394	12	0.110694183864916	62.6262626262626	85.8585858585859	90.9090909090909	Gabija
+iModulons	salmonella	samples	uncentred	spearman	markers	raw	salmonella_sys3	5	-0.0859287054409005	12	0.110694183864916	39.3939393939394	37.3737373737374	NA	Zorya

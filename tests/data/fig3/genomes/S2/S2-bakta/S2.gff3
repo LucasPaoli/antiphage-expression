@@ -1,0 +1,22 @@
+##gff-version 3
+contig_1	Bakta	CDS	100000	100900	.	+	0	ID=S2_0095;locus_tag=S2_0095;product=defense protein
+contig_1	Bakta	CDS	101200	102100	.	+	0	ID=S2_0096;locus_tag=S2_0096;product=defense protein
+contig_1	Bakta	CDS	102400	103300	.	+	0	ID=S2_0097;locus_tag=S2_0097;product=defense protein
+contig_1	Bakta	CDS	103600	104500	.	+	0	ID=S2_0098;locus_tag=S2_0098;product=defense protein
+contig_1	Bakta	CDS	104800	105700	.	+	0	ID=S2_0099;locus_tag=S2_0099;product=defense protein
+contig_1	Bakta	CDS	106000	106900	.	+	0	ID=S2_0100;locus_tag=S2_0100;product=defense protein
+contig_1	Bakta	CDS	107200	108100	.	+	0	ID=S2_0101;locus_tag=S2_0101;product=defense protein
+contig_1	Bakta	CDS	108400	109300	.	+	0	ID=S2_0102;locus_tag=S2_0102;product=defense protein
+contig_1	Bakta	CDS	109600	110500	.	+	0	ID=S2_0103;locus_tag=S2_0103;product=defense protein
+contig_1	Bakta	CDS	110800	111700	.	+	0	ID=S2_0104;locus_tag=S2_0104;product=defense protein
+contig_1	Bakta	CDS	112000	112900	.	+	0	ID=S2_0105;locus_tag=S2_0105;product=defense protein
+contig_1	Bakta	CDS	113200	114100	.	+	0	ID=S2_0106;locus_tag=S2_0106;product=defense protein
+contig_1	Bakta	CDS	114400	115300	.	+	0	ID=S2_0107;locus_tag=S2_0107;product=defense protein
+contig_1	Bakta	CDS	115600	116500	.	+	0	ID=S2_0108;locus_tag=S2_0108;product=defense protein
+contig_1	Bakta	CDS	116800	117700	.	+	0	ID=S2_0109;locus_tag=S2_0109;product=defense protein
+contig_1	Bakta	CDS	118000	118900	.	+	0	ID=S2_0110;locus_tag=S2_0110;product=defense protein
+contig_1	Bakta	CDS	119200	120100	.	+	0	ID=S2_0111;locus_tag=S2_0111;product=defense protein
+contig_1	Bakta	CDS	120400	121300	.	+	0	ID=S2_0112;locus_tag=S2_0112;product=defense protein
+contig_1	Bakta	CDS	121600	122500	.	+	0	ID=S2_0113;locus_tag=S2_0113;product=defense protein
+contig_1	Bakta	CDS	122800	123700	.	+	0	ID=S2_0114;locus_tag=S2_0114;product=defense protein
+contig_1	Bakta	CDS	124000	124900	.	+	0	ID=S2_0115;locus_tag=S2_0115;product=defense protein

@@ -1,0 +1,13 @@
+reference	contrast	defense_system	defense_type	n_salt_or_samples	n_control_or_levels	statistic	value	percentile	p
+paeruginosa	M9 glucose + AA, NaCl vs none	paeruginosa_sys1	RM	3	3	log2 FC	-0.3369782324216073	43.24324324324324	0.8375576097489128
+paeruginosa	M9 glucose + AA, NaCl vs none	paeruginosa_sys2	Gabija	3	3	log2 FC	1.4683763451618164	95.4954954954955	0.16026979501776584
+paeruginosa	M9 glucose + AA, NaCl vs none	paeruginosa_sys3	Zorya	3	3	log2 FC	2.5956567394182075	96.3963963963964	0.12316555849686975
+paeruginosa	R10 LB, NaCl vs none	paeruginosa_sys1	RM	2	2	log2 FC	-0.767003799386526	27.927927927927925	0.5574878908008647
+paeruginosa	R10 LB, NaCl vs none	paeruginosa_sys2	Gabija	2	2	log2 FC	2.701677216100129	100	0.3287883897565442
+paeruginosa	R10 LB, NaCl vs none	paeruginosa_sys3	Zorya	2	2	log2 FC	-0.4253368185804932	36.93693693693694	0.3972661333484516
+paeruginosa	ISP2, NaCl series	paeruginosa_sys1	RM	12	4	Spearman rho with NaCl	-0.2159167585437652	27.027027027027028	0.5003162216868784
+paeruginosa	ISP2, NaCl series	paeruginosa_sys2	Gabija	12	4	Spearman rho with NaCl	0.23750843439814176	76.57657657657657	0.45729586926772525
+paeruginosa	ISP2, NaCl series	paeruginosa_sys3	Zorya	12	4	Spearman rho with NaCl	0.3022834619612713	84.68468468468468	0.3395966459973435
+paeruginosa	MSG, NaCl series	paeruginosa_sys1	RM	18	6	Spearman rho with NaCl	0.21631794706818658	85.58558558558559	0.38860648041121715
+paeruginosa	MSG, NaCl series	paeruginosa_sys2	Gabija	18	6	Spearman rho with NaCl	0.07210598235606219	65.76576576576578	0.7761595462470745
+paeruginosa	MSG, NaCl series	paeruginosa_sys3	Zorya	18	6	Spearman rho with NaCl	-0.1912376053791215	24.324324324324326	0.44715778047404764

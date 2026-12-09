@@ -1,0 +1,817 @@
+##gff-version 3
+contig_1	Bakta	region	1	703877	.	+	.	ID=contig_1
+contig_1	Bakta	gene	1000	2315	.	+	.	ID=S1_0000_gene;locus_tag=S1_0000
+contig_1	Bakta	CDS	1000	2315	.	+	0	ID=S1_0000;locus_tag=S1_0000;product=protein S1_0000
+contig_1	Bakta	gene	2416	3393	.	+	.	ID=S1_0001_gene;locus_tag=S1_0001
+contig_1	Bakta	CDS	2416	3393	.	+	0	ID=S1_0001;locus_tag=S1_0001;product=protein S1_0001
+contig_1	Bakta	gene	3494	5969	.	+	.	ID=S1_0002_gene;locus_tag=S1_0002
+contig_1	Bakta	CDS	3494	5969	.	+	0	ID=S1_0002;locus_tag=S1_0002;product=protein S1_0002
+contig_1	Bakta	gene	6070	7298	.	+	.	ID=S1_0003_gene;locus_tag=S1_0003
+contig_1	Bakta	CDS	6070	7298	.	+	0	ID=S1_0003;locus_tag=S1_0003;product=protein S1_0003
+contig_1	Bakta	gene	7399	9230	.	+	.	ID=S1_0004_gene;locus_tag=S1_0004
+contig_1	Bakta	CDS	7399	9230	.	+	0	ID=S1_0004;locus_tag=S1_0004;product=protein S1_0004
+contig_1	Bakta	gene	9331	10100	.	+	.	ID=S1_0005_gene;locus_tag=S1_0005
+contig_1	Bakta	CDS	9331	10100	.	+	0	ID=S1_0005;locus_tag=S1_0005;product=protein S1_0005
+contig_1	Bakta	gene	10201	12846	.	+	.	ID=S1_0006_gene;locus_tag=S1_0006
+contig_1	Bakta	CDS	10201	12846	.	+	0	ID=S1_0006;locus_tag=S1_0006;product=protein S1_0006
+contig_1	Bakta	gene	12947	13515	.	+	.	ID=S1_0007_gene;locus_tag=S1_0007
+contig_1	Bakta	CDS	12947	13515	.	+	0	ID=S1_0007;locus_tag=S1_0007;product=protein S1_0007
+contig_1	Bakta	gene	13616	15125	.	+	.	ID=S1_0008_gene;locus_tag=S1_0008
+contig_1	Bakta	CDS	13616	15125	.	+	0	ID=S1_0008;locus_tag=S1_0008;product=protein S1_0008
+contig_1	Bakta	gene	15226	16121	.	+	.	ID=S1_0009_gene;locus_tag=S1_0009
+contig_1	Bakta	CDS	15226	16121	.	+	0	ID=S1_0009;locus_tag=S1_0009;product=protein S1_0009
+contig_1	Bakta	gene	16222	17821	.	+	.	ID=S1_0010_gene;locus_tag=S1_0010
+contig_1	Bakta	CDS	16222	17821	.	+	0	ID=S1_0010;locus_tag=S1_0010;product=protein S1_0010;gene=recA
+contig_1	Bakta	gene	17922	18530	.	+	.	ID=S1_0011_gene;locus_tag=S1_0011
+contig_1	Bakta	CDS	17922	18530	.	+	0	ID=S1_0011;locus_tag=S1_0011;product=protein S1_0011;gene=lexA
+contig_1	Bakta	gene	18631	19259	.	+	.	ID=S1_0012_gene;locus_tag=S1_0012
+contig_1	Bakta	CDS	18631	19259	.	+	0	ID=S1_0012;locus_tag=S1_0012;product=protein S1_0012;gene=sulA
+contig_1	Bakta	gene	19360	21457	.	+	.	ID=S1_0013_gene;locus_tag=S1_0013
+contig_1	Bakta	CDS	19360	21457	.	+	0	ID=S1_0013;locus_tag=S1_0013;product=protein S1_0013
+contig_1	Bakta	gene	21558	23471	.	+	.	ID=S1_0014_gene;locus_tag=S1_0014
+contig_1	Bakta	CDS	21558	23471	.	+	0	ID=S1_0014;locus_tag=S1_0014;product=protein S1_0014;gene=umuD
+contig_1	Bakta	gene	23572	25619	.	+	.	ID=S1_0015_gene;locus_tag=S1_0015
+contig_1	Bakta	CDS	23572	25619	.	+	0	ID=S1_0015;locus_tag=S1_0015;product=protein S1_0015;gene=umuC
+contig_1	Bakta	gene	25720	26055	.	+	.	ID=S1_0016_gene;locus_tag=S1_0016
+contig_1	Bakta	CDS	25720	26055	.	+	0	ID=S1_0016;locus_tag=S1_0016;product=protein S1_0016;gene=recN
+contig_1	Bakta	gene	26156	27583	.	+	.	ID=S1_0017_gene;locus_tag=S1_0017
+contig_1	Bakta	CDS	26156	27583	.	+	0	ID=S1_0017;locus_tag=S1_0017;product=protein S1_0017;gene=uvrA
+contig_1	Bakta	gene	27684	28711	.	+	.	ID=S1_0018_gene;locus_tag=S1_0018
+contig_1	Bakta	CDS	27684	28711	.	+	0	ID=S1_0018;locus_tag=S1_0018;product=protein S1_0018;gene=uvrB
+contig_1	Bakta	gene	28812	29988	.	+	.	ID=S1_0019_gene;locus_tag=S1_0019
+contig_1	Bakta	CDS	28812	29988	.	+	0	ID=S1_0019;locus_tag=S1_0019;product=protein S1_0019;gene=uvrD
+contig_1	Bakta	gene	30089	30872	.	+	.	ID=S1_0020_gene;locus_tag=S1_0020
+contig_1	Bakta	CDS	30089	30872	.	+	0	ID=S1_0020;locus_tag=S1_0020;product=protein S1_0020
+contig_1	Bakta	gene	30973	33097	.	+	.	ID=S1_0021_gene;locus_tag=S1_0021
+contig_1	Bakta	CDS	30973	33097	.	+	0	ID=S1_0021;locus_tag=S1_0021;product=protein S1_0021
+contig_1	Bakta	gene	33198	35926	.	+	.	ID=S1_0022_gene;locus_tag=S1_0022
+contig_1	Bakta	CDS	33198	35926	.	+	0	ID=S1_0022;locus_tag=S1_0022;product=protein S1_0022
+contig_1	Bakta	gene	36027	37300	.	+	.	ID=S1_0023_gene;locus_tag=S1_0023
+contig_1	Bakta	CDS	36027	37300	.	+	0	ID=S1_0023;locus_tag=S1_0023;product=protein S1_0023
+contig_1	Bakta	gene	37401	40073	.	+	.	ID=S1_0024_gene;locus_tag=S1_0024
+contig_1	Bakta	CDS	37401	40073	.	+	0	ID=S1_0024;locus_tag=S1_0024;product=protein S1_0024
+contig_1	Bakta	gene	40174	42850	.	+	.	ID=S1_0025_gene;locus_tag=S1_0025
+contig_1	Bakta	CDS	40174	42850	.	+	0	ID=S1_0025;locus_tag=S1_0025;product=protein S1_0025
+contig_1	Bakta	gene	42951	43803	.	+	.	ID=S1_0026_gene;locus_tag=S1_0026
+contig_1	Bakta	CDS	42951	43803	.	+	0	ID=S1_0026;locus_tag=S1_0026;product=protein S1_0026
+contig_1	Bakta	gene	43904	45648	.	+	.	ID=S1_0027_gene;locus_tag=S1_0027
+contig_1	Bakta	CDS	43904	45648	.	+	0	ID=S1_0027;locus_tag=S1_0027;product=protein S1_0027
+contig_1	Bakta	gene	45749	48206	.	+	.	ID=S1_0028_gene;locus_tag=S1_0028
+contig_1	Bakta	CDS	45749	48206	.	+	0	ID=S1_0028;locus_tag=S1_0028;product=protein S1_0028
+contig_1	Bakta	gene	48307	50553	.	+	.	ID=S1_0029_gene;locus_tag=S1_0029
+contig_1	Bakta	CDS	48307	50553	.	+	0	ID=S1_0029;locus_tag=S1_0029;product=protein S1_0029
+contig_1	Bakta	gene	50654	53532	.	+	.	ID=S1_0030_gene;locus_tag=S1_0030
+contig_1	Bakta	CDS	50654	53532	.	+	0	ID=S1_0030;locus_tag=S1_0030;product=protein S1_0030
+contig_1	Bakta	gene	53633	55461	.	+	.	ID=S1_0031_gene;locus_tag=S1_0031
+contig_1	Bakta	CDS	53633	55461	.	+	0	ID=S1_0031;locus_tag=S1_0031;product=protein S1_0031
+contig_1	Bakta	gene	55562	58464	.	+	.	ID=S1_0032_gene;locus_tag=S1_0032
+contig_1	Bakta	CDS	55562	58464	.	+	0	ID=S1_0032;locus_tag=S1_0032;product=protein S1_0032
+contig_1	Bakta	gene	58565	59206	.	+	.	ID=S1_0033_gene;locus_tag=S1_0033
+contig_1	Bakta	CDS	58565	59206	.	+	0	ID=S1_0033;locus_tag=S1_0033;product=protein S1_0033
+contig_1	Bakta	gene	59307	62235	.	+	.	ID=S1_0034_gene;locus_tag=S1_0034
+contig_1	Bakta	CDS	59307	62235	.	+	0	ID=S1_0034;locus_tag=S1_0034;product=protein S1_0034
+contig_1	Bakta	gene	62336	62674	.	+	.	ID=S1_0035_gene;locus_tag=S1_0035
+contig_1	Bakta	CDS	62336	62674	.	+	0	ID=S1_0035;locus_tag=S1_0035;product=protein S1_0035
+contig_1	Bakta	gene	62775	63610	.	+	.	ID=S1_0036_gene;locus_tag=S1_0036
+contig_1	Bakta	CDS	62775	63610	.	+	0	ID=S1_0036;locus_tag=S1_0036;product=protein S1_0036
+contig_1	Bakta	gene	63711	66432	.	+	.	ID=S1_0037_gene;locus_tag=S1_0037
+contig_1	Bakta	CDS	63711	66432	.	+	0	ID=S1_0037;locus_tag=S1_0037;product=protein S1_0037
+contig_1	Bakta	gene	66533	67079	.	+	.	ID=S1_0038_gene;locus_tag=S1_0038
+contig_1	Bakta	CDS	66533	67079	.	+	0	ID=S1_0038;locus_tag=S1_0038;product=protein S1_0038
+contig_1	Bakta	gene	67180	68700	.	+	.	ID=S1_0039_gene;locus_tag=S1_0039
+contig_1	Bakta	CDS	67180	68700	.	+	0	ID=S1_0039;locus_tag=S1_0039;product=protein S1_0039
+contig_1	Bakta	gene	68801	71525	.	+	.	ID=S1_0040_gene;locus_tag=S1_0040
+contig_1	Bakta	CDS	68801	71525	.	+	0	ID=S1_0040;locus_tag=S1_0040;product=protein S1_0040
+contig_1	Bakta	gene	71626	74011	.	+	.	ID=S1_0041_gene;locus_tag=S1_0041
+contig_1	Bakta	CDS	71626	74011	.	+	0	ID=S1_0041;locus_tag=S1_0041;product=protein S1_0041
+contig_1	Bakta	gene	74112	76893	.	+	.	ID=S1_0042_gene;locus_tag=S1_0042
+contig_1	Bakta	CDS	74112	76893	.	+	0	ID=S1_0042;locus_tag=S1_0042;product=protein S1_0042
+contig_1	Bakta	gene	76994	78706	.	+	.	ID=S1_0043_gene;locus_tag=S1_0043
+contig_1	Bakta	CDS	76994	78706	.	+	0	ID=S1_0043;locus_tag=S1_0043;product=protein S1_0043
+contig_1	Bakta	gene	78807	80409	.	+	.	ID=S1_0044_gene;locus_tag=S1_0044
+contig_1	Bakta	CDS	78807	80409	.	+	0	ID=S1_0044;locus_tag=S1_0044;product=protein S1_0044
+contig_1	Bakta	gene	80510	82504	.	+	.	ID=S1_0045_gene;locus_tag=S1_0045
+contig_1	Bakta	CDS	80510	82504	.	+	0	ID=S1_0045;locus_tag=S1_0045;product=protein S1_0045
+contig_1	Bakta	gene	82605	83429	.	+	.	ID=S1_0046_gene;locus_tag=S1_0046
+contig_1	Bakta	CDS	82605	83429	.	+	0	ID=S1_0046;locus_tag=S1_0046;product=protein S1_0046
+contig_1	Bakta	gene	83530	86518	.	+	.	ID=S1_0047_gene;locus_tag=S1_0047
+contig_1	Bakta	CDS	83530	86518	.	+	0	ID=S1_0047;locus_tag=S1_0047;product=protein S1_0047
+contig_1	Bakta	gene	86619	87986	.	+	.	ID=S1_0048_gene;locus_tag=S1_0048
+contig_1	Bakta	CDS	86619	87986	.	+	0	ID=S1_0048;locus_tag=S1_0048;product=protein S1_0048
+contig_1	Bakta	gene	88087	89811	.	+	.	ID=S1_0049_gene;locus_tag=S1_0049
+contig_1	Bakta	CDS	88087	89811	.	+	0	ID=S1_0049;locus_tag=S1_0049;product=protein S1_0049
+contig_1	Bakta	gene	89912	90232	.	+	.	ID=S1_0050_gene;locus_tag=S1_0050
+contig_1	Bakta	CDS	89912	90232	.	+	0	ID=S1_0050;locus_tag=S1_0050;product=protein S1_0050
+contig_1	Bakta	gene	90333	92373	.	+	.	ID=S1_0051_gene;locus_tag=S1_0051
+contig_1	Bakta	CDS	90333	92373	.	+	0	ID=S1_0051;locus_tag=S1_0051;product=protein S1_0051
+contig_1	Bakta	gene	92474	94538	.	+	.	ID=S1_0052_gene;locus_tag=S1_0052
+contig_1	Bakta	CDS	92474	94538	.	+	0	ID=S1_0052;locus_tag=S1_0052;product=protein S1_0052
+contig_1	Bakta	gene	94639	97178	.	+	.	ID=S1_0053_gene;locus_tag=S1_0053
+contig_1	Bakta	CDS	94639	97178	.	+	0	ID=S1_0053;locus_tag=S1_0053;product=protein S1_0053
+contig_1	Bakta	gene	97279	98972	.	+	.	ID=S1_0054_gene;locus_tag=S1_0054
+contig_1	Bakta	CDS	97279	98972	.	+	0	ID=S1_0054;locus_tag=S1_0054;product=protein S1_0054
+contig_1	Bakta	gene	99073	101918	.	+	.	ID=S1_0055_gene;locus_tag=S1_0055
+contig_1	Bakta	CDS	99073	101918	.	+	0	ID=S1_0055;locus_tag=S1_0055;product=protein S1_0055
+contig_1	Bakta	gene	102019	103445	.	+	.	ID=S1_0056_gene;locus_tag=S1_0056
+contig_1	Bakta	CDS	102019	103445	.	+	0	ID=S1_0056;locus_tag=S1_0056;product=protein S1_0056
+contig_1	Bakta	gene	103546	104827	.	+	.	ID=S1_0057_gene;locus_tag=S1_0057
+contig_1	Bakta	CDS	103546	104827	.	+	0	ID=S1_0057;locus_tag=S1_0057;product=protein S1_0057
+contig_1	Bakta	gene	104928	107017	.	+	.	ID=S1_0058_gene;locus_tag=S1_0058
+contig_1	Bakta	CDS	104928	107017	.	+	0	ID=S1_0058;locus_tag=S1_0058;product=protein S1_0058
+contig_1	Bakta	gene	107118	108932	.	+	.	ID=S1_0059_gene;locus_tag=S1_0059
+contig_1	Bakta	CDS	107118	108932	.	+	0	ID=S1_0059;locus_tag=S1_0059;product=protein S1_0059
+contig_1	Bakta	gene	109033	110971	.	+	.	ID=S1_0060_gene;locus_tag=S1_0060
+contig_1	Bakta	CDS	109033	110971	.	+	0	ID=S1_0060;locus_tag=S1_0060;product=protein S1_0060
+contig_1	Bakta	gene	111072	113009	.	+	.	ID=S1_0061_gene;locus_tag=S1_0061
+contig_1	Bakta	CDS	111072	113009	.	+	0	ID=S1_0061;locus_tag=S1_0061;product=protein S1_0061
+contig_1	Bakta	gene	113110	114251	.	+	.	ID=S1_0062_gene;locus_tag=S1_0062
+contig_1	Bakta	CDS	113110	114251	.	+	0	ID=S1_0062;locus_tag=S1_0062;product=protein S1_0062
+contig_1	Bakta	gene	114352	115115	.	+	.	ID=S1_0063_gene;locus_tag=S1_0063
+contig_1	Bakta	CDS	114352	115115	.	+	0	ID=S1_0063;locus_tag=S1_0063;product=protein S1_0063
+contig_1	Bakta	gene	115216	116510	.	+	.	ID=S1_0064_gene;locus_tag=S1_0064
+contig_1	Bakta	CDS	115216	116510	.	+	0	ID=S1_0064;locus_tag=S1_0064;product=protein S1_0064
+contig_1	Bakta	gene	116611	118458	.	+	.	ID=S1_0065_gene;locus_tag=S1_0065
+contig_1	Bakta	CDS	116611	118458	.	+	0	ID=S1_0065;locus_tag=S1_0065;product=protein S1_0065
+contig_1	Bakta	gene	118559	120057	.	+	.	ID=S1_0066_gene;locus_tag=S1_0066
+contig_1	Bakta	CDS	118559	120057	.	+	0	ID=S1_0066;locus_tag=S1_0066;product=protein S1_0066
+contig_1	Bakta	gene	120158	121590	.	+	.	ID=S1_0067_gene;locus_tag=S1_0067
+contig_1	Bakta	CDS	120158	121590	.	+	0	ID=S1_0067;locus_tag=S1_0067;product=protein S1_0067
+contig_1	Bakta	gene	121691	122073	.	+	.	ID=S1_0068_gene;locus_tag=S1_0068
+contig_1	Bakta	CDS	121691	122073	.	+	0	ID=S1_0068;locus_tag=S1_0068;product=protein S1_0068
+contig_1	Bakta	gene	122174	124367	.	+	.	ID=S1_0069_gene;locus_tag=S1_0069
+contig_1	Bakta	CDS	122174	124367	.	+	0	ID=S1_0069;locus_tag=S1_0069;product=protein S1_0069
+contig_1	Bakta	gene	124468	125931	.	+	.	ID=S1_0070_gene;locus_tag=S1_0070
+contig_1	Bakta	CDS	124468	125931	.	+	0	ID=S1_0070;locus_tag=S1_0070;product=protein S1_0070
+contig_1	Bakta	gene	126032	128630	.	+	.	ID=S1_0071_gene;locus_tag=S1_0071
+contig_1	Bakta	CDS	126032	128630	.	+	0	ID=S1_0071;locus_tag=S1_0071;product=protein S1_0071
+contig_1	Bakta	gene	128731	130977	.	+	.	ID=S1_0072_gene;locus_tag=S1_0072
+contig_1	Bakta	CDS	128731	130977	.	+	0	ID=S1_0072;locus_tag=S1_0072;product=protein S1_0072
+contig_1	Bakta	gene	131078	134044	.	+	.	ID=S1_0073_gene;locus_tag=S1_0073
+contig_1	Bakta	CDS	131078	134044	.	+	0	ID=S1_0073;locus_tag=S1_0073;product=protein S1_0073
+contig_1	Bakta	gene	134145	135771	.	+	.	ID=S1_0074_gene;locus_tag=S1_0074
+contig_1	Bakta	CDS	134145	135771	.	+	0	ID=S1_0074;locus_tag=S1_0074;product=protein S1_0074
+contig_1	Bakta	gene	135872	136727	.	+	.	ID=S1_0075_gene;locus_tag=S1_0075
+contig_1	Bakta	CDS	135872	136727	.	+	0	ID=S1_0075;locus_tag=S1_0075;product=protein S1_0075
+contig_1	Bakta	gene	136828	138811	.	+	.	ID=S1_0076_gene;locus_tag=S1_0076
+contig_1	Bakta	CDS	136828	138811	.	+	0	ID=S1_0076;locus_tag=S1_0076;product=protein S1_0076
+contig_1	Bakta	gene	138912	139497	.	+	.	ID=S1_0077_gene;locus_tag=S1_0077
+contig_1	Bakta	CDS	138912	139497	.	+	0	ID=S1_0077;locus_tag=S1_0077;product=protein S1_0077
+contig_1	Bakta	gene	139598	142558	.	+	.	ID=S1_0078_gene;locus_tag=S1_0078
+contig_1	Bakta	CDS	139598	142558	.	+	0	ID=S1_0078;locus_tag=S1_0078;product=protein S1_0078
+contig_1	Bakta	gene	142659	145334	.	+	.	ID=S1_0079_gene;locus_tag=S1_0079
+contig_1	Bakta	CDS	142659	145334	.	+	0	ID=S1_0079;locus_tag=S1_0079;product=protein S1_0079
+contig_1	Bakta	gene	145435	148268	.	+	.	ID=S1_0080_gene;locus_tag=S1_0080
+contig_1	Bakta	CDS	145435	148268	.	+	0	ID=S1_0080;locus_tag=S1_0080;product=protein S1_0080
+contig_1	Bakta	gene	148369	150189	.	+	.	ID=S1_0081_gene;locus_tag=S1_0081
+contig_1	Bakta	CDS	148369	150189	.	+	0	ID=S1_0081;locus_tag=S1_0081;product=protein S1_0081
+contig_1	Bakta	gene	150290	151446	.	+	.	ID=S1_0082_gene;locus_tag=S1_0082
+contig_1	Bakta	CDS	150290	151446	.	+	0	ID=S1_0082;locus_tag=S1_0082;product=protein S1_0082
+contig_1	Bakta	gene	151547	153685	.	+	.	ID=S1_0083_gene;locus_tag=S1_0083
+contig_1	Bakta	CDS	151547	153685	.	+	0	ID=S1_0083;locus_tag=S1_0083;product=protein S1_0083
+contig_1	Bakta	gene	153786	156751	.	+	.	ID=S1_0084_gene;locus_tag=S1_0084
+contig_1	Bakta	CDS	153786	156751	.	+	0	ID=S1_0084;locus_tag=S1_0084;product=protein S1_0084
+contig_1	Bakta	gene	156852	157726	.	+	.	ID=S1_0085_gene;locus_tag=S1_0085
+contig_1	Bakta	CDS	156852	157726	.	+	0	ID=S1_0085;locus_tag=S1_0085;product=protein S1_0085
+contig_1	Bakta	gene	157827	159115	.	+	.	ID=S1_0086_gene;locus_tag=S1_0086
+contig_1	Bakta	CDS	157827	159115	.	+	0	ID=S1_0086;locus_tag=S1_0086;product=protein S1_0086
+contig_1	Bakta	gene	159216	159830	.	+	.	ID=S1_0087_gene;locus_tag=S1_0087
+contig_1	Bakta	CDS	159216	159830	.	+	0	ID=S1_0087;locus_tag=S1_0087;product=protein S1_0087
+contig_1	Bakta	gene	159931	161304	.	+	.	ID=S1_0088_gene;locus_tag=S1_0088
+contig_1	Bakta	CDS	159931	161304	.	+	0	ID=S1_0088;locus_tag=S1_0088;product=protein S1_0088
+contig_1	Bakta	gene	161405	162436	.	+	.	ID=S1_0089_gene;locus_tag=S1_0089
+contig_1	Bakta	CDS	161405	162436	.	+	0	ID=S1_0089;locus_tag=S1_0089;product=protein S1_0089
+contig_1	Bakta	gene	162537	164149	.	+	.	ID=S1_0090_gene;locus_tag=S1_0090
+contig_1	Bakta	CDS	162537	164149	.	+	0	ID=S1_0090;locus_tag=S1_0090;product=protein S1_0090
+contig_1	Bakta	gene	164250	167246	.	+	.	ID=S1_0091_gene;locus_tag=S1_0091
+contig_1	Bakta	CDS	164250	167246	.	+	0	ID=S1_0091;locus_tag=S1_0091;product=protein S1_0091
+contig_1	Bakta	gene	167347	169822	.	+	.	ID=S1_0092_gene;locus_tag=S1_0092
+contig_1	Bakta	CDS	167347	169822	.	+	0	ID=S1_0092;locus_tag=S1_0092;product=protein S1_0092
+contig_1	Bakta	gene	169923	171032	.	+	.	ID=S1_0093_gene;locus_tag=S1_0093
+contig_1	Bakta	CDS	169923	171032	.	+	0	ID=S1_0093;locus_tag=S1_0093;product=protein S1_0093
+contig_1	Bakta	gene	171133	172386	.	+	.	ID=S1_0094_gene;locus_tag=S1_0094
+contig_1	Bakta	CDS	171133	172386	.	+	0	ID=S1_0094;locus_tag=S1_0094;product=protein S1_0094
+contig_1	Bakta	gene	172487	175115	.	+	.	ID=S1_0095_gene;locus_tag=S1_0095
+contig_1	Bakta	CDS	172487	175115	.	+	0	ID=S1_0095;locus_tag=S1_0095;product=protein S1_0095
+contig_1	Bakta	gene	175216	176681	.	+	.	ID=S1_0096_gene;locus_tag=S1_0096
+contig_1	Bakta	CDS	175216	176681	.	+	0	ID=S1_0096;locus_tag=S1_0096;product=protein S1_0096
+contig_1	Bakta	gene	176782	179413	.	+	.	ID=S1_0097_gene;locus_tag=S1_0097
+contig_1	Bakta	CDS	176782	179413	.	+	0	ID=S1_0097;locus_tag=S1_0097;product=protein S1_0097
+contig_1	Bakta	gene	179514	181518	.	+	.	ID=S1_0098_gene;locus_tag=S1_0098
+contig_1	Bakta	CDS	179514	181518	.	+	0	ID=S1_0098;locus_tag=S1_0098;product=protein S1_0098
+contig_1	Bakta	gene	181619	182418	.	+	.	ID=S1_0099_gene;locus_tag=S1_0099
+contig_1	Bakta	CDS	181619	182418	.	+	0	ID=S1_0099;locus_tag=S1_0099;product=protein S1_0099
+contig_1	Bakta	gene	182519	185376	.	+	.	ID=S1_0100_gene;locus_tag=S1_0100
+contig_1	Bakta	CDS	182519	185376	.	+	0	ID=S1_0100;locus_tag=S1_0100;product=protein S1_0100
+contig_1	Bakta	gene	185477	186311	.	+	.	ID=S1_0101_gene;locus_tag=S1_0101
+contig_1	Bakta	CDS	185477	186311	.	+	0	ID=S1_0101;locus_tag=S1_0101;product=protein S1_0101
+contig_1	Bakta	gene	186412	187698	.	+	.	ID=S1_0102_gene;locus_tag=S1_0102
+contig_1	Bakta	CDS	186412	187698	.	+	0	ID=S1_0102;locus_tag=S1_0102;product=protein S1_0102
+contig_1	Bakta	gene	187799	189164	.	+	.	ID=S1_0103_gene;locus_tag=S1_0103
+contig_1	Bakta	CDS	187799	189164	.	+	0	ID=S1_0103;locus_tag=S1_0103;product=protein S1_0103
+contig_1	Bakta	gene	189265	190588	.	+	.	ID=S1_0104_gene;locus_tag=S1_0104
+contig_1	Bakta	CDS	189265	190588	.	+	0	ID=S1_0104;locus_tag=S1_0104;product=protein S1_0104
+contig_1	Bakta	gene	190689	191016	.	+	.	ID=S1_0105_gene;locus_tag=S1_0105
+contig_1	Bakta	CDS	190689	191016	.	+	0	ID=S1_0105;locus_tag=S1_0105;product=protein S1_0105
+contig_1	Bakta	gene	191117	193357	.	+	.	ID=S1_0106_gene;locus_tag=S1_0106
+contig_1	Bakta	CDS	191117	193357	.	+	0	ID=S1_0106;locus_tag=S1_0106;product=protein S1_0106
+contig_1	Bakta	gene	193458	194594	.	+	.	ID=S1_0107_gene;locus_tag=S1_0107
+contig_1	Bakta	CDS	193458	194594	.	+	0	ID=S1_0107;locus_tag=S1_0107;product=protein S1_0107
+contig_1	Bakta	gene	194695	196813	.	+	.	ID=S1_0108_gene;locus_tag=S1_0108
+contig_1	Bakta	CDS	194695	196813	.	+	0	ID=S1_0108;locus_tag=S1_0108;product=protein S1_0108
+contig_1	Bakta	gene	196914	198864	.	+	.	ID=S1_0109_gene;locus_tag=S1_0109
+contig_1	Bakta	CDS	196914	198864	.	+	0	ID=S1_0109;locus_tag=S1_0109;product=protein S1_0109
+contig_1	Bakta	gene	198965	201544	.	+	.	ID=S1_0110_gene;locus_tag=S1_0110
+contig_1	Bakta	CDS	198965	201544	.	+	0	ID=S1_0110;locus_tag=S1_0110;product=protein S1_0110
+contig_1	Bakta	gene	201645	203260	.	+	.	ID=S1_0111_gene;locus_tag=S1_0111
+contig_1	Bakta	CDS	201645	203260	.	+	0	ID=S1_0111;locus_tag=S1_0111;product=protein S1_0111
+contig_1	Bakta	gene	203361	204232	.	+	.	ID=S1_0112_gene;locus_tag=S1_0112
+contig_1	Bakta	CDS	203361	204232	.	+	0	ID=S1_0112;locus_tag=S1_0112;product=protein S1_0112
+contig_1	Bakta	gene	204333	206597	.	+	.	ID=S1_0113_gene;locus_tag=S1_0113
+contig_1	Bakta	CDS	204333	206597	.	+	0	ID=S1_0113;locus_tag=S1_0113;product=protein S1_0113
+contig_1	Bakta	gene	206698	207365	.	+	.	ID=S1_0114_gene;locus_tag=S1_0114
+contig_1	Bakta	CDS	206698	207365	.	+	0	ID=S1_0114;locus_tag=S1_0114;product=protein S1_0114
+contig_1	Bakta	gene	207466	210263	.	+	.	ID=S1_0115_gene;locus_tag=S1_0115
+contig_1	Bakta	CDS	207466	210263	.	+	0	ID=S1_0115;locus_tag=S1_0115;product=protein S1_0115
+contig_1	Bakta	gene	210364	210748	.	+	.	ID=S1_0116_gene;locus_tag=S1_0116
+contig_1	Bakta	CDS	210364	210748	.	+	0	ID=S1_0116;locus_tag=S1_0116;product=protein S1_0116
+contig_1	Bakta	gene	210849	212654	.	+	.	ID=S1_0117_gene;locus_tag=S1_0117
+contig_1	Bakta	CDS	210849	212654	.	+	0	ID=S1_0117;locus_tag=S1_0117;product=protein S1_0117
+contig_1	Bakta	gene	212755	215428	.	+	.	ID=S1_0118_gene;locus_tag=S1_0118
+contig_1	Bakta	CDS	212755	215428	.	+	0	ID=S1_0118;locus_tag=S1_0118;product=protein S1_0118
+contig_1	Bakta	gene	215529	217473	.	+	.	ID=S1_0119_gene;locus_tag=S1_0119
+contig_1	Bakta	CDS	215529	217473	.	+	0	ID=S1_0119;locus_tag=S1_0119;product=protein S1_0119
+contig_1	Bakta	gene	217574	218227	.	+	.	ID=S1_0120_gene;locus_tag=S1_0120
+contig_1	Bakta	CDS	217574	218227	.	+	0	ID=S1_0120;locus_tag=S1_0120;product=protein S1_0120
+contig_1	Bakta	gene	218328	220469	.	+	.	ID=S1_0121_gene;locus_tag=S1_0121
+contig_1	Bakta	CDS	218328	220469	.	+	0	ID=S1_0121;locus_tag=S1_0121;product=protein S1_0121
+contig_1	Bakta	gene	220570	221941	.	+	.	ID=S1_0122_gene;locus_tag=S1_0122
+contig_1	Bakta	CDS	220570	221941	.	+	0	ID=S1_0122;locus_tag=S1_0122;product=protein S1_0122
+contig_1	Bakta	gene	222042	222701	.	+	.	ID=S1_0123_gene;locus_tag=S1_0123
+contig_1	Bakta	CDS	222042	222701	.	+	0	ID=S1_0123;locus_tag=S1_0123;product=protein S1_0123
+contig_1	Bakta	gene	222802	224440	.	+	.	ID=S1_0124_gene;locus_tag=S1_0124
+contig_1	Bakta	CDS	222802	224440	.	+	0	ID=S1_0124;locus_tag=S1_0124;product=protein S1_0124
+contig_1	Bakta	gene	224541	226105	.	+	.	ID=S1_0125_gene;locus_tag=S1_0125
+contig_1	Bakta	CDS	224541	226105	.	+	0	ID=S1_0125;locus_tag=S1_0125;product=protein S1_0125
+contig_1	Bakta	gene	226206	228345	.	+	.	ID=S1_0126_gene;locus_tag=S1_0126
+contig_1	Bakta	CDS	226206	228345	.	+	0	ID=S1_0126;locus_tag=S1_0126;product=protein S1_0126
+contig_1	Bakta	gene	228446	228991	.	+	.	ID=S1_0127_gene;locus_tag=S1_0127
+contig_1	Bakta	CDS	228446	228991	.	+	0	ID=S1_0127;locus_tag=S1_0127;product=protein S1_0127
+contig_1	Bakta	gene	229092	230141	.	+	.	ID=S1_0128_gene;locus_tag=S1_0128
+contig_1	Bakta	CDS	229092	230141	.	+	0	ID=S1_0128;locus_tag=S1_0128;product=protein S1_0128
+contig_1	Bakta	gene	230242	230759	.	+	.	ID=S1_0129_gene;locus_tag=S1_0129
+contig_1	Bakta	CDS	230242	230759	.	+	0	ID=S1_0129;locus_tag=S1_0129;product=protein S1_0129
+contig_1	Bakta	gene	230860	231293	.	+	.	ID=S1_0130_gene;locus_tag=S1_0130
+contig_1	Bakta	CDS	230860	231293	.	+	0	ID=S1_0130;locus_tag=S1_0130;product=protein S1_0130
+contig_1	Bakta	gene	231394	231803	.	+	.	ID=S1_0131_gene;locus_tag=S1_0131
+contig_1	Bakta	CDS	231394	231803	.	+	0	ID=S1_0131;locus_tag=S1_0131;product=protein S1_0131
+contig_1	Bakta	gene	231904	232734	.	+	.	ID=S1_0132_gene;locus_tag=S1_0132
+contig_1	Bakta	CDS	231904	232734	.	+	0	ID=S1_0132;locus_tag=S1_0132;product=protein S1_0132
+contig_1	Bakta	gene	232835	235558	.	+	.	ID=S1_0133_gene;locus_tag=S1_0133
+contig_1	Bakta	CDS	232835	235558	.	+	0	ID=S1_0133;locus_tag=S1_0133;product=protein S1_0133
+contig_1	Bakta	gene	235659	236365	.	+	.	ID=S1_0134_gene;locus_tag=S1_0134
+contig_1	Bakta	CDS	235659	236365	.	+	0	ID=S1_0134;locus_tag=S1_0134;product=protein S1_0134
+contig_1	Bakta	gene	236466	238353	.	+	.	ID=S1_0135_gene;locus_tag=S1_0135
+contig_1	Bakta	CDS	236466	238353	.	+	0	ID=S1_0135;locus_tag=S1_0135;product=protein S1_0135
+contig_1	Bakta	gene	238454	239664	.	+	.	ID=S1_0136_gene;locus_tag=S1_0136
+contig_1	Bakta	CDS	238454	239664	.	+	0	ID=S1_0136;locus_tag=S1_0136;product=protein S1_0136
+contig_1	Bakta	gene	239765	242578	.	+	.	ID=S1_0137_gene;locus_tag=S1_0137
+contig_1	Bakta	CDS	239765	242578	.	+	0	ID=S1_0137;locus_tag=S1_0137;product=protein S1_0137
+contig_1	Bakta	gene	242679	245155	.	+	.	ID=S1_0138_gene;locus_tag=S1_0138
+contig_1	Bakta	CDS	242679	245155	.	+	0	ID=S1_0138;locus_tag=S1_0138;product=protein S1_0138
+contig_1	Bakta	gene	245256	247394	.	+	.	ID=S1_0139_gene;locus_tag=S1_0139
+contig_1	Bakta	CDS	245256	247394	.	+	0	ID=S1_0139;locus_tag=S1_0139;product=protein S1_0139
+contig_1	Bakta	gene	247495	249629	.	+	.	ID=S1_0140_gene;locus_tag=S1_0140
+contig_1	Bakta	CDS	247495	249629	.	+	0	ID=S1_0140;locus_tag=S1_0140;product=protein S1_0140
+contig_1	Bakta	gene	249730	250387	.	+	.	ID=S1_0141_gene;locus_tag=S1_0141
+contig_1	Bakta	CDS	249730	250387	.	+	0	ID=S1_0141;locus_tag=S1_0141;product=protein S1_0141
+contig_1	Bakta	gene	250488	252939	.	+	.	ID=S1_0142_gene;locus_tag=S1_0142
+contig_1	Bakta	CDS	250488	252939	.	+	0	ID=S1_0142;locus_tag=S1_0142;product=protein S1_0142
+contig_1	Bakta	gene	253040	254486	.	+	.	ID=S1_0143_gene;locus_tag=S1_0143
+contig_1	Bakta	CDS	253040	254486	.	+	0	ID=S1_0143;locus_tag=S1_0143;product=protein S1_0143
+contig_1	Bakta	gene	254587	256927	.	+	.	ID=S1_0144_gene;locus_tag=S1_0144
+contig_1	Bakta	CDS	254587	256927	.	+	0	ID=S1_0144;locus_tag=S1_0144;product=protein S1_0144
+contig_1	Bakta	gene	257028	258427	.	+	.	ID=S1_0145_gene;locus_tag=S1_0145
+contig_1	Bakta	CDS	257028	258427	.	+	0	ID=S1_0145;locus_tag=S1_0145;product=protein S1_0145
+contig_1	Bakta	gene	258528	260068	.	+	.	ID=S1_0146_gene;locus_tag=S1_0146
+contig_1	Bakta	CDS	258528	260068	.	+	0	ID=S1_0146;locus_tag=S1_0146;product=protein S1_0146
+contig_1	Bakta	gene	260169	261685	.	+	.	ID=S1_0147_gene;locus_tag=S1_0147
+contig_1	Bakta	CDS	260169	261685	.	+	0	ID=S1_0147;locus_tag=S1_0147;product=protein S1_0147
+contig_1	Bakta	gene	261786	262103	.	+	.	ID=S1_0148_gene;locus_tag=S1_0148
+contig_1	Bakta	CDS	261786	262103	.	+	0	ID=S1_0148;locus_tag=S1_0148;product=protein S1_0148
+contig_1	Bakta	gene	262204	262775	.	+	.	ID=S1_0149_gene;locus_tag=S1_0149
+contig_1	Bakta	CDS	262204	262775	.	+	0	ID=S1_0149;locus_tag=S1_0149;product=protein S1_0149
+contig_1	Bakta	gene	262876	263592	.	+	.	ID=S1_0150_gene;locus_tag=S1_0150
+contig_1	Bakta	CDS	262876	263592	.	+	0	ID=S1_0150;locus_tag=S1_0150;product=protein S1_0150
+contig_1	Bakta	gene	263693	265986	.	+	.	ID=S1_0151_gene;locus_tag=S1_0151
+contig_1	Bakta	CDS	263693	265986	.	+	0	ID=S1_0151;locus_tag=S1_0151;product=protein S1_0151
+contig_1	Bakta	gene	266087	267952	.	+	.	ID=S1_0152_gene;locus_tag=S1_0152
+contig_1	Bakta	CDS	266087	267952	.	+	0	ID=S1_0152;locus_tag=S1_0152;product=protein S1_0152
+contig_1	Bakta	gene	268053	270818	.	+	.	ID=S1_0153_gene;locus_tag=S1_0153
+contig_1	Bakta	CDS	268053	270818	.	+	0	ID=S1_0153;locus_tag=S1_0153;product=protein S1_0153
+contig_1	Bakta	gene	270919	272084	.	+	.	ID=S1_0154_gene;locus_tag=S1_0154
+contig_1	Bakta	CDS	270919	272084	.	+	0	ID=S1_0154;locus_tag=S1_0154;product=protein S1_0154
+contig_1	Bakta	gene	272185	273169	.	+	.	ID=S1_0155_gene;locus_tag=S1_0155
+contig_1	Bakta	CDS	272185	273169	.	+	0	ID=S1_0155;locus_tag=S1_0155;product=protein S1_0155
+contig_1	Bakta	gene	273270	273971	.	+	.	ID=S1_0156_gene;locus_tag=S1_0156
+contig_1	Bakta	CDS	273270	273971	.	+	0	ID=S1_0156;locus_tag=S1_0156;product=protein S1_0156
+contig_1	Bakta	gene	274072	275981	.	+	.	ID=S1_0157_gene;locus_tag=S1_0157
+contig_1	Bakta	CDS	274072	275981	.	+	0	ID=S1_0157;locus_tag=S1_0157;product=protein S1_0157
+contig_1	Bakta	gene	276082	277420	.	+	.	ID=S1_0158_gene;locus_tag=S1_0158
+contig_1	Bakta	CDS	276082	277420	.	+	0	ID=S1_0158;locus_tag=S1_0158;product=protein S1_0158
+contig_1	Bakta	gene	277521	278883	.	+	.	ID=S1_0159_gene;locus_tag=S1_0159
+contig_1	Bakta	CDS	277521	278883	.	+	0	ID=S1_0159;locus_tag=S1_0159;product=protein S1_0159
+contig_1	Bakta	gene	278984	281083	.	+	.	ID=S1_0160_gene;locus_tag=S1_0160
+contig_1	Bakta	CDS	278984	281083	.	+	0	ID=S1_0160;locus_tag=S1_0160;product=protein S1_0160
+contig_1	Bakta	gene	281184	282300	.	+	.	ID=S1_0161_gene;locus_tag=S1_0161
+contig_1	Bakta	CDS	281184	282300	.	+	0	ID=S1_0161;locus_tag=S1_0161;product=protein S1_0161
+contig_1	Bakta	gene	282401	285351	.	+	.	ID=S1_0162_gene;locus_tag=S1_0162
+contig_1	Bakta	CDS	282401	285351	.	+	0	ID=S1_0162;locus_tag=S1_0162;product=protein S1_0162
+contig_1	Bakta	gene	285452	286384	.	+	.	ID=S1_0163_gene;locus_tag=S1_0163
+contig_1	Bakta	CDS	285452	286384	.	+	0	ID=S1_0163;locus_tag=S1_0163;product=protein S1_0163
+contig_1	Bakta	gene	286485	287447	.	+	.	ID=S1_0164_gene;locus_tag=S1_0164
+contig_1	Bakta	CDS	286485	287447	.	+	0	ID=S1_0164;locus_tag=S1_0164;product=protein S1_0164
+contig_1	Bakta	gene	287548	288565	.	+	.	ID=S1_0165_gene;locus_tag=S1_0165
+contig_1	Bakta	CDS	287548	288565	.	+	0	ID=S1_0165;locus_tag=S1_0165;product=protein S1_0165
+contig_1	Bakta	gene	288666	289464	.	+	.	ID=S1_0166_gene;locus_tag=S1_0166
+contig_1	Bakta	CDS	288666	289464	.	+	0	ID=S1_0166;locus_tag=S1_0166;product=protein S1_0166
+contig_1	Bakta	gene	289565	292140	.	+	.	ID=S1_0167_gene;locus_tag=S1_0167
+contig_1	Bakta	CDS	289565	292140	.	+	0	ID=S1_0167;locus_tag=S1_0167;product=protein S1_0167
+contig_1	Bakta	gene	292241	292962	.	+	.	ID=S1_0168_gene;locus_tag=S1_0168
+contig_1	Bakta	CDS	292241	292962	.	+	0	ID=S1_0168;locus_tag=S1_0168;product=protein S1_0168
+contig_1	Bakta	gene	293063	293782	.	+	.	ID=S1_0169_gene;locus_tag=S1_0169
+contig_1	Bakta	CDS	293063	293782	.	+	0	ID=S1_0169;locus_tag=S1_0169;product=protein S1_0169
+contig_1	Bakta	gene	293883	295170	.	+	.	ID=S1_0170_gene;locus_tag=S1_0170
+contig_1	Bakta	CDS	293883	295170	.	+	0	ID=S1_0170;locus_tag=S1_0170;product=protein S1_0170
+contig_1	Bakta	gene	295271	295709	.	+	.	ID=S1_0171_gene;locus_tag=S1_0171
+contig_1	Bakta	CDS	295271	295709	.	+	0	ID=S1_0171;locus_tag=S1_0171;product=protein S1_0171
+contig_1	Bakta	gene	295810	296234	.	+	.	ID=S1_0172_gene;locus_tag=S1_0172
+contig_1	Bakta	CDS	295810	296234	.	+	0	ID=S1_0172;locus_tag=S1_0172;product=protein S1_0172
+contig_1	Bakta	gene	296335	297631	.	+	.	ID=S1_0173_gene;locus_tag=S1_0173
+contig_1	Bakta	CDS	296335	297631	.	+	0	ID=S1_0173;locus_tag=S1_0173;product=protein S1_0173
+contig_1	Bakta	gene	297732	299070	.	+	.	ID=S1_0174_gene;locus_tag=S1_0174
+contig_1	Bakta	CDS	297732	299070	.	+	0	ID=S1_0174;locus_tag=S1_0174;product=protein S1_0174
+contig_1	Bakta	gene	299171	301788	.	+	.	ID=S1_0175_gene;locus_tag=S1_0175
+contig_1	Bakta	CDS	299171	301788	.	+	0	ID=S1_0175;locus_tag=S1_0175;product=protein S1_0175
+contig_1	Bakta	gene	301889	303341	.	+	.	ID=S1_0176_gene;locus_tag=S1_0176
+contig_1	Bakta	CDS	301889	303341	.	+	0	ID=S1_0176;locus_tag=S1_0176;product=protein S1_0176
+contig_1	Bakta	gene	303442	306365	.	+	.	ID=S1_0177_gene;locus_tag=S1_0177
+contig_1	Bakta	CDS	303442	306365	.	+	0	ID=S1_0177;locus_tag=S1_0177;product=protein S1_0177
+contig_1	Bakta	gene	306466	308300	.	+	.	ID=S1_0178_gene;locus_tag=S1_0178
+contig_1	Bakta	CDS	306466	308300	.	+	0	ID=S1_0178;locus_tag=S1_0178;product=protein S1_0178
+contig_1	Bakta	gene	308401	309203	.	+	.	ID=S1_0179_gene;locus_tag=S1_0179
+contig_1	Bakta	CDS	308401	309203	.	+	0	ID=S1_0179;locus_tag=S1_0179;product=protein S1_0179
+contig_1	Bakta	gene	309304	311083	.	+	.	ID=S1_0180_gene;locus_tag=S1_0180
+contig_1	Bakta	CDS	309304	311083	.	+	0	ID=S1_0180;locus_tag=S1_0180;product=protein S1_0180
+contig_1	Bakta	gene	311184	311840	.	+	.	ID=S1_0181_gene;locus_tag=S1_0181
+contig_1	Bakta	CDS	311184	311840	.	+	0	ID=S1_0181;locus_tag=S1_0181;product=protein S1_0181
+contig_1	Bakta	gene	311941	313024	.	+	.	ID=S1_0182_gene;locus_tag=S1_0182
+contig_1	Bakta	CDS	311941	313024	.	+	0	ID=S1_0182;locus_tag=S1_0182;product=protein S1_0182
+contig_1	Bakta	gene	313125	315598	.	+	.	ID=S1_0183_gene;locus_tag=S1_0183
+contig_1	Bakta	CDS	313125	315598	.	+	0	ID=S1_0183;locus_tag=S1_0183;product=protein S1_0183
+contig_1	Bakta	gene	315699	318690	.	+	.	ID=S1_0184_gene;locus_tag=S1_0184
+contig_1	Bakta	CDS	315699	318690	.	+	0	ID=S1_0184;locus_tag=S1_0184;product=protein S1_0184
+contig_1	Bakta	gene	318791	320661	.	+	.	ID=S1_0185_gene;locus_tag=S1_0185
+contig_1	Bakta	CDS	318791	320661	.	+	0	ID=S1_0185;locus_tag=S1_0185;product=protein S1_0185
+contig_1	Bakta	gene	320762	321365	.	+	.	ID=S1_0186_gene;locus_tag=S1_0186
+contig_1	Bakta	CDS	320762	321365	.	+	0	ID=S1_0186;locus_tag=S1_0186;product=protein S1_0186
+contig_1	Bakta	gene	321466	323597	.	+	.	ID=S1_0187_gene;locus_tag=S1_0187
+contig_1	Bakta	CDS	321466	323597	.	+	0	ID=S1_0187;locus_tag=S1_0187;product=protein S1_0187
+contig_1	Bakta	gene	323698	326457	.	+	.	ID=S1_0188_gene;locus_tag=S1_0188
+contig_1	Bakta	CDS	323698	326457	.	+	0	ID=S1_0188;locus_tag=S1_0188;product=protein S1_0188
+contig_1	Bakta	gene	326558	327837	.	+	.	ID=S1_0189_gene;locus_tag=S1_0189
+contig_1	Bakta	CDS	326558	327837	.	+	0	ID=S1_0189;locus_tag=S1_0189;product=protein S1_0189
+contig_1	Bakta	gene	327938	330860	.	+	.	ID=S1_0190_gene;locus_tag=S1_0190
+contig_1	Bakta	CDS	327938	330860	.	+	0	ID=S1_0190;locus_tag=S1_0190;product=protein S1_0190
+contig_1	Bakta	gene	330961	331388	.	+	.	ID=S1_0191_gene;locus_tag=S1_0191
+contig_1	Bakta	CDS	330961	331388	.	+	0	ID=S1_0191;locus_tag=S1_0191;product=protein S1_0191
+contig_1	Bakta	gene	331489	332096	.	+	.	ID=S1_0192_gene;locus_tag=S1_0192
+contig_1	Bakta	CDS	331489	332096	.	+	0	ID=S1_0192;locus_tag=S1_0192;product=protein S1_0192
+contig_1	Bakta	gene	332197	332936	.	+	.	ID=S1_0193_gene;locus_tag=S1_0193
+contig_1	Bakta	CDS	332197	332936	.	+	0	ID=S1_0193;locus_tag=S1_0193;product=protein S1_0193
+contig_1	Bakta	gene	333037	333644	.	+	.	ID=S1_0194_gene;locus_tag=S1_0194
+contig_1	Bakta	CDS	333037	333644	.	+	0	ID=S1_0194;locus_tag=S1_0194;product=protein S1_0194
+contig_1	Bakta	gene	333745	334513	.	+	.	ID=S1_0195_gene;locus_tag=S1_0195
+contig_1	Bakta	CDS	333745	334513	.	+	0	ID=S1_0195;locus_tag=S1_0195;product=protein S1_0195
+contig_1	Bakta	gene	334614	337522	.	+	.	ID=S1_0196_gene;locus_tag=S1_0196
+contig_1	Bakta	CDS	334614	337522	.	+	0	ID=S1_0196;locus_tag=S1_0196;product=protein S1_0196
+contig_1	Bakta	gene	337623	339281	.	+	.	ID=S1_0197_gene;locus_tag=S1_0197
+contig_1	Bakta	CDS	337623	339281	.	+	0	ID=S1_0197;locus_tag=S1_0197;product=protein S1_0197
+contig_1	Bakta	gene	339382	341502	.	+	.	ID=S1_0198_gene;locus_tag=S1_0198
+contig_1	Bakta	CDS	339382	341502	.	+	0	ID=S1_0198;locus_tag=S1_0198;product=protein S1_0198
+contig_1	Bakta	gene	341603	343691	.	+	.	ID=S1_0199_gene;locus_tag=S1_0199
+contig_1	Bakta	CDS	341603	343691	.	+	0	ID=S1_0199;locus_tag=S1_0199;product=protein S1_0199
+contig_1	Bakta	gene	343792	344439	.	+	.	ID=S1_0200_gene;locus_tag=S1_0200
+contig_1	Bakta	CDS	343792	344439	.	+	0	ID=S1_0200;locus_tag=S1_0200;product=protein S1_0200
+contig_1	Bakta	gene	344540	345732	.	+	.	ID=S1_0201_gene;locus_tag=S1_0201
+contig_1	Bakta	CDS	344540	345732	.	+	0	ID=S1_0201;locus_tag=S1_0201;product=protein S1_0201
+contig_1	Bakta	gene	345833	346721	.	+	.	ID=S1_0202_gene;locus_tag=S1_0202
+contig_1	Bakta	CDS	345833	346721	.	+	0	ID=S1_0202;locus_tag=S1_0202;product=protein S1_0202
+contig_1	Bakta	gene	346822	349076	.	+	.	ID=S1_0203_gene;locus_tag=S1_0203
+contig_1	Bakta	CDS	346822	349076	.	+	0	ID=S1_0203;locus_tag=S1_0203;product=protein S1_0203
+contig_1	Bakta	gene	349177	349949	.	+	.	ID=S1_0204_gene;locus_tag=S1_0204
+contig_1	Bakta	CDS	349177	349949	.	+	0	ID=S1_0204;locus_tag=S1_0204;product=protein S1_0204
+contig_1	Bakta	gene	350050	352564	.	+	.	ID=S1_0205_gene;locus_tag=S1_0205
+contig_1	Bakta	CDS	350050	352564	.	+	0	ID=S1_0205;locus_tag=S1_0205;product=protein S1_0205
+contig_1	Bakta	gene	352665	355512	.	+	.	ID=S1_0206_gene;locus_tag=S1_0206
+contig_1	Bakta	CDS	352665	355512	.	+	0	ID=S1_0206;locus_tag=S1_0206;product=protein S1_0206
+contig_1	Bakta	gene	355613	356332	.	+	.	ID=S1_0207_gene;locus_tag=S1_0207
+contig_1	Bakta	CDS	355613	356332	.	+	0	ID=S1_0207;locus_tag=S1_0207;product=protein S1_0207
+contig_1	Bakta	gene	356433	357683	.	+	.	ID=S1_0208_gene;locus_tag=S1_0208
+contig_1	Bakta	CDS	356433	357683	.	+	0	ID=S1_0208;locus_tag=S1_0208;product=protein S1_0208
+contig_1	Bakta	gene	357784	358537	.	+	.	ID=S1_0209_gene;locus_tag=S1_0209
+contig_1	Bakta	CDS	357784	358537	.	+	0	ID=S1_0209;locus_tag=S1_0209;product=protein S1_0209
+contig_1	Bakta	gene	358638	361340	.	+	.	ID=S1_0210_gene;locus_tag=S1_0210
+contig_1	Bakta	CDS	358638	361340	.	+	0	ID=S1_0210;locus_tag=S1_0210;product=protein S1_0210
+contig_1	Bakta	gene	361441	363860	.	+	.	ID=S1_0211_gene;locus_tag=S1_0211
+contig_1	Bakta	CDS	361441	363860	.	+	0	ID=S1_0211;locus_tag=S1_0211;product=protein S1_0211
+contig_1	Bakta	gene	363961	365836	.	+	.	ID=S1_0212_gene;locus_tag=S1_0212
+contig_1	Bakta	CDS	363961	365836	.	+	0	ID=S1_0212;locus_tag=S1_0212;product=protein S1_0212
+contig_1	Bakta	gene	365937	366250	.	+	.	ID=S1_0213_gene;locus_tag=S1_0213
+contig_1	Bakta	CDS	365937	366250	.	+	0	ID=S1_0213;locus_tag=S1_0213;product=protein S1_0213
+contig_1	Bakta	gene	366351	366711	.	+	.	ID=S1_0214_gene;locus_tag=S1_0214
+contig_1	Bakta	CDS	366351	366711	.	+	0	ID=S1_0214;locus_tag=S1_0214;product=protein S1_0214
+contig_1	Bakta	gene	366812	367500	.	+	.	ID=S1_0215_gene;locus_tag=S1_0215
+contig_1	Bakta	CDS	366812	367500	.	+	0	ID=S1_0215;locus_tag=S1_0215;product=protein S1_0215
+contig_1	Bakta	gene	367601	369567	.	+	.	ID=S1_0216_gene;locus_tag=S1_0216
+contig_1	Bakta	CDS	367601	369567	.	+	0	ID=S1_0216;locus_tag=S1_0216;product=protein S1_0216
+contig_1	Bakta	gene	369668	371025	.	+	.	ID=S1_0217_gene;locus_tag=S1_0217
+contig_1	Bakta	CDS	369668	371025	.	+	0	ID=S1_0217;locus_tag=S1_0217;product=protein S1_0217
+contig_1	Bakta	gene	371126	371805	.	+	.	ID=S1_0218_gene;locus_tag=S1_0218
+contig_1	Bakta	CDS	371126	371805	.	+	0	ID=S1_0218;locus_tag=S1_0218;product=protein S1_0218
+contig_1	Bakta	gene	371906	374095	.	+	.	ID=S1_0219_gene;locus_tag=S1_0219
+contig_1	Bakta	CDS	371906	374095	.	+	0	ID=S1_0219;locus_tag=S1_0219;product=protein S1_0219
+contig_1	Bakta	gene	374196	376619	.	+	.	ID=S1_0220_gene;locus_tag=S1_0220
+contig_1	Bakta	CDS	374196	376619	.	+	0	ID=S1_0220;locus_tag=S1_0220;product=protein S1_0220
+contig_1	Bakta	gene	376720	378147	.	+	.	ID=S1_0221_gene;locus_tag=S1_0221
+contig_1	Bakta	CDS	376720	378147	.	+	0	ID=S1_0221;locus_tag=S1_0221;product=protein S1_0221
+contig_1	Bakta	gene	378248	379897	.	+	.	ID=S1_0222_gene;locus_tag=S1_0222
+contig_1	Bakta	CDS	378248	379897	.	+	0	ID=S1_0222;locus_tag=S1_0222;product=protein S1_0222
+contig_1	Bakta	gene	379998	382375	.	+	.	ID=S1_0223_gene;locus_tag=S1_0223
+contig_1	Bakta	CDS	379998	382375	.	+	0	ID=S1_0223;locus_tag=S1_0223;product=protein S1_0223
+contig_1	Bakta	gene	382476	385371	.	+	.	ID=S1_0224_gene;locus_tag=S1_0224
+contig_1	Bakta	CDS	382476	385371	.	+	0	ID=S1_0224;locus_tag=S1_0224;product=protein S1_0224
+contig_1	Bakta	gene	385472	387782	.	+	.	ID=S1_0225_gene;locus_tag=S1_0225
+contig_1	Bakta	CDS	385472	387782	.	+	0	ID=S1_0225;locus_tag=S1_0225;product=protein S1_0225
+contig_1	Bakta	gene	387883	389233	.	+	.	ID=S1_0226_gene;locus_tag=S1_0226
+contig_1	Bakta	CDS	387883	389233	.	+	0	ID=S1_0226;locus_tag=S1_0226;product=protein S1_0226
+contig_1	Bakta	gene	389334	391742	.	+	.	ID=S1_0227_gene;locus_tag=S1_0227
+contig_1	Bakta	CDS	389334	391742	.	+	0	ID=S1_0227;locus_tag=S1_0227;product=protein S1_0227
+contig_1	Bakta	gene	391843	393313	.	+	.	ID=S1_0228_gene;locus_tag=S1_0228
+contig_1	Bakta	CDS	391843	393313	.	+	0	ID=S1_0228;locus_tag=S1_0228;product=protein S1_0228
+contig_1	Bakta	gene	393414	394509	.	+	.	ID=S1_0229_gene;locus_tag=S1_0229
+contig_1	Bakta	CDS	393414	394509	.	+	0	ID=S1_0229;locus_tag=S1_0229;product=protein S1_0229
+contig_1	Bakta	gene	394610	396504	.	+	.	ID=S1_0230_gene;locus_tag=S1_0230
+contig_1	Bakta	CDS	394610	396504	.	+	0	ID=S1_0230;locus_tag=S1_0230;product=protein S1_0230
+contig_1	Bakta	gene	396605	397864	.	+	.	ID=S1_0231_gene;locus_tag=S1_0231
+contig_1	Bakta	CDS	396605	397864	.	+	0	ID=S1_0231;locus_tag=S1_0231;product=protein S1_0231
+contig_1	Bakta	gene	397965	398597	.	+	.	ID=S1_0232_gene;locus_tag=S1_0232
+contig_1	Bakta	CDS	397965	398597	.	+	0	ID=S1_0232;locus_tag=S1_0232;product=protein S1_0232
+contig_1	Bakta	gene	398698	401075	.	+	.	ID=S1_0233_gene;locus_tag=S1_0233
+contig_1	Bakta	CDS	398698	401075	.	+	0	ID=S1_0233;locus_tag=S1_0233;product=protein S1_0233
+contig_1	Bakta	gene	401176	402766	.	+	.	ID=S1_0234_gene;locus_tag=S1_0234
+contig_1	Bakta	CDS	401176	402766	.	+	0	ID=S1_0234;locus_tag=S1_0234;product=protein S1_0234
+contig_1	Bakta	gene	402867	405306	.	+	.	ID=S1_0235_gene;locus_tag=S1_0235
+contig_1	Bakta	CDS	402867	405306	.	+	0	ID=S1_0235;locus_tag=S1_0235;product=protein S1_0235
+contig_1	Bakta	gene	405407	406315	.	+	.	ID=S1_0236_gene;locus_tag=S1_0236
+contig_1	Bakta	CDS	405407	406315	.	+	0	ID=S1_0236;locus_tag=S1_0236;product=protein S1_0236
+contig_1	Bakta	gene	406416	407979	.	+	.	ID=S1_0237_gene;locus_tag=S1_0237
+contig_1	Bakta	CDS	406416	407979	.	+	0	ID=S1_0237;locus_tag=S1_0237;product=protein S1_0237
+contig_1	Bakta	gene	408080	410459	.	+	.	ID=S1_0238_gene;locus_tag=S1_0238
+contig_1	Bakta	CDS	408080	410459	.	+	0	ID=S1_0238;locus_tag=S1_0238;product=protein S1_0238
+contig_1	Bakta	gene	410560	413343	.	+	.	ID=S1_0239_gene;locus_tag=S1_0239
+contig_1	Bakta	CDS	410560	413343	.	+	0	ID=S1_0239;locus_tag=S1_0239;product=protein S1_0239
+contig_1	Bakta	gene	413444	413828	.	+	.	ID=S1_0240_gene;locus_tag=S1_0240
+contig_1	Bakta	CDS	413444	413828	.	+	0	ID=S1_0240;locus_tag=S1_0240;product=protein S1_0240
+contig_1	Bakta	gene	413929	416492	.	+	.	ID=S1_0241_gene;locus_tag=S1_0241
+contig_1	Bakta	CDS	413929	416492	.	+	0	ID=S1_0241;locus_tag=S1_0241;product=protein S1_0241
+contig_1	Bakta	gene	416593	419047	.	+	.	ID=S1_0242_gene;locus_tag=S1_0242
+contig_1	Bakta	CDS	416593	419047	.	+	0	ID=S1_0242;locus_tag=S1_0242;product=protein S1_0242
+contig_1	Bakta	gene	419148	421765	.	+	.	ID=S1_0243_gene;locus_tag=S1_0243
+contig_1	Bakta	CDS	419148	421765	.	+	0	ID=S1_0243;locus_tag=S1_0243;product=protein S1_0243
+contig_1	Bakta	gene	421866	423458	.	+	.	ID=S1_0244_gene;locus_tag=S1_0244
+contig_1	Bakta	CDS	421866	423458	.	+	0	ID=S1_0244;locus_tag=S1_0244;product=protein S1_0244
+contig_1	Bakta	gene	423559	424608	.	+	.	ID=S1_0245_gene;locus_tag=S1_0245
+contig_1	Bakta	CDS	423559	424608	.	+	0	ID=S1_0245;locus_tag=S1_0245;product=protein S1_0245
+contig_1	Bakta	gene	424709	427264	.	+	.	ID=S1_0246_gene;locus_tag=S1_0246
+contig_1	Bakta	CDS	424709	427264	.	+	0	ID=S1_0246;locus_tag=S1_0246;product=protein S1_0246
+contig_1	Bakta	gene	427365	429025	.	+	.	ID=S1_0247_gene;locus_tag=S1_0247
+contig_1	Bakta	CDS	427365	429025	.	+	0	ID=S1_0247;locus_tag=S1_0247;product=protein S1_0247
+contig_1	Bakta	gene	429126	431057	.	+	.	ID=S1_0248_gene;locus_tag=S1_0248
+contig_1	Bakta	CDS	429126	431057	.	+	0	ID=S1_0248;locus_tag=S1_0248;product=protein S1_0248
+contig_1	Bakta	gene	431158	433216	.	+	.	ID=S1_0249_gene;locus_tag=S1_0249
+contig_1	Bakta	CDS	431158	433216	.	+	0	ID=S1_0249;locus_tag=S1_0249;product=protein S1_0249
+contig_1	Bakta	gene	433317	435223	.	+	.	ID=S1_0250_gene;locus_tag=S1_0250
+contig_1	Bakta	CDS	433317	435223	.	+	0	ID=S1_0250;locus_tag=S1_0250;product=protein S1_0250
+contig_1	Bakta	gene	435324	437211	.	+	.	ID=S1_0251_gene;locus_tag=S1_0251
+contig_1	Bakta	CDS	435324	437211	.	+	0	ID=S1_0251;locus_tag=S1_0251;product=protein S1_0251
+contig_1	Bakta	gene	437312	438178	.	+	.	ID=S1_0252_gene;locus_tag=S1_0252
+contig_1	Bakta	CDS	437312	438178	.	+	0	ID=S1_0252;locus_tag=S1_0252;product=protein S1_0252
+contig_1	Bakta	gene	438279	439579	.	+	.	ID=S1_0253_gene;locus_tag=S1_0253
+contig_1	Bakta	CDS	438279	439579	.	+	0	ID=S1_0253;locus_tag=S1_0253;product=protein S1_0253
+contig_1	Bakta	gene	439680	440721	.	+	.	ID=S1_0254_gene;locus_tag=S1_0254
+contig_1	Bakta	CDS	439680	440721	.	+	0	ID=S1_0254;locus_tag=S1_0254;product=protein S1_0254
+contig_1	Bakta	gene	440822	442855	.	+	.	ID=S1_0255_gene;locus_tag=S1_0255
+contig_1	Bakta	CDS	440822	442855	.	+	0	ID=S1_0255;locus_tag=S1_0255;product=protein S1_0255
+contig_1	Bakta	gene	442956	445503	.	+	.	ID=S1_0256_gene;locus_tag=S1_0256
+contig_1	Bakta	CDS	442956	445503	.	+	0	ID=S1_0256;locus_tag=S1_0256;product=protein S1_0256
+contig_1	Bakta	gene	445604	447280	.	+	.	ID=S1_0257_gene;locus_tag=S1_0257
+contig_1	Bakta	CDS	445604	447280	.	+	0	ID=S1_0257;locus_tag=S1_0257;product=protein S1_0257
+contig_1	Bakta	gene	447381	447795	.	+	.	ID=S1_0258_gene;locus_tag=S1_0258
+contig_1	Bakta	CDS	447381	447795	.	+	0	ID=S1_0258;locus_tag=S1_0258;product=protein S1_0258
+contig_1	Bakta	gene	447896	450237	.	+	.	ID=S1_0259_gene;locus_tag=S1_0259
+contig_1	Bakta	CDS	447896	450237	.	+	0	ID=S1_0259;locus_tag=S1_0259;product=protein S1_0259
+contig_1	Bakta	gene	450338	453327	.	+	.	ID=S1_0260_gene;locus_tag=S1_0260
+contig_1	Bakta	CDS	450338	453327	.	+	0	ID=S1_0260;locus_tag=S1_0260;product=protein S1_0260
+contig_1	Bakta	gene	453428	454983	.	+	.	ID=S1_0261_gene;locus_tag=S1_0261
+contig_1	Bakta	CDS	453428	454983	.	+	0	ID=S1_0261;locus_tag=S1_0261;product=protein S1_0261
+contig_1	Bakta	gene	455084	457074	.	+	.	ID=S1_0262_gene;locus_tag=S1_0262
+contig_1	Bakta	CDS	455084	457074	.	+	0	ID=S1_0262;locus_tag=S1_0262;product=protein S1_0262
+contig_1	Bakta	gene	457175	458936	.	+	.	ID=S1_0263_gene;locus_tag=S1_0263
+contig_1	Bakta	CDS	457175	458936	.	+	0	ID=S1_0263;locus_tag=S1_0263;product=protein S1_0263
+contig_1	Bakta	gene	459037	460556	.	+	.	ID=S1_0264_gene;locus_tag=S1_0264
+contig_1	Bakta	CDS	459037	460556	.	+	0	ID=S1_0264;locus_tag=S1_0264;product=protein S1_0264
+contig_1	Bakta	gene	460657	461417	.	+	.	ID=S1_0265_gene;locus_tag=S1_0265
+contig_1	Bakta	CDS	460657	461417	.	+	0	ID=S1_0265;locus_tag=S1_0265;product=protein S1_0265
+contig_1	Bakta	gene	461518	463773	.	+	.	ID=S1_0266_gene;locus_tag=S1_0266
+contig_1	Bakta	CDS	461518	463773	.	+	0	ID=S1_0266;locus_tag=S1_0266;product=protein S1_0266
+contig_1	Bakta	gene	463874	466519	.	+	.	ID=S1_0267_gene;locus_tag=S1_0267
+contig_1	Bakta	CDS	463874	466519	.	+	0	ID=S1_0267;locus_tag=S1_0267;product=protein S1_0267
+contig_1	Bakta	gene	466620	469201	.	+	.	ID=S1_0268_gene;locus_tag=S1_0268
+contig_1	Bakta	CDS	466620	469201	.	+	0	ID=S1_0268;locus_tag=S1_0268;product=protein S1_0268
+contig_1	Bakta	gene	469302	472161	.	+	.	ID=S1_0269_gene;locus_tag=S1_0269
+contig_1	Bakta	CDS	469302	472161	.	+	0	ID=S1_0269;locus_tag=S1_0269;product=protein S1_0269
+contig_1	Bakta	gene	472262	474058	.	+	.	ID=S1_0270_gene;locus_tag=S1_0270
+contig_1	Bakta	CDS	472262	474058	.	+	0	ID=S1_0270;locus_tag=S1_0270;product=protein S1_0270
+contig_1	Bakta	gene	474159	476678	.	+	.	ID=S1_0271_gene;locus_tag=S1_0271
+contig_1	Bakta	CDS	474159	476678	.	+	0	ID=S1_0271;locus_tag=S1_0271;product=protein S1_0271
+contig_1	Bakta	gene	476779	478184	.	+	.	ID=S1_0272_gene;locus_tag=S1_0272
+contig_1	Bakta	CDS	476779	478184	.	+	0	ID=S1_0272;locus_tag=S1_0272;product=protein S1_0272
+contig_1	Bakta	gene	478285	480081	.	+	.	ID=S1_0273_gene;locus_tag=S1_0273
+contig_1	Bakta	CDS	478285	480081	.	+	0	ID=S1_0273;locus_tag=S1_0273;product=protein S1_0273
+contig_1	Bakta	gene	480182	480887	.	+	.	ID=S1_0274_gene;locus_tag=S1_0274
+contig_1	Bakta	CDS	480182	480887	.	+	0	ID=S1_0274;locus_tag=S1_0274;product=protein S1_0274
+contig_1	Bakta	gene	480988	483658	.	+	.	ID=S1_0275_gene;locus_tag=S1_0275
+contig_1	Bakta	CDS	480988	483658	.	+	0	ID=S1_0275;locus_tag=S1_0275;product=protein S1_0275
+contig_1	Bakta	gene	483759	486090	.	+	.	ID=S1_0276_gene;locus_tag=S1_0276
+contig_1	Bakta	CDS	483759	486090	.	+	0	ID=S1_0276;locus_tag=S1_0276;product=protein S1_0276
+contig_1	Bakta	gene	486191	487220	.	+	.	ID=S1_0277_gene;locus_tag=S1_0277
+contig_1	Bakta	CDS	486191	487220	.	+	0	ID=S1_0277;locus_tag=S1_0277;product=protein S1_0277
+contig_1	Bakta	gene	487321	487804	.	+	.	ID=S1_0278_gene;locus_tag=S1_0278
+contig_1	Bakta	CDS	487321	487804	.	+	0	ID=S1_0278;locus_tag=S1_0278;product=protein S1_0278
+contig_1	Bakta	gene	487905	489407	.	+	.	ID=S1_0279_gene;locus_tag=S1_0279
+contig_1	Bakta	CDS	487905	489407	.	+	0	ID=S1_0279;locus_tag=S1_0279;product=protein S1_0279
+contig_1	Bakta	gene	489508	492318	.	+	.	ID=S1_0280_gene;locus_tag=S1_0280
+contig_1	Bakta	CDS	489508	492318	.	+	0	ID=S1_0280;locus_tag=S1_0280;product=protein S1_0280
+contig_1	Bakta	gene	492419	493210	.	+	.	ID=S1_0281_gene;locus_tag=S1_0281
+contig_1	Bakta	CDS	492419	493210	.	+	0	ID=S1_0281;locus_tag=S1_0281;product=protein S1_0281
+contig_1	Bakta	gene	493311	494284	.	+	.	ID=S1_0282_gene;locus_tag=S1_0282
+contig_1	Bakta	CDS	493311	494284	.	+	0	ID=S1_0282;locus_tag=S1_0282;product=protein S1_0282
+contig_1	Bakta	gene	494385	495649	.	+	.	ID=S1_0283_gene;locus_tag=S1_0283
+contig_1	Bakta	CDS	494385	495649	.	+	0	ID=S1_0283;locus_tag=S1_0283;product=protein S1_0283
+contig_1	Bakta	gene	495750	498540	.	+	.	ID=S1_0284_gene;locus_tag=S1_0284
+contig_1	Bakta	CDS	495750	498540	.	+	0	ID=S1_0284;locus_tag=S1_0284;product=protein S1_0284
+contig_1	Bakta	gene	498641	500130	.	+	.	ID=S1_0285_gene;locus_tag=S1_0285
+contig_1	Bakta	CDS	498641	500130	.	+	0	ID=S1_0285;locus_tag=S1_0285;product=protein S1_0285
+contig_1	Bakta	gene	500231	502626	.	+	.	ID=S1_0286_gene;locus_tag=S1_0286
+contig_1	Bakta	CDS	500231	502626	.	+	0	ID=S1_0286;locus_tag=S1_0286;product=protein S1_0286
+contig_1	Bakta	gene	502727	505042	.	+	.	ID=S1_0287_gene;locus_tag=S1_0287
+contig_1	Bakta	CDS	502727	505042	.	+	0	ID=S1_0287;locus_tag=S1_0287;product=protein S1_0287
+contig_1	Bakta	gene	505143	506936	.	+	.	ID=S1_0288_gene;locus_tag=S1_0288
+contig_1	Bakta	CDS	505143	506936	.	+	0	ID=S1_0288;locus_tag=S1_0288;product=protein S1_0288
+contig_1	Bakta	gene	507037	509032	.	+	.	ID=S1_0289_gene;locus_tag=S1_0289
+contig_1	Bakta	CDS	507037	509032	.	+	0	ID=S1_0289;locus_tag=S1_0289;product=protein S1_0289
+contig_1	Bakta	gene	509133	509722	.	+	.	ID=S1_0290_gene;locus_tag=S1_0290
+contig_1	Bakta	CDS	509133	509722	.	+	0	ID=S1_0290;locus_tag=S1_0290;product=protein S1_0290
+contig_1	Bakta	gene	509823	510774	.	+	.	ID=S1_0291_gene;locus_tag=S1_0291
+contig_1	Bakta	CDS	509823	510774	.	+	0	ID=S1_0291;locus_tag=S1_0291;product=protein S1_0291
+contig_1	Bakta	gene	510875	511420	.	+	.	ID=S1_0292_gene;locus_tag=S1_0292
+contig_1	Bakta	CDS	510875	511420	.	+	0	ID=S1_0292;locus_tag=S1_0292;product=protein S1_0292
+contig_1	Bakta	gene	511521	514301	.	+	.	ID=S1_0293_gene;locus_tag=S1_0293
+contig_1	Bakta	CDS	511521	514301	.	+	0	ID=S1_0293;locus_tag=S1_0293;product=protein S1_0293
+contig_1	Bakta	gene	514402	514756	.	+	.	ID=S1_0294_gene;locus_tag=S1_0294
+contig_1	Bakta	CDS	514402	514756	.	+	0	ID=S1_0294;locus_tag=S1_0294;product=protein S1_0294
+contig_1	Bakta	gene	514857	516089	.	+	.	ID=S1_0295_gene;locus_tag=S1_0295
+contig_1	Bakta	CDS	514857	516089	.	+	0	ID=S1_0295;locus_tag=S1_0295;product=protein S1_0295
+contig_1	Bakta	gene	516190	516817	.	+	.	ID=S1_0296_gene;locus_tag=S1_0296
+contig_1	Bakta	CDS	516190	516817	.	+	0	ID=S1_0296;locus_tag=S1_0296;product=protein S1_0296
+contig_1	Bakta	gene	516918	517710	.	+	.	ID=S1_0297_gene;locus_tag=S1_0297
+contig_1	Bakta	CDS	516918	517710	.	+	0	ID=S1_0297;locus_tag=S1_0297;product=protein S1_0297
+contig_1	Bakta	gene	517811	519867	.	+	.	ID=S1_0298_gene;locus_tag=S1_0298
+contig_1	Bakta	CDS	517811	519867	.	+	0	ID=S1_0298;locus_tag=S1_0298;product=protein S1_0298
+contig_1	Bakta	gene	519968	520595	.	+	.	ID=S1_0299_gene;locus_tag=S1_0299
+contig_1	Bakta	CDS	519968	520595	.	+	0	ID=S1_0299;locus_tag=S1_0299;product=protein S1_0299
+contig_1	Bakta	gene	520696	523146	.	+	.	ID=S1_0300_gene;locus_tag=S1_0300
+contig_1	Bakta	CDS	520696	523146	.	+	0	ID=S1_0300;locus_tag=S1_0300;product=protein S1_0300
+contig_1	Bakta	gene	523247	524572	.	+	.	ID=S1_0301_gene;locus_tag=S1_0301
+contig_1	Bakta	CDS	523247	524572	.	+	0	ID=S1_0301;locus_tag=S1_0301;product=protein S1_0301
+contig_1	Bakta	gene	524673	525132	.	+	.	ID=S1_0302_gene;locus_tag=S1_0302
+contig_1	Bakta	CDS	524673	525132	.	+	0	ID=S1_0302;locus_tag=S1_0302;product=protein S1_0302
+contig_1	Bakta	gene	525233	527963	.	+	.	ID=S1_0303_gene;locus_tag=S1_0303
+contig_1	Bakta	CDS	525233	527963	.	+	0	ID=S1_0303;locus_tag=S1_0303;product=protein S1_0303
+contig_1	Bakta	gene	528064	530846	.	+	.	ID=S1_0304_gene;locus_tag=S1_0304
+contig_1	Bakta	CDS	528064	530846	.	+	0	ID=S1_0304;locus_tag=S1_0304;product=protein S1_0304
+contig_1	Bakta	gene	530947	531372	.	+	.	ID=S1_0305_gene;locus_tag=S1_0305
+contig_1	Bakta	CDS	530947	531372	.	+	0	ID=S1_0305;locus_tag=S1_0305;product=protein S1_0305
+contig_1	Bakta	gene	531473	532031	.	+	.	ID=S1_0306_gene;locus_tag=S1_0306
+contig_1	Bakta	CDS	531473	532031	.	+	0	ID=S1_0306;locus_tag=S1_0306;product=protein S1_0306
+contig_1	Bakta	gene	532132	533147	.	+	.	ID=S1_0307_gene;locus_tag=S1_0307
+contig_1	Bakta	CDS	532132	533147	.	+	0	ID=S1_0307;locus_tag=S1_0307;product=protein S1_0307
+contig_1	Bakta	gene	533248	533606	.	+	.	ID=S1_0308_gene;locus_tag=S1_0308
+contig_1	Bakta	CDS	533248	533606	.	+	0	ID=S1_0308;locus_tag=S1_0308;product=protein S1_0308
+contig_1	Bakta	gene	533707	535862	.	+	.	ID=S1_0309_gene;locus_tag=S1_0309
+contig_1	Bakta	CDS	533707	535862	.	+	0	ID=S1_0309;locus_tag=S1_0309;product=protein S1_0309
+contig_1	Bakta	gene	535963	538757	.	+	.	ID=S1_0310_gene;locus_tag=S1_0310
+contig_1	Bakta	CDS	535963	538757	.	+	0	ID=S1_0310;locus_tag=S1_0310;product=protein S1_0310
+contig_1	Bakta	gene	538858	541692	.	+	.	ID=S1_0311_gene;locus_tag=S1_0311
+contig_1	Bakta	CDS	538858	541692	.	+	0	ID=S1_0311;locus_tag=S1_0311;product=protein S1_0311
+contig_1	Bakta	gene	541793	542272	.	+	.	ID=S1_0312_gene;locus_tag=S1_0312
+contig_1	Bakta	CDS	541793	542272	.	+	0	ID=S1_0312;locus_tag=S1_0312;product=protein S1_0312
+contig_1	Bakta	gene	542373	544205	.	+	.	ID=S1_0313_gene;locus_tag=S1_0313
+contig_1	Bakta	CDS	542373	544205	.	+	0	ID=S1_0313;locus_tag=S1_0313;product=protein S1_0313
+contig_1	Bakta	gene	544306	545761	.	+	.	ID=S1_0314_gene;locus_tag=S1_0314
+contig_1	Bakta	CDS	544306	545761	.	+	0	ID=S1_0314;locus_tag=S1_0314;product=protein S1_0314
+contig_1	Bakta	gene	545862	547802	.	+	.	ID=S1_0315_gene;locus_tag=S1_0315
+contig_1	Bakta	CDS	545862	547802	.	+	0	ID=S1_0315;locus_tag=S1_0315;product=protein S1_0315
+contig_1	Bakta	gene	547903	549653	.	+	.	ID=S1_0316_gene;locus_tag=S1_0316
+contig_1	Bakta	CDS	547903	549653	.	+	0	ID=S1_0316;locus_tag=S1_0316;product=protein S1_0316
+contig_1	Bakta	gene	549754	550343	.	+	.	ID=S1_0317_gene;locus_tag=S1_0317
+contig_1	Bakta	CDS	549754	550343	.	+	0	ID=S1_0317;locus_tag=S1_0317;product=protein S1_0317
+contig_1	Bakta	gene	550444	551418	.	+	.	ID=S1_0318_gene;locus_tag=S1_0318
+contig_1	Bakta	CDS	550444	551418	.	+	0	ID=S1_0318;locus_tag=S1_0318;product=protein S1_0318
+contig_1	Bakta	gene	551519	553810	.	+	.	ID=S1_0319_gene;locus_tag=S1_0319
+contig_1	Bakta	CDS	551519	553810	.	+	0	ID=S1_0319;locus_tag=S1_0319;product=protein S1_0319
+contig_1	Bakta	gene	553911	556632	.	+	.	ID=S1_0320_gene;locus_tag=S1_0320
+contig_1	Bakta	CDS	553911	556632	.	+	0	ID=S1_0320;locus_tag=S1_0320;product=protein S1_0320
+contig_1	Bakta	gene	556733	557642	.	+	.	ID=S1_0321_gene;locus_tag=S1_0321
+contig_1	Bakta	CDS	556733	557642	.	+	0	ID=S1_0321;locus_tag=S1_0321;product=protein S1_0321
+contig_1	Bakta	gene	557743	559740	.	+	.	ID=S1_0322_gene;locus_tag=S1_0322
+contig_1	Bakta	CDS	557743	559740	.	+	0	ID=S1_0322;locus_tag=S1_0322;product=protein S1_0322
+contig_1	Bakta	gene	559841	560287	.	+	.	ID=S1_0323_gene;locus_tag=S1_0323
+contig_1	Bakta	CDS	559841	560287	.	+	0	ID=S1_0323;locus_tag=S1_0323;product=protein S1_0323
+contig_1	Bakta	gene	560388	560836	.	+	.	ID=S1_0324_gene;locus_tag=S1_0324
+contig_1	Bakta	CDS	560388	560836	.	+	0	ID=S1_0324;locus_tag=S1_0324;product=protein S1_0324
+contig_1	Bakta	gene	560937	561356	.	+	.	ID=S1_0325_gene;locus_tag=S1_0325
+contig_1	Bakta	CDS	560937	561356	.	+	0	ID=S1_0325;locus_tag=S1_0325;product=protein S1_0325
+contig_1	Bakta	gene	561457	561924	.	+	.	ID=S1_0326_gene;locus_tag=S1_0326
+contig_1	Bakta	CDS	561457	561924	.	+	0	ID=S1_0326;locus_tag=S1_0326;product=protein S1_0326
+contig_1	Bakta	gene	562025	562921	.	+	.	ID=S1_0327_gene;locus_tag=S1_0327
+contig_1	Bakta	CDS	562025	562921	.	+	0	ID=S1_0327;locus_tag=S1_0327;product=protein S1_0327
+contig_1	Bakta	gene	563022	564811	.	+	.	ID=S1_0328_gene;locus_tag=S1_0328
+contig_1	Bakta	CDS	563022	564811	.	+	0	ID=S1_0328;locus_tag=S1_0328;product=protein S1_0328
+contig_1	Bakta	gene	564912	565318	.	+	.	ID=S1_0329_gene;locus_tag=S1_0329
+contig_1	Bakta	CDS	564912	565318	.	+	0	ID=S1_0329;locus_tag=S1_0329;product=protein S1_0329
+contig_1	Bakta	gene	565419	568295	.	+	.	ID=S1_0330_gene;locus_tag=S1_0330
+contig_1	Bakta	CDS	565419	568295	.	+	0	ID=S1_0330;locus_tag=S1_0330;product=protein S1_0330
+contig_1	Bakta	gene	568396	570274	.	+	.	ID=S1_0331_gene;locus_tag=S1_0331
+contig_1	Bakta	CDS	568396	570274	.	+	0	ID=S1_0331;locus_tag=S1_0331;product=protein S1_0331
+contig_1	Bakta	gene	570375	572120	.	+	.	ID=S1_0332_gene;locus_tag=S1_0332
+contig_1	Bakta	CDS	570375	572120	.	+	0	ID=S1_0332;locus_tag=S1_0332;product=protein S1_0332
+contig_1	Bakta	gene	572221	573634	.	+	.	ID=S1_0333_gene;locus_tag=S1_0333
+contig_1	Bakta	CDS	572221	573634	.	+	0	ID=S1_0333;locus_tag=S1_0333;product=protein S1_0333
+contig_1	Bakta	gene	573735	576245	.	+	.	ID=S1_0334_gene;locus_tag=S1_0334
+contig_1	Bakta	CDS	573735	576245	.	+	0	ID=S1_0334;locus_tag=S1_0334;product=protein S1_0334
+contig_1	Bakta	gene	576346	576695	.	+	.	ID=S1_0335_gene;locus_tag=S1_0335
+contig_1	Bakta	CDS	576346	576695	.	+	0	ID=S1_0335;locus_tag=S1_0335;product=protein S1_0335
+contig_1	Bakta	gene	576796	579261	.	+	.	ID=S1_0336_gene;locus_tag=S1_0336
+contig_1	Bakta	CDS	576796	579261	.	+	0	ID=S1_0336;locus_tag=S1_0336;product=protein S1_0336
+contig_1	Bakta	gene	579362	582173	.	+	.	ID=S1_0337_gene;locus_tag=S1_0337
+contig_1	Bakta	CDS	579362	582173	.	+	0	ID=S1_0337;locus_tag=S1_0337;product=protein S1_0337
+contig_1	Bakta	gene	582274	584849	.	+	.	ID=S1_0338_gene;locus_tag=S1_0338
+contig_1	Bakta	CDS	582274	584849	.	+	0	ID=S1_0338;locus_tag=S1_0338;product=protein S1_0338
+contig_1	Bakta	gene	584950	587347	.	+	.	ID=S1_0339_gene;locus_tag=S1_0339
+contig_1	Bakta	CDS	584950	587347	.	+	0	ID=S1_0339;locus_tag=S1_0339;product=protein S1_0339
+contig_1	Bakta	gene	587448	589529	.	+	.	ID=S1_0340_gene;locus_tag=S1_0340
+contig_1	Bakta	CDS	587448	589529	.	+	0	ID=S1_0340;locus_tag=S1_0340;product=protein S1_0340
+contig_1	Bakta	gene	589630	592357	.	+	.	ID=S1_0341_gene;locus_tag=S1_0341
+contig_1	Bakta	CDS	589630	592357	.	+	0	ID=S1_0341;locus_tag=S1_0341;product=protein S1_0341
+contig_1	Bakta	gene	592458	593192	.	+	.	ID=S1_0342_gene;locus_tag=S1_0342
+contig_1	Bakta	CDS	592458	593192	.	+	0	ID=S1_0342;locus_tag=S1_0342;product=protein S1_0342
+contig_1	Bakta	gene	593293	595728	.	+	.	ID=S1_0343_gene;locus_tag=S1_0343
+contig_1	Bakta	CDS	593293	595728	.	+	0	ID=S1_0343;locus_tag=S1_0343;product=protein S1_0343
+contig_1	Bakta	gene	595829	598068	.	+	.	ID=S1_0344_gene;locus_tag=S1_0344
+contig_1	Bakta	CDS	595829	598068	.	+	0	ID=S1_0344;locus_tag=S1_0344;product=protein S1_0344
+contig_1	Bakta	gene	598169	599000	.	+	.	ID=S1_0345_gene;locus_tag=S1_0345
+contig_1	Bakta	CDS	598169	599000	.	+	0	ID=S1_0345;locus_tag=S1_0345;product=protein S1_0345
+contig_1	Bakta	gene	599101	602038	.	+	.	ID=S1_0346_gene;locus_tag=S1_0346
+contig_1	Bakta	CDS	599101	602038	.	+	0	ID=S1_0346;locus_tag=S1_0346;product=protein S1_0346
+contig_1	Bakta	gene	602139	604344	.	+	.	ID=S1_0347_gene;locus_tag=S1_0347
+contig_1	Bakta	CDS	602139	604344	.	+	0	ID=S1_0347;locus_tag=S1_0347;product=protein S1_0347
+contig_1	Bakta	gene	604445	606124	.	+	.	ID=S1_0348_gene;locus_tag=S1_0348
+contig_1	Bakta	CDS	604445	606124	.	+	0	ID=S1_0348;locus_tag=S1_0348;product=protein S1_0348
+contig_1	Bakta	gene	606225	608019	.	+	.	ID=S1_0349_gene;locus_tag=S1_0349
+contig_1	Bakta	CDS	606225	608019	.	+	0	ID=S1_0349;locus_tag=S1_0349;product=protein S1_0349
+contig_1	Bakta	gene	608120	609264	.	+	.	ID=S1_0350_gene;locus_tag=S1_0350
+contig_1	Bakta	CDS	608120	609264	.	+	0	ID=S1_0350;locus_tag=S1_0350;product=protein S1_0350
+contig_1	Bakta	gene	609365	610758	.	+	.	ID=S1_0351_gene;locus_tag=S1_0351
+contig_1	Bakta	CDS	609365	610758	.	+	0	ID=S1_0351;locus_tag=S1_0351;product=protein S1_0351
+contig_1	Bakta	gene	610859	612565	.	+	.	ID=S1_0352_gene;locus_tag=S1_0352
+contig_1	Bakta	CDS	610859	612565	.	+	0	ID=S1_0352;locus_tag=S1_0352;product=protein S1_0352
+contig_1	Bakta	gene	612666	615327	.	+	.	ID=S1_0353_gene;locus_tag=S1_0353
+contig_1	Bakta	CDS	612666	615327	.	+	0	ID=S1_0353;locus_tag=S1_0353;product=protein S1_0353
+contig_1	Bakta	gene	615428	615945	.	+	.	ID=S1_0354_gene;locus_tag=S1_0354
+contig_1	Bakta	CDS	615428	615945	.	+	0	ID=S1_0354;locus_tag=S1_0354;product=protein S1_0354
+contig_1	Bakta	gene	616046	617202	.	+	.	ID=S1_0355_gene;locus_tag=S1_0355
+contig_1	Bakta	CDS	616046	617202	.	+	0	ID=S1_0355;locus_tag=S1_0355;product=protein S1_0355
+contig_1	Bakta	gene	617303	618171	.	+	.	ID=S1_0356_gene;locus_tag=S1_0356
+contig_1	Bakta	CDS	617303	618171	.	+	0	ID=S1_0356;locus_tag=S1_0356;product=protein S1_0356
+contig_1	Bakta	gene	618272	619865	.	+	.	ID=S1_0357_gene;locus_tag=S1_0357
+contig_1	Bakta	CDS	618272	619865	.	+	0	ID=S1_0357;locus_tag=S1_0357;product=protein S1_0357
+contig_1	Bakta	gene	619966	622190	.	+	.	ID=S1_0358_gene;locus_tag=S1_0358
+contig_1	Bakta	CDS	619966	622190	.	+	0	ID=S1_0358;locus_tag=S1_0358;product=protein S1_0358
+contig_1	Bakta	gene	622291	624159	.	+	.	ID=S1_0359_gene;locus_tag=S1_0359
+contig_1	Bakta	CDS	622291	624159	.	+	0	ID=S1_0359;locus_tag=S1_0359;product=protein S1_0359
+contig_1	Bakta	gene	624260	626371	.	+	.	ID=S1_0360_gene;locus_tag=S1_0360
+contig_1	Bakta	CDS	624260	626371	.	+	0	ID=S1_0360;locus_tag=S1_0360;product=protein S1_0360
+contig_1	Bakta	gene	626472	628368	.	+	.	ID=S1_0361_gene;locus_tag=S1_0361
+contig_1	Bakta	CDS	626472	628368	.	+	0	ID=S1_0361;locus_tag=S1_0361;product=protein S1_0361
+contig_1	Bakta	gene	628469	630265	.	+	.	ID=S1_0362_gene;locus_tag=S1_0362
+contig_1	Bakta	CDS	628469	630265	.	+	0	ID=S1_0362;locus_tag=S1_0362;product=protein S1_0362
+contig_1	Bakta	gene	630366	631856	.	+	.	ID=S1_0363_gene;locus_tag=S1_0363
+contig_1	Bakta	CDS	630366	631856	.	+	0	ID=S1_0363;locus_tag=S1_0363;product=protein S1_0363
+contig_1	Bakta	gene	631957	634113	.	+	.	ID=S1_0364_gene;locus_tag=S1_0364
+contig_1	Bakta	CDS	631957	634113	.	+	0	ID=S1_0364;locus_tag=S1_0364;product=protein S1_0364
+contig_1	Bakta	gene	634214	635577	.	+	.	ID=S1_0365_gene;locus_tag=S1_0365
+contig_1	Bakta	CDS	634214	635577	.	+	0	ID=S1_0365;locus_tag=S1_0365;product=protein S1_0365
+contig_1	Bakta	gene	635678	636609	.	+	.	ID=S1_0366_gene;locus_tag=S1_0366
+contig_1	Bakta	CDS	635678	636609	.	+	0	ID=S1_0366;locus_tag=S1_0366;product=protein S1_0366
+contig_1	Bakta	gene	636710	637289	.	+	.	ID=S1_0367_gene;locus_tag=S1_0367
+contig_1	Bakta	CDS	636710	637289	.	+	0	ID=S1_0367;locus_tag=S1_0367;product=protein S1_0367
+contig_1	Bakta	gene	637390	638322	.	+	.	ID=S1_0368_gene;locus_tag=S1_0368
+contig_1	Bakta	CDS	637390	638322	.	+	0	ID=S1_0368;locus_tag=S1_0368;product=protein S1_0368
+contig_1	Bakta	gene	638423	639445	.	+	.	ID=S1_0369_gene;locus_tag=S1_0369
+contig_1	Bakta	CDS	638423	639445	.	+	0	ID=S1_0369;locus_tag=S1_0369;product=protein S1_0369
+contig_1	Bakta	gene	639546	641897	.	+	.	ID=S1_0370_gene;locus_tag=S1_0370
+contig_1	Bakta	CDS	639546	641897	.	+	0	ID=S1_0370;locus_tag=S1_0370;product=protein S1_0370
+contig_1	Bakta	gene	641998	643650	.	+	.	ID=S1_0371_gene;locus_tag=S1_0371
+contig_1	Bakta	CDS	641998	643650	.	+	0	ID=S1_0371;locus_tag=S1_0371;product=protein S1_0371
+contig_1	Bakta	gene	643751	644541	.	+	.	ID=S1_0372_gene;locus_tag=S1_0372
+contig_1	Bakta	CDS	643751	644541	.	+	0	ID=S1_0372;locus_tag=S1_0372;product=protein S1_0372
+contig_1	Bakta	gene	644642	647008	.	+	.	ID=S1_0373_gene;locus_tag=S1_0373
+contig_1	Bakta	CDS	644642	647008	.	+	0	ID=S1_0373;locus_tag=S1_0373;product=protein S1_0373
+contig_1	Bakta	gene	647109	647975	.	+	.	ID=S1_0374_gene;locus_tag=S1_0374
+contig_1	Bakta	CDS	647109	647975	.	+	0	ID=S1_0374;locus_tag=S1_0374;product=protein S1_0374
+contig_1	Bakta	gene	648076	649477	.	+	.	ID=S1_0375_gene;locus_tag=S1_0375
+contig_1	Bakta	CDS	648076	649477	.	+	0	ID=S1_0375;locus_tag=S1_0375;product=protein S1_0375
+contig_1	Bakta	gene	649578	651825	.	+	.	ID=S1_0376_gene;locus_tag=S1_0376
+contig_1	Bakta	CDS	649578	651825	.	+	0	ID=S1_0376;locus_tag=S1_0376;product=protein S1_0376
+contig_1	Bakta	gene	651926	652738	.	+	.	ID=S1_0377_gene;locus_tag=S1_0377
+contig_1	Bakta	CDS	651926	652738	.	+	0	ID=S1_0377;locus_tag=S1_0377;product=protein S1_0377
+contig_1	Bakta	gene	652839	655058	.	+	.	ID=S1_0378_gene;locus_tag=S1_0378
+contig_1	Bakta	CDS	652839	655058	.	+	0	ID=S1_0378;locus_tag=S1_0378;product=protein S1_0378
+contig_1	Bakta	gene	655159	657574	.	+	.	ID=S1_0379_gene;locus_tag=S1_0379
+contig_1	Bakta	CDS	655159	657574	.	+	0	ID=S1_0379;locus_tag=S1_0379;product=protein S1_0379
+contig_1	Bakta	gene	657675	658543	.	+	.	ID=S1_0380_gene;locus_tag=S1_0380
+contig_1	Bakta	CDS	657675	658543	.	+	0	ID=S1_0380;locus_tag=S1_0380;product=protein S1_0380
+contig_1	Bakta	gene	658644	660195	.	+	.	ID=S1_0381_gene;locus_tag=S1_0381
+contig_1	Bakta	CDS	658644	660195	.	+	0	ID=S1_0381;locus_tag=S1_0381;product=protein S1_0381
+contig_1	Bakta	gene	660296	662610	.	+	.	ID=S1_0382_gene;locus_tag=S1_0382
+contig_1	Bakta	CDS	660296	662610	.	+	0	ID=S1_0382;locus_tag=S1_0382;product=protein S1_0382
+contig_1	Bakta	gene	662711	664329	.	+	.	ID=S1_0383_gene;locus_tag=S1_0383
+contig_1	Bakta	CDS	662711	664329	.	+	0	ID=S1_0383;locus_tag=S1_0383;product=protein S1_0383
+contig_1	Bakta	gene	664430	666917	.	+	.	ID=S1_0384_gene;locus_tag=S1_0384
+contig_1	Bakta	CDS	664430	666917	.	+	0	ID=S1_0384;locus_tag=S1_0384;product=protein S1_0384
+contig_1	Bakta	gene	667018	667448	.	+	.	ID=S1_0385_gene;locus_tag=S1_0385
+contig_1	Bakta	CDS	667018	667448	.	+	0	ID=S1_0385;locus_tag=S1_0385;product=protein S1_0385
+contig_1	Bakta	gene	667549	669937	.	+	.	ID=S1_0386_gene;locus_tag=S1_0386
+contig_1	Bakta	CDS	667549	669937	.	+	0	ID=S1_0386;locus_tag=S1_0386;product=protein S1_0386
+contig_1	Bakta	gene	670038	671334	.	+	.	ID=S1_0387_gene;locus_tag=S1_0387
+contig_1	Bakta	CDS	670038	671334	.	+	0	ID=S1_0387;locus_tag=S1_0387;product=protein S1_0387
+contig_1	Bakta	gene	671435	673392	.	+	.	ID=S1_0388_gene;locus_tag=S1_0388
+contig_1	Bakta	CDS	671435	673392	.	+	0	ID=S1_0388;locus_tag=S1_0388;product=protein S1_0388
+contig_1	Bakta	gene	673493	675972	.	+	.	ID=S1_0389_gene;locus_tag=S1_0389
+contig_1	Bakta	CDS	673493	675972	.	+	0	ID=S1_0389;locus_tag=S1_0389;product=protein S1_0389
+contig_1	Bakta	gene	676073	678343	.	+	.	ID=S1_0390_gene;locus_tag=S1_0390
+contig_1	Bakta	CDS	676073	678343	.	+	0	ID=S1_0390;locus_tag=S1_0390;product=protein S1_0390
+contig_1	Bakta	gene	678444	681084	.	+	.	ID=S1_0391_gene;locus_tag=S1_0391
+contig_1	Bakta	CDS	678444	681084	.	+	0	ID=S1_0391;locus_tag=S1_0391;product=protein S1_0391
+contig_1	Bakta	gene	681185	682233	.	+	.	ID=S1_0392_gene;locus_tag=S1_0392
+contig_1	Bakta	CDS	681185	682233	.	+	0	ID=S1_0392;locus_tag=S1_0392;product=protein S1_0392
+contig_1	Bakta	gene	682334	684053	.	+	.	ID=S1_0393_gene;locus_tag=S1_0393
+contig_1	Bakta	CDS	682334	684053	.	+	0	ID=S1_0393;locus_tag=S1_0393;product=protein S1_0393
+contig_1	Bakta	gene	684154	686764	.	+	.	ID=S1_0394_gene;locus_tag=S1_0394
+contig_1	Bakta	CDS	684154	686764	.	+	0	ID=S1_0394;locus_tag=S1_0394;product=protein S1_0394
+contig_1	Bakta	gene	686865	689388	.	+	.	ID=S1_0395_gene;locus_tag=S1_0395
+contig_1	Bakta	CDS	686865	689388	.	+	0	ID=S1_0395;locus_tag=S1_0395;product=protein S1_0395
+contig_1	Bakta	gene	689489	692430	.	+	.	ID=S1_0396_gene;locus_tag=S1_0396
+contig_1	Bakta	CDS	689489	692430	.	+	0	ID=S1_0396;locus_tag=S1_0396;product=protein S1_0396
+contig_1	Bakta	gene	692531	693773	.	+	.	ID=S1_0397_gene;locus_tag=S1_0397
+contig_1	Bakta	CDS	692531	693773	.	+	0	ID=S1_0397;locus_tag=S1_0397;product=protein S1_0397
+contig_1	Bakta	gene	693874	696011	.	+	.	ID=S1_0398_gene;locus_tag=S1_0398
+contig_1	Bakta	CDS	693874	696011	.	+	0	ID=S1_0398;locus_tag=S1_0398;product=protein S1_0398
+contig_1	Bakta	gene	696112	698038	.	+	.	ID=S1_0399_gene;locus_tag=S1_0399
+contig_1	Bakta	CDS	696112	698038	.	+	0	ID=S1_0399;locus_tag=S1_0399;product=protein S1_0399
+contig_1	Bakta	gene	698139	699638	.	+	.	ID=S1_r01_gene;locus_tag=S1_r01
+contig_1	Bakta	rRNA	698139	699638	.	+	0	ID=S1_r01;locus_tag=S1_r01;product=protein S1_r01
+contig_1	Bakta	gene	699739	702638	.	+	.	ID=S1_r02_gene;locus_tag=S1_r02
+contig_1	Bakta	rRNA	699739	702638	.	+	0	ID=S1_r02;locus_tag=S1_r02;product=protein S1_r02
+contig_1	Bakta	gene	702739	702814	.	+	.	ID=S1_r03_gene;locus_tag=S1_r03
+contig_1	Bakta	tRNA	702739	702814	.	+	0	ID=S1_r03;locus_tag=S1_r03;product=protein S1_r03
+contig_1	Bakta	gene	702915	703277	.	+	.	ID=S1_r04_gene;locus_tag=S1_r04
+contig_1	Bakta	tmRNA	702915	703277	.	+	0	ID=S1_r04;locus_tag=S1_r04;product=protein S1_r04
+contig_1	Bakta	gene	703378	703577	.	+	.	ID=S1_r05_gene;locus_tag=S1_r05
+contig_1	Bakta	ncRNA	703378	703577	.	+	0	ID=S1_r05;locus_tag=S1_r05;product=protein S1_r05
+contig_1	Bakta	gene	703678	703777	.	+	.	ID=S1_r06_gene;locus_tag=S1_r06
+contig_1	Bakta	regulatory_region	703678	703777	.	+	0	ID=S1_r06;locus_tag=S1_r06;product=protein S1_r06
+##FASTA
+>contig_1
+ACGT

@@ -1,0 +1,41 @@
+##gff-version 3
+chr1	RefSeq	gene	500	1400	.	+	.	ID=gene-E0001;locus_tag=E0001;old_locus_tag=old_E0001
+chr1	RefSeq	CDS	500	1400	.	+	0	ID=cds-E0001;Parent=gene-E0001;locus_tag=E0001;gene=E0001_name;product=a protein
+chr1	RefSeq	gene	1700	2600	.	+	.	ID=gene-E0002;locus_tag=E0002;old_locus_tag=old_E0002
+chr1	RefSeq	CDS	1700	2600	.	+	0	ID=cds-E0002;Parent=gene-E0002;locus_tag=E0002;gene=E0002_name;product=a protein
+chr1	RefSeq	gene	2900	3800	.	+	.	ID=gene-E0003;locus_tag=E0003;old_locus_tag=old_E0003
+chr1	RefSeq	CDS	2900	3800	.	+	0	ID=cds-E0003;Parent=gene-E0003;locus_tag=E0003;gene=E0003_name;product=a protein
+chr1	RefSeq	gene	4100	5000	.	+	.	ID=gene-E0004;locus_tag=E0004;old_locus_tag=old_E0004
+chr1	RefSeq	CDS	4100	5000	.	+	0	ID=cds-E0004;Parent=gene-E0004;locus_tag=E0004;gene=E0004_name;product=a protein
+chr1	RefSeq	gene	5300	6200	.	+	.	ID=gene-E0005;locus_tag=E0005;old_locus_tag=old_E0005
+chr1	RefSeq	CDS	5300	6200	.	+	0	ID=cds-E0005;Parent=gene-E0005;locus_tag=E0005;gene=E0005_name;product=a protein
+chr1	RefSeq	gene	6500	7400	.	+	.	ID=gene-E0006;locus_tag=E0006;old_locus_tag=old_E0006
+chr1	RefSeq	CDS	6500	7400	.	+	0	ID=cds-E0006;Parent=gene-E0006;locus_tag=E0006;gene=E0006_name;product=a protein
+chr1	RefSeq	gene	7700	8600	.	+	.	ID=gene-E0007;locus_tag=E0007;old_locus_tag=old_E0007
+chr1	RefSeq	CDS	7700	8600	.	+	0	ID=cds-E0007;Parent=gene-E0007;locus_tag=E0007;gene=E0007_name;product=a protein
+chr1	RefSeq	gene	8900	9800	.	+	.	ID=gene-E0008;locus_tag=E0008;old_locus_tag=old_E0008
+chr1	RefSeq	CDS	8900	9800	.	+	0	ID=cds-E0008;Parent=gene-E0008;locus_tag=E0008;gene=E0008_name;product=a protein
+chr1	RefSeq	gene	10100	11000	.	+	.	ID=gene-E0009;locus_tag=E0009;old_locus_tag=old_E0009
+chr1	RefSeq	CDS	10100	11000	.	+	0	ID=cds-E0009;Parent=gene-E0009;locus_tag=E0009;gene=E0009_name;product=a protein
+chr1	RefSeq	gene	11300	12200	.	+	.	ID=gene-E0010;locus_tag=E0010;old_locus_tag=old_E0010
+chr1	RefSeq	CDS	11300	12200	.	+	0	ID=cds-E0010;Parent=gene-E0010;locus_tag=E0010;gene=E0010_name;product=a protein
+chr1	RefSeq	gene	12500	13400	.	+	.	ID=gene-E0011;locus_tag=E0011;old_locus_tag=old_E0011
+chr1	RefSeq	CDS	12500	13400	.	+	0	ID=cds-E0011;Parent=gene-E0011;locus_tag=E0011;gene=E0011_name;product=a protein
+chr1	RefSeq	gene	13700	14600	.	+	.	ID=gene-E0012;locus_tag=E0012;old_locus_tag=old_E0012
+chr1	RefSeq	CDS	13700	14600	.	+	0	ID=cds-E0012;Parent=gene-E0012;locus_tag=E0012;gene=E0012_name;product=a protein
+chr1	RefSeq	gene	14900	15800	.	+	.	ID=gene-E0013;locus_tag=E0013;old_locus_tag=old_E0013
+chr1	RefSeq	CDS	14900	15800	.	+	0	ID=cds-E0013;Parent=gene-E0013;locus_tag=E0013;gene=E0013_name;product=a protein
+chr1	RefSeq	gene	16100	17000	.	+	.	ID=gene-E0014;locus_tag=E0014;old_locus_tag=old_E0014
+chr1	RefSeq	CDS	16100	17000	.	+	0	ID=cds-E0014;Parent=gene-E0014;locus_tag=E0014;gene=E0014_name;product=a protein
+chr1	RefSeq	gene	17300	18200	.	+	.	ID=gene-E0015;locus_tag=E0015;old_locus_tag=old_E0015
+chr1	RefSeq	CDS	17300	18200	.	+	0	ID=cds-E0015;Parent=gene-E0015;locus_tag=E0015;gene=E0015_name;product=a protein
+chr1	RefSeq	gene	18500	19400	.	+	.	ID=gene-E0016;locus_tag=E0016;old_locus_tag=old_E0016
+chr1	RefSeq	CDS	18500	19400	.	+	0	ID=cds-E0016;Parent=gene-E0016;locus_tag=E0016;gene=E0016_name;product=a protein
+chr1	RefSeq	gene	19700	20600	.	+	.	ID=gene-E0017;locus_tag=E0017;old_locus_tag=old_E0017
+chr1	RefSeq	CDS	19700	20600	.	+	0	ID=cds-E0017;Parent=gene-E0017;locus_tag=E0017;gene=E0017_name;product=a protein
+chr1	RefSeq	gene	20900	21800	.	+	.	ID=gene-E0018;locus_tag=E0018;old_locus_tag=old_E0018
+chr1	RefSeq	CDS	20900	21800	.	+	0	ID=cds-E0018;Parent=gene-E0018;locus_tag=E0018;gene=E0018_name;product=a protein
+chr1	RefSeq	gene	22100	23000	.	+	.	ID=gene-E0019;locus_tag=E0019;old_locus_tag=old_E0019
+chr1	RefSeq	CDS	22100	23000	.	+	0	ID=cds-E0019;Parent=gene-E0019;locus_tag=E0019;gene=E0019_name;product=a protein
+chr1	RefSeq	gene	23300	24200	.	+	.	ID=gene-E0020;locus_tag=E0020;old_locus_tag=old_E0020
+chr1	RefSeq	CDS	23300	24200	.	+	0	ID=cds-E0020;Parent=gene-E0020;locus_tag=E0020;gene=E0020_name;product=a protein

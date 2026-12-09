@@ -1,0 +1,49 @@
+samples	centring	method	adjustment	unit	n	p	share_above_0	median_within	median_difference	shown
+conditions	project centred	pearson	AT adjusted	Per island	2	NA	1	0.967574335890328	0.778645537899042	FALSE
+conditions	project centred	pearson	AT adjusted	Per species	2	NA	1	0.967574335890328	0.778645537899042	FALSE
+conditions	project centred	pearson	raw	Per island	2	NA	1	0.968242452878511	0.737565751068051	FALSE
+conditions	project centred	pearson	raw	Per species	2	NA	1	0.968242452878511	0.737565751068051	FALSE
+conditions	project centred	spearman	AT adjusted	Per island	2	NA	1	0.957300523164728	0.770214581914826	TRUE
+conditions	project centred	spearman	AT adjusted	Per species	2	NA	1	0.957300523164728	0.770214581914826	TRUE
+conditions	project centred	spearman	raw	Per island	2	NA	1	0.955387774567216	0.730037311068672	TRUE
+conditions	project centred	spearman	raw	Per species	2	NA	1	0.955387774567216	0.730037311068672	TRUE
+conditions	reference centred	pearson	AT adjusted	Per island	2	NA	1	0.961452020841974	0.776271842546095	FALSE
+conditions	reference centred	pearson	AT adjusted	Per species	2	NA	1	0.961452020841974	0.776271842546095	FALSE
+conditions	reference centred	pearson	raw	Per island	2	NA	1	0.961785519653027	0.73992104786839	FALSE
+conditions	reference centred	pearson	raw	Per species	2	NA	1	0.961785519653027	0.73992104786839	FALSE
+conditions	reference centred	spearman	AT adjusted	Per island	2	NA	1	0.947878087504841	0.745404529314007	TRUE
+conditions	reference centred	spearman	AT adjusted	Per species	2	NA	1	0.947878087504841	0.745404529314007	TRUE
+conditions	reference centred	spearman	raw	Per island	2	NA	1	0.94337628082946	0.715966908988747	TRUE
+conditions	reference centred	spearman	raw	Per species	2	NA	1	0.94337628082946	0.715966908988747	TRUE
+conditions	uncentred	pearson	AT adjusted	Per island	2	NA	1	0.967581088381383	0.773398227744266	FALSE
+conditions	uncentred	pearson	AT adjusted	Per species	2	NA	1	0.967581088381383	0.773398227744266	FALSE
+conditions	uncentred	pearson	raw	Per island	2	NA	1	0.968731732271547	0.749819653862068	FALSE
+conditions	uncentred	pearson	raw	Per species	2	NA	1	0.968731732271547	0.749819653862068	FALSE
+conditions	uncentred	spearman	AT adjusted	Per island	2	NA	1	0.957440934186081	0.777752518079889	TRUE
+conditions	uncentred	spearman	AT adjusted	Per species	2	NA	1	0.957440934186081	0.777752518079889	TRUE
+conditions	uncentred	spearman	raw	Per island	2	NA	1	0.955359803628557	0.743939331188586	TRUE
+conditions	uncentred	spearman	raw	Per species	2	NA	1	0.955359803628557	0.743939331188586	TRUE
+samples	project centred	pearson	AT adjusted	Per island	2	NA	1	0.96558144001113	0.783836639730219	FALSE
+samples	project centred	pearson	AT adjusted	Per species	2	NA	1	0.96558144001113	0.783836639730219	FALSE
+samples	project centred	pearson	raw	Per island	2	NA	1	0.966523753913657	0.756423842880258	FALSE
+samples	project centred	pearson	raw	Per species	2	NA	1	0.966523753913657	0.756423842880258	FALSE
+samples	project centred	spearman	AT adjusted	Per island	2	NA	1	0.962628507918867	0.800958599611003	FALSE
+samples	project centred	spearman	AT adjusted	Per species	2	NA	1	0.962628507918867	0.800958599611003	FALSE
+samples	project centred	spearman	raw	Per island	2	NA	1	0.959766601833843	0.771978327313143	FALSE
+samples	project centred	spearman	raw	Per species	2	NA	1	0.959766601833843	0.771978327313143	FALSE
+samples	reference centred	pearson	AT adjusted	Per island	2	NA	1	0.960461973351485	0.788222835055418	FALSE
+samples	reference centred	pearson	AT adjusted	Per species	2	NA	1	0.960461973351485	0.788222835055418	FALSE
+samples	reference centred	pearson	raw	Per island	2	NA	1	0.96129985480252	0.755083170870243	FALSE
+samples	reference centred	pearson	raw	Per species	2	NA	1	0.96129985480252	0.755083170870243	FALSE
+samples	reference centred	spearman	AT adjusted	Per island	2	NA	1	0.95315365379272	0.79281744929147	FALSE
+samples	reference centred	spearman	AT adjusted	Per species	2	NA	1	0.95315365379272	0.79281744929147	FALSE
+samples	reference centred	spearman	raw	Per island	2	NA	1	0.953375937760489	0.766073909419283	FALSE
+samples	reference centred	spearman	raw	Per species	2	NA	1	0.953375937760489	0.766073909419283	FALSE
+samples	uncentred	pearson	AT adjusted	Per island	2	NA	1	0.96554530614657	0.778074113878126	FALSE
+samples	uncentred	pearson	AT adjusted	Per species	2	NA	1	0.96554530614657	0.778074113878126	FALSE
+samples	uncentred	pearson	raw	Per island	2	NA	1	0.96694346807115	0.758058968363427	FALSE
+samples	uncentred	pearson	raw	Per species	2	NA	1	0.96694346807115	0.758058968363427	FALSE
+samples	uncentred	spearman	AT adjusted	Per island	2	NA	1	0.960516810225063	0.792553487079745	FALSE
+samples	uncentred	spearman	AT adjusted	Per species	2	NA	1	0.960516810225063	0.792553487079745	FALSE
+samples	uncentred	spearman	raw	Per island	2	NA	1	0.959822172825785	0.773117532647958	FALSE
+samples	uncentred	spearman	raw	Per species	2	NA	1	0.959822172825785	0.773117532647958	FALSE

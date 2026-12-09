@@ -1,0 +1,27 @@
+Geneid	contig	start	end	strand	gene_name	product	role	label	tested_promoter
+ECOR-46-contig_2_406	contig_2	409386	410009	-	arsR	Transcriptional regulator	other	arsR	NA
+ECOR-46-contig_2_407	contig_2	410080	410466	-	aCTx2	ACT domain-containing protein	other	aCTx2	NA
+ECOR-46-contig_2_408	contig_2	410459	410779	-	hmoA	Antibiotic biosynthesis monooxygenase	other	hmoA	NA
+ECOR-46-contig_2_409	contig_2	411223	412428	+	gltS	sodium/glutamate symporter	other	gltS	NA
+ECOR-46-contig_2_410	contig_2	412480	412584	+	NA	hypothetical protein	other	410	NA
+ECOR-46-contig_2_411	contig_2	412659	412784	+	lysR	LysR family transcriptional regulator	other	lysR	NA
+ECOR-46-contig_2_412	contig_2	412794	414002	-	tnp	IS4 family IS10R transposase	other	tnp	NA
+ECOR-46-contig_2_414	contig_2	414118	414585	+	NA	Inovirus Gp2 family protein	other	414	NA
+ECOR-46-contig_2_415	contig_2	414832	415407	+	NA	Inovirus Gp2 family protein	other	415	NA
+ECOR-46-contig_2_416	contig_2	415476	415712	+	alpA	AlpA family phage regulatory protein	TF (tested)	alpA	NA
+ECOR-46-contig_2_417	contig_2	415709	415867	+	NA	ABC transporter permease	other	417	NA
+ECOR-46-contig_2_418	contig_2	415955	416503	+	NA	Inovirus Gp2 family protein	other	418	NA
+ECOR-46-contig_2_419	contig_2	416522	416866	-	NA	ProQ/FinO family protein	other	419	NA
+ECOR-46-contig_2_420	contig_2	416863	417036	-	proQ	Osmoprotectant transport activator ProQ	other	proQ	P_dndBCDE
+ECOR-46-contig_2_421	contig_2	417499	418584	+	dndB	DNA sulfur modification protein DndB	defense	dndB	P_dndBCDE
+ECOR-46-contig_2_422	contig_2	418581	420215	+	dndC	DNA phosphorothioation system sulfurtransferase DndC	defense	dndC	NA
+ECOR-46-contig_2_423	contig_2	420205	422205	+	dndD	DNA sulfur modification protein DndD	defense	dndD	NA
+ECOR-46-contig_2_424	contig_2	422205	422561	+	dndE	DNA sulfur modification protein DndE	defense	dndE	NA
+ECOR-46-contig_2_425	contig_2	423475	423780	-	NA	DNA phosphorothioation-associated DGQHR protein 1	other	425	NA
+ECOR-46-contig_2_426	contig_2	423781	424299	-	NA	Accessory gene regulator B family protein	TF (tested)	426	NA
+ECOR-46-contig_2_427	contig_2	424337	429391	-	dptH	DNA phosphorothioation-dependent restriction protein DptH	defense	dptH	NA
+ECOR-46-contig_2_428	contig_2	429372	430697	-	dptG	DNA phosphorothioation-dependent restriction protein DptG	defense	dptG	NA
+ECOR-46-contig_2_429	contig_2	430702	432351	-	dptF	DNA phosphorothioation-dependent restriction protein DptF	defense	dptF	P_dptFGH
+ECOR-46-contig_2_430	contig_2	432964	433704	+	NA	Adhesin	other	430	P_dptFGH
+ECOR-46-contig_2_431	contig_2	433878	435377	+	NA	Putative membrane-associated, metal-dependent hydrolase	other	431	NA
+ECOR-46-contig_2_432	contig_2	435701	436966	-	intB	Putative protein IntB	other	intB	NA

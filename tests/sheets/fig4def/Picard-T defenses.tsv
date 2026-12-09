@@ -1,0 +1,19 @@
+reference	Chr	Geneid	defense_system	defense_type	defense_subtype	defense_genes_count	defense_annotation	system_localization	element
+S1	contig_1	S1_001	S1_sysX	RM	RM_I	4	anno	chromosome	
+S1	contig_1	S1_002	S1_sysX	RM	RM_I	4	anno	chromosome	
+S1	contig_1	S1_003	S1_sysX	RM	RM_I	4	anno	chromosome	
+S1	contig_1	S1_005	S1_sysX	RM	RM_I	4	anno	chromosome	
+S1	contig_1	S1_009	S1_sysY	Gabija	RM_I	2	anno	chromosome	
+S1	contig_1	S1_010	S1_sysY	Gabija	RM_I	2	anno	chromosome	
+S1	contig_1	S1_012	S1_sysZ	Gabija	RM_I	1	anno	chromosome	
+S2	contig_1	S2_001	S2_sysX	RM	RM_I	4	anno	chromosome	
+S2	contig_1	S2_002	S2_sysX	RM	RM_I	4	anno	chromosome	
+S2	contig_1	S2_003	S2_sysX	RM	RM_I	4	anno	chromosome	
+S2	contig_1	S2_005	S2_sysX	RM	RM_I	4	anno	chromosome	
+S2	contig_1	S2_009	S2_sysY	Gabija	RM_I	2	anno	chromosome	
+S2	contig_1	S2_010	S2_sysY	Gabija	RM_I	2	anno	chromosome	
+S2	contig_1	S2_012	S2_sysZ	Gabija	RM_I	1	anno	chromosome	
+S1	contig_1	S1_040	S1_sysL	Abi	AbiE	2	anno	chromosome	
+S1	contig_1	S1_041	S1_sysL	Abi	AbiE	2	anno	chromosome	
+S2	contig_1	S2_040	S2_sysL	Abi	AbiE	2	anno	chromosome	
+S2	contig_1	S2_041	S2_sysL	Abi	AbiE	2	anno	chromosome	

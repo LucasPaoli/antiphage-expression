@@ -1,0 +1,5 @@
+reference	Chr	Geneid	defense_system	defense_type	system_localization	element
+S1	contig_1	S1-contig_1_201	S1_sys	RM	chromosome	
+S1	contig_1	S1-contig_1_171	S1_sys	RM	chromosome	
+S1	contig_1	S1-contig_1_48	S1_sys	RM	chromosome	
+S1	contig_1	S1-contig_1_47	S1_sys	RM	chromosome	

@@ -1,0 +1,16 @@
+dataset	genome	defense_system	defense_type	gc	gc_percentile
+Picard-T	S1	S1_sys1	RM	0.45999999999999996	31.666666666666664
+Picard-T	S1	S1_sys2	Gabija	0.5166666666666667	69.16666666666667
+Picard-T	S1	S1_sys3	Zorya	0.5008333333333334	61.66666666666667
+Picard-T	S2	S2_sys1	RM	0.5058333333333334	55.833333333333336
+Picard-T	S2	S2_sys2	Gabija	0.535	65.83333333333333
+Picard-T	S2	S2_sys3	Zorya	0.43666666666666665	16.666666666666664
+iModulons	ecoli	ecoli_sys1	RM	0.47750000000000004	40.833333333333336
+iModulons	ecoli	ecoli_sys2	Gabija	0.4083333333333333	10.833333333333334
+iModulons	ecoli	ecoli_sys3	Zorya	0.4883333333333333	48.333333333333336
+iModulons	paeruginosa	paeruginosa_sys1	RM	0.5208333333333333	56.666666666666664
+iModulons	paeruginosa	paeruginosa_sys2	Gabija	0.5183333333333333	52.5
+iModulons	paeruginosa	paeruginosa_sys3	Zorya	0.4975	44.166666666666664
+iModulons	salmonella	salmonella_sys1	RM	0.5125	56.666666666666664
+iModulons	salmonella	salmonella_sys2	Gabija	0.5516666666666666	79.16666666666666
+iModulons	salmonella	salmonella_sys3	Zorya	0.49083333333333334	41.66666666666667

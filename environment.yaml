@@ -1,0 +1,26 @@
+# Environment for the Python revision scripts (sequence analysis): transcriptional-units/01-04 and
+# 01-data-preprocessing/03-compute-GC.py
+#   conda env create -f environment.yaml && conda activate defense-revision
+# OpDetect itself is not packaged: git clone https://github.com/BioinformaticsLabAtMUN/OpDetect (path set in 01)
+# R scripts: tidyverse, patchwork, googlesheets4, assertthat, readxl, ggh4x, ggrepel (install in your usual R)
+name: defense-revision
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - polars
+  - numpy
+  - pandas            # OpDetect preprocessing
+  - scipy
+  - scikit-learn      # OpDetect
+  - matplotlib        # OpDetect
+  - xlsxwriter        # 04 (multi-sheet workbook)
+  - biopython         # 03-compute-GC.py (sequences)
+  - viennarna         # python bindings (03, 04) and RNAfold/RNAsubopt/RNAeval command-line tools (OSTIR)
+  - git
+  - pip
+  - pip:
+      - tensorflow>=2.18   # OpDetect pretrained .keras models (Keras 3)
+      - ostir              # 03
+      - git+https://github.com/barricklab/promoter-calculator   # 03

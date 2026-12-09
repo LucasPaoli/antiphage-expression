@@ -1,0 +1,5 @@
+k,name,regulator_readable,function,category,n_genes
+0,ecoli-iM0,x,fn,cat,6
+1,ecoli-iM1,x,fn,cat,6
+2,ecoli-iM2,x,fn,cat,9
+3,ecoli-iM3,x,fn,cat,3

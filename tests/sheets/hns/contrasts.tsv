@@ -1,0 +1,7 @@
+contrast	project	knockout_samples	wild_type_samples
+delta-hns	hns	ERX1521040,ERX1521041	ERX1521044,ERX1521045
+delta-hns (spike-in)	hns	ERX1521038,ERX1521039	ERX1521044,ERX1521045
+delta-stpA delta-hns	nap_ko	SRX9847196,SRX9847197	SRX9847190,SRX9847191
+delta-fis (control)	nap_ko	SRX9847192,SRX9847193	SRX9847190,SRX9847191
+delta-hfq (control)	nap_ko	SRX9847194,SRX9847195	SRX9847190,SRX9847191
+delta-ihfA delta-infB (control)	nap_ko	SRX9847198,SRX9847199	SRX9847190,SRX9847191

@@ -1,0 +1,10 @@
+# RegulonDB mock
+h1	h2	h3	h4	h5	h6	h7	h8	h9	h10	h11	h12	h13
+x	x	x	x	gn1;gn2;gn3;gn60	x	x	x	x	sigma70	x	H-NS,Fis	b0001;b0002;b0003;b0060
+x	x	x	x	gn5; gn6	x	x	x	x	sigma38	x	H-NS	b0005;b0006
+x	x	x	x	gn7	x	x	x	x	sigma38	x	CRP	b0007
+x	x	x	x	gn8;gn9;gn10;gn11	x	x	x	x	sigma38	x		b0008;b0009;b0010;b0011
+x	x	x	x	gn12;gn13;gn14	x	x	x	x	sigma32	x		b0012;b0013;b0014
+x	x	x	x	gn14	x	x	x	x	sigma70	x		b0014
+x	x	x	x	gn15;gn16	x	x	x	x	sigma24	x		b0015
+x	x	x	x	gn41;gn42;gn43	x	x	x	x	sigma24	x		b0041;b0042;b0043
